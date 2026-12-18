@@ -2017,5 +2017,213 @@
   "uiMerchantChatTooltip": "Chat pesanan contoh",
   "@uiMerchantChatTooltip": {
     "description": "Merchant orders preview label."
+  },
+  "uiMerchantVerificationAction": "Cek kode",
+  "@uiMerchantVerificationAction": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationEnterTitle": "Cek kode pengambilan",
+  "@uiMerchantVerificationEnterTitle": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationTitle": "Verifikasi Pengambilan",
+  "@uiMerchantVerificationTitle": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationStatus": "Status pengambilan",
+  "@uiMerchantVerificationStatus": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationDisclaimer": "Pratinjau offline · hanya pesanan dan kode contoh",
+  "@uiMerchantVerificationDisclaimer": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationHandoffIntro": "Verifikasi contoh sebelum makanan diserahkan",
+  "@uiMerchantVerificationHandoffIntro": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationMismatch": "Kode tidak ditemukan dalam contoh toko ini.",
+  "@uiMerchantVerificationMismatch": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationLength": "Masukkan 6 digit kode contoh.",
+  "@uiMerchantVerificationLength": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationCameraTitle": "Kamera tidak tersedia dalam demo",
+  "@uiMerchantVerificationCameraTitle": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationCameraHelp": "Tidak ada akses kamera. Gunakan kode contoh secara manual.",
+  "@uiMerchantVerificationCameraHelp": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationEnterInstruction": "Masukkan kode pengambilan contoh.",
+  "@uiMerchantVerificationEnterInstruction": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationSampleCodes": "Coba 000000 untuk kode cocok atau 000001 untuk status belum pasti. Jangan gunakan kode pelanggan.",
+  "@uiMerchantVerificationSampleCodes": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationQrPreview": "Pratinjau pindai QR",
+  "@uiMerchantVerificationQrPreview": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationSixDigits": "6 digit",
+  "@uiMerchantVerificationSixDigits": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationCheck": "Periksa kode",
+  "@uiMerchantVerificationCheck": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationRetry": "Periksa lagi",
+  "@uiMerchantVerificationRetry": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationMatch": "Kode cocok · Pesanan #DEMO-1042",
+  "@uiMerchantVerificationMatch": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationKeepCold": "Serahkan tetap dingin",
+  "@uiMerchantVerificationKeepCold": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationStoreNote": "Contoh catatan toko: konsumsi sebelum 21.00 WIB.",
+  "@uiMerchantVerificationStoreNote": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationSimulateOnly": "Simulasi saja. Tidak mengubah pesanan.",
+  "@uiMerchantVerificationSimulateOnly": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationConfirm": "Simulasikan penyerahan",
+  "@uiMerchantVerificationConfirm": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationOtherCode": "Periksa kode lain",
+  "@uiMerchantVerificationOtherCode": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationFoodCheck": "Jumlah dan makanan contoh sudah sesuai.",
+  "@uiMerchantVerificationFoodCheck": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationPaymentCheck": "Pembayaran contoh sudah diterima.",
+  "@uiMerchantVerificationPaymentCheck": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationVerificationCode": "Kode verifikasi",
+  "@uiMerchantVerificationVerificationCode": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationWindowLabel": "Jadwal ambil",
+  "@uiMerchantVerificationWindowLabel": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationWindow": "18.00 – 19.00 WIB",
+  "@uiMerchantVerificationWindow": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationAtStore": "Pembayaran di toko",
+  "@uiMerchantVerificationAtStore": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationUnpaid": "Rp30.000 · belum dibayar",
+  "@uiMerchantVerificationUnpaid": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationBuyer": "Nadia (contoh)",
+  "@uiMerchantVerificationBuyer": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationItem": "2 paket · Croissant isi krim",
+  "@uiMerchantVerificationItem": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationReady": "Siap diambil (contoh)",
+  "@uiMerchantVerificationReady": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationSuccess": "Simulasi pengambilan berhasil",
+  "@uiMerchantVerificationSuccess": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationSuccessBody": "2 paket diterima Nadia dalam simulasi.",
+  "@uiMerchantVerificationSuccessBody": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationNoTransaction": "Ini hanya contoh alur penyerahan makanan surplus. Tidak ada transaksi yang tercatat.",
+  "@uiMerchantVerificationNoTransaction": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationReturn": "Kembali ke antrean",
+  "@uiMerchantVerificationReturn": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationViewDetails": "Lihat rincian",
+  "@uiMerchantVerificationViewDetails": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationProduct": "Croissant isi krim",
+  "@uiMerchantVerificationProduct": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationPacks": "2 paket",
+  "@uiMerchantVerificationPacks": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationConfirmationTime": "Waktu konfirmasi contoh",
+  "@uiMerchantVerificationConfirmationTime": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationConfirmationDate": "14 Des · 18.42 WIB",
+  "@uiMerchantVerificationConfirmationDate": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationUsed": "Pesanan contoh sudah diambil",
+  "@uiMerchantVerificationUsed": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationUsedHelp": "Kode contoh ini sudah dipakai dalam simulasi ini.",
+  "@uiMerchantVerificationUsedHelp": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationViewOrderDetails": "Lihat rincian pesanan",
+  "@uiMerchantVerificationViewOrderDetails": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationUncertain": "Status belum terpastikan",
+  "@uiMerchantVerificationUncertain": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationUncertainHelp": "Contoh ketika koneksi terputus. Periksa status sebelum mencoba lagi.",
+  "@uiMerchantVerificationUncertainHelp": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationPending": "Menunggu pemeriksaan status contoh",
+  "@uiMerchantVerificationPending": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationDuplicateGuard": "Jangan serahkan pesanan yang sama dua kali.",
+  "@uiMerchantVerificationDuplicateGuard": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationStatusUnavailable": "Pemeriksaan status tidak tersedia dalam demo offline.",
+  "@uiMerchantVerificationStatusUnavailable": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationCheckStatus": "Periksa status",
+  "@uiMerchantVerificationCheckStatus": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationSupportUnavailable": "Bantuan toko tidak terhubung dalam demo offline.",
+  "@uiMerchantVerificationSupportUnavailable": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationStoreSupport": "Bantuan toko",
+  "@uiMerchantVerificationStoreSupport": {
+    "description": "Offline merchant pickup verification sample label."
   }
 }
