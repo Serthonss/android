@@ -185,3 +185,12 @@ Recovery email opens /recover and the example OTP screen; no email is sent.
 ## Integrated payment preview examples (PRs #39, #40, #43)
 
 The payment-status screen links to illustrative success and unsuccessful-payment layouts. Both are previews only: no charge, confirmed order, or server transaction is created. The success example handles multiple merchants without attributing their pickup times to one merchant. The unsuccessful example also lists merchants accurately. The checkout and failure screens can open the local payment-method selection preview; no payment method is saved or charged. These screens reconcile contributions from @Serthonss in PRs #39, #40, and #43.
+
+## Merchant example: simulated Surplus load failure
+
+From Kelola surplus, open Opsi pratinjau toko and select Simulasi gagal
+memuat. This is a local rendering mode of the existing merchant preview,
+not a network check or service status. Coba lagi returns to the normal
+sample list. The current preview has no saved-draft integration, so the
+draft action reports that this session has no saved drafts. The demo
+support action does not open an external contact or send anything.

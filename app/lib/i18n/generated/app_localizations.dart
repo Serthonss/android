@@ -2957,6 +2957,108 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Sample offer options'**
   String get uiDemoOfferOptions;
+
+  /// Text for the explicitly simulated Surplus loading failure.
+  ///
+  /// In en, this message translates to:
+  /// **'Merchant preview options'**
+  String get merchantFailureMenu;
+
+  /// Text for the explicitly simulated Surplus loading failure.
+  ///
+  /// In en, this message translates to:
+  /// **'Simulate loading failure'**
+  String get merchantFailureEntry;
+
+  /// Text for the explicitly simulated Surplus loading failure.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to sample offers'**
+  String get merchantFailureBack;
+
+  /// Text for the explicitly simulated Surplus loading failure.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn’t load offers'**
+  String get merchantFailureTitle;
+
+  /// Text for the explicitly simulated Surplus loading failure.
+  ///
+  /// In en, this message translates to:
+  /// **'This is a simulated loading failure. Retry returns to the sample list without contacting a server.'**
+  String get merchantFailureDescription;
+
+  /// Text for the explicitly simulated Surplus loading failure.
+  ///
+  /// In en, this message translates to:
+  /// **'Retry'**
+  String get merchantFailureRetry;
+
+  /// Text for the explicitly simulated Surplus loading failure.
+  ///
+  /// In en, this message translates to:
+  /// **'Open saved drafts'**
+  String get merchantFailureOpenDraft;
+
+  /// Text for the explicitly simulated Surplus loading failure.
+  ///
+  /// In en, this message translates to:
+  /// **'No drafts are saved in this preview session.'**
+  String get merchantFailureNoDraft;
+
+  /// Text for the explicitly simulated Surplus loading failure.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact us (demo)'**
+  String get merchantFailureSupport;
+
+  /// Text for the explicitly simulated Surplus loading failure.
+  ///
+  /// In en, this message translates to:
+  /// **'Merchant support is not connected in this simulation.'**
+  String get merchantFailureNoSupport;
+
+  /// Text for the explicitly simulated Surplus loading failure.
+  ///
+  /// In en, this message translates to:
+  /// **'This merchant area is not connected in the simulation.'**
+  String get merchantFailureOtherArea;
+
+  /// Text for the explicitly simulated Surplus loading failure.
+  ///
+  /// In en, this message translates to:
+  /// **'Active'**
+  String get merchantFailureTabActive;
+
+  /// Text for the explicitly simulated Surplus loading failure.
+  ///
+  /// In en, this message translates to:
+  /// **'Drafts'**
+  String get merchantFailureTabDraft;
+
+  /// Text for the explicitly simulated Surplus loading failure.
+  ///
+  /// In en, this message translates to:
+  /// **'Closed'**
+  String get merchantFailureTabClosed;
+
+  /// Text for the explicitly simulated Surplus loading failure.
+  ///
+  /// In en, this message translates to:
+  /// **'Offers'**
+  String get merchantFailureNavSurplus;
+
+  /// Text for the explicitly simulated Surplus loading failure.
+  ///
+  /// In en, this message translates to:
+  /// **'Results'**
+  String get merchantFailureNavResults;
+
+  /// Text for the explicitly simulated Surplus loading failure.
+  ///
+  /// In en, this message translates to:
+  /// **'Store'**
+  String get merchantFailureNavStore;
 }
 
 class _AppLocalizationsDelegate

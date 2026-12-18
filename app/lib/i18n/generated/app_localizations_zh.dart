@@ -1529,6 +1529,57 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get uiDemoOfferOptions => '示例商品选项';
+
+  @override
+  String get merchantFailureMenu => '商家预览选项';
+
+  @override
+  String get merchantFailureEntry => '模拟加载失败';
+
+  @override
+  String get merchantFailureBack => '返回示例优惠列表';
+
+  @override
+  String get merchantFailureTitle => '优惠加载失败';
+
+  @override
+  String get merchantFailureDescription => '这是加载失败的模拟画面。点击重试可返回示例列表，不会连接服务器。';
+
+  @override
+  String get merchantFailureRetry => '重试';
+
+  @override
+  String get merchantFailureOpenDraft => '打开已保存的草稿';
+
+  @override
+  String get merchantFailureNoDraft => '本次预览会话中没有已保存的草稿。';
+
+  @override
+  String get merchantFailureSupport => '联系我们（演示）';
+
+  @override
+  String get merchantFailureNoSupport => '此模拟画面未连接商家客服。';
+
+  @override
+  String get merchantFailureOtherArea => '此模拟画面未连接该商家功能。';
+
+  @override
+  String get merchantFailureTabActive => '进行中';
+
+  @override
+  String get merchantFailureTabDraft => '草稿';
+
+  @override
+  String get merchantFailureTabClosed => '已关闭';
+
+  @override
+  String get merchantFailureNavSurplus => '余量';
+
+  @override
+  String get merchantFailureNavResults => '结果';
+
+  @override
+  String get merchantFailureNavStore => '店铺';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -3055,4 +3106,55 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get uiDemoOfferOptions => '示例商品选项';
+
+  @override
+  String get merchantFailureMenu => '商家预览选项';
+
+  @override
+  String get merchantFailureEntry => '模拟加载失败';
+
+  @override
+  String get merchantFailureBack => '返回示例优惠列表';
+
+  @override
+  String get merchantFailureTitle => '优惠加载失败';
+
+  @override
+  String get merchantFailureDescription => '这是加载失败的模拟画面。点击重试可返回示例列表，不会连接服务器。';
+
+  @override
+  String get merchantFailureRetry => '重试';
+
+  @override
+  String get merchantFailureOpenDraft => '打开已保存的草稿';
+
+  @override
+  String get merchantFailureNoDraft => '本次预览会话中没有已保存的草稿。';
+
+  @override
+  String get merchantFailureSupport => '联系我们（演示）';
+
+  @override
+  String get merchantFailureNoSupport => '此模拟画面未连接商家客服。';
+
+  @override
+  String get merchantFailureOtherArea => '此模拟画面未连接该商家功能。';
+
+  @override
+  String get merchantFailureTabActive => '进行中';
+
+  @override
+  String get merchantFailureTabDraft => '草稿';
+
+  @override
+  String get merchantFailureTabClosed => '已关闭';
+
+  @override
+  String get merchantFailureNavSurplus => '余量';
+
+  @override
+  String get merchantFailureNavResults => '结果';
+
+  @override
+  String get merchantFailureNavStore => '店铺';
 }

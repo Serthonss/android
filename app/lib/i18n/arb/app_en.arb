@@ -1989,5 +1989,73 @@
   "uiDemoOfferOptions": "Sample offer options",
   "@uiDemoOfferOptions": {
     "description": "Merchant preview label."
+  },
+  "merchantFailureMenu": "Merchant preview options",
+  "@merchantFailureMenu": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureEntry": "Simulate loading failure",
+  "@merchantFailureEntry": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureBack": "Back to sample offers",
+  "@merchantFailureBack": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureTitle": "Couldn’t load offers",
+  "@merchantFailureTitle": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureDescription": "This is a simulated loading failure. Retry returns to the sample list without contacting a server.",
+  "@merchantFailureDescription": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureRetry": "Retry",
+  "@merchantFailureRetry": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureOpenDraft": "Open saved drafts",
+  "@merchantFailureOpenDraft": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureNoDraft": "No drafts are saved in this preview session.",
+  "@merchantFailureNoDraft": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureSupport": "Contact us (demo)",
+  "@merchantFailureSupport": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureNoSupport": "Merchant support is not connected in this simulation.",
+  "@merchantFailureNoSupport": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureOtherArea": "This merchant area is not connected in the simulation.",
+  "@merchantFailureOtherArea": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureTabActive": "Active",
+  "@merchantFailureTabActive": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureTabDraft": "Drafts",
+  "@merchantFailureTabDraft": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureTabClosed": "Closed",
+  "@merchantFailureTabClosed": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureNavSurplus": "Offers",
+  "@merchantFailureNavSurplus": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureNavResults": "Results",
+  "@merchantFailureNavResults": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureNavStore": "Store",
+  "@merchantFailureNavStore": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
   }
 }

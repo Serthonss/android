@@ -1601,4 +1601,59 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get uiDemoOfferOptions => 'Opsi penawaran contoh';
+
+  @override
+  String get merchantFailureMenu => 'Opsi pratinjau toko';
+
+  @override
+  String get merchantFailureEntry => 'Simulasi gagal memuat';
+
+  @override
+  String get merchantFailureBack => 'Kembali ke daftar contoh';
+
+  @override
+  String get merchantFailureTitle => 'Gagal memuat penawaran';
+
+  @override
+  String get merchantFailureDescription =>
+      'Ini simulasi gagal memuat. Coba lagi untuk kembali ke daftar contoh tanpa menghubungi server.';
+
+  @override
+  String get merchantFailureRetry => 'Coba lagi';
+
+  @override
+  String get merchantFailureOpenDraft => 'Buka draf tersimpan';
+
+  @override
+  String get merchantFailureNoDraft =>
+      'Tidak ada draf yang tersimpan dalam sesi pratinjau ini.';
+
+  @override
+  String get merchantFailureSupport => 'Hubungi kami (demo)';
+
+  @override
+  String get merchantFailureNoSupport =>
+      'Kontak bantuan toko tidak tersambung dalam simulasi ini.';
+
+  @override
+  String get merchantFailureOtherArea =>
+      'Bagian toko ini tidak tersambung dalam simulasi.';
+
+  @override
+  String get merchantFailureTabActive => 'Aktif';
+
+  @override
+  String get merchantFailureTabDraft => 'Draf';
+
+  @override
+  String get merchantFailureTabClosed => 'Ditutup';
+
+  @override
+  String get merchantFailureNavSurplus => 'Surplus';
+
+  @override
+  String get merchantFailureNavResults => 'Hasil';
+
+  @override
+  String get merchantFailureNavStore => 'Toko';
 }
