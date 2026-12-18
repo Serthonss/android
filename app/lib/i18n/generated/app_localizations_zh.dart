@@ -1708,6 +1708,36 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get uiMerchantVerificationStoreSupport => '店铺支持';
+
+  @override
+  String get merchantQueuePreparing => '准备中（2）';
+
+  @override
+  String get merchantQueueReady => '待取餐';
+
+  @override
+  String get merchantQueueEmptyTitle => '取餐队列为空';
+
+  @override
+  String get merchantQueueEmptyDetails => '此示例中没有等待领取的订单。';
+
+  @override
+  String get merchantQueueEmptyNote => '没有已记录的示例取餐。';
+
+  @override
+  String get merchantQueueViewCompleted => '查看已完成订单';
+
+  @override
+  String get merchantQueueManageOffers => '管理优惠';
+
+  @override
+  String get merchantQueueCompletedEmpty => '此示例中没有已完成的订单。';
+
+  @override
+  String get merchantNavSurplus => '剩余食品';
+
+  @override
+  String get merchantNavResults => '经营结果';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -3413,4 +3443,34 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get uiMerchantVerificationStoreSupport => '店铺支持';
+
+  @override
+  String get merchantQueuePreparing => '准备中（2）';
+
+  @override
+  String get merchantQueueReady => '待取餐';
+
+  @override
+  String get merchantQueueEmptyTitle => '取餐队列为空';
+
+  @override
+  String get merchantQueueEmptyDetails => '此示例中没有等待领取的订单。';
+
+  @override
+  String get merchantQueueEmptyNote => '没有已记录的示例取餐。';
+
+  @override
+  String get merchantQueueViewCompleted => '查看已完成订单';
+
+  @override
+  String get merchantQueueManageOffers => '管理优惠';
+
+  @override
+  String get merchantQueueCompletedEmpty => '此示例中没有已完成的订单。';
+
+  @override
+  String get merchantNavSurplus => '剩余食品';
+
+  @override
+  String get merchantNavResults => '经营结果';
 }

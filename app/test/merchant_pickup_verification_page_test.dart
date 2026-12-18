@@ -24,7 +24,7 @@ void main() {
       await tester.tap(find.text('Pesanan').last);
       await tester.pumpAndSettle();
       await _tap(tester, 'Siap Diambil');
-      await _tap(tester, 'Cek kode');
+      await _openVerificationFromEmptyQueue(tester);
       expect(find.byType(MerchantPickupVerificationPage), findsOneWidget);
       final page = tester.element(find.byType(MerchantPickupVerificationPage));
       expect(
@@ -44,7 +44,7 @@ void main() {
         find.text('Belum ada pesanan siap diambil dalam contoh ini.'),
         findsOneWidget,
       );
-      await _tap(tester, 'Cek kode');
+      await _openVerificationFromEmptyQueue(tester);
       await _check(tester, '000000');
       expect(find.text('Verifikasi Pengambilan'), findsOneWidget);
     },
@@ -196,6 +196,13 @@ Future<void> _pumpPreview(
     home: const MerchantPickupVerificationPage(),
   ),
 );
+
+Future<void> _openVerificationFromEmptyQueue(WidgetTester tester) async {
+  final action = find.byTooltip('Cek kode');
+  await _show(tester, action);
+  await tester.tap(action);
+  await tester.pumpAndSettle();
+}
 
 Future<void> _confirm(WidgetTester tester) async {
   await _tap(tester, 'Jumlah dan makanan contoh sudah sesuai.');

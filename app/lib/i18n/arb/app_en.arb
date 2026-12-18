@@ -2225,5 +2225,15 @@
   "uiMerchantVerificationStoreSupport": "Store support",
   "@uiMerchantVerificationStoreSupport": {
     "description": "Offline merchant pickup verification sample label."
-  }
+  },
+  "merchantQueuePreparing": "Preparing (2)",
+  "merchantQueueReady": "Ready for pickup",
+  "merchantQueueEmptyTitle": "No orders ready for pickup",
+  "merchantQueueEmptyDetails": "No example orders are waiting to be picked up.",
+  "merchantQueueEmptyNote": "No example pickups are recorded.",
+  "merchantQueueViewCompleted": "View completed orders",
+  "merchantQueueManageOffers": "Manage offers",
+  "merchantQueueCompletedEmpty": "There are no completed orders in this example.",
+  "merchantNavSurplus": "Surplus food",
+  "merchantNavResults": "Results"
 }

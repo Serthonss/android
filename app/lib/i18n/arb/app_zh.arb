@@ -2225,5 +2225,15 @@
   "uiMerchantVerificationStoreSupport": "店铺支持",
   "@uiMerchantVerificationStoreSupport": {
     "description": "Offline merchant pickup verification sample label."
-  }
+  },
+  "merchantQueuePreparing": "准备中（2）",
+  "merchantQueueReady": "待取餐",
+  "merchantQueueEmptyTitle": "取餐队列为空",
+  "merchantQueueEmptyDetails": "此示例中没有等待领取的订单。",
+  "merchantQueueEmptyNote": "没有已记录的示例取餐。",
+  "merchantQueueViewCompleted": "查看已完成订单",
+  "merchantQueueManageOffers": "管理优惠",
+  "merchantQueueCompletedEmpty": "此示例中没有已完成的订单。",
+  "merchantNavSurplus": "剩余食品",
+  "merchantNavResults": "经营结果"
 }

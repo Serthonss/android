@@ -1799,4 +1799,36 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get uiMerchantVerificationStoreSupport => 'Bantuan toko';
+
+  @override
+  String get merchantQueuePreparing => 'Disiapkan (2)';
+
+  @override
+  String get merchantQueueReady => 'Siap Diambil';
+
+  @override
+  String get merchantQueueEmptyTitle => 'Antrean siap diambil kosong';
+
+  @override
+  String get merchantQueueEmptyDetails =>
+      'Belum ada pesanan siap diambil dalam contoh ini.';
+
+  @override
+  String get merchantQueueEmptyNote => 'Tidak ada catatan pengambilan demo.';
+
+  @override
+  String get merchantQueueViewCompleted => 'Lihat pesanan selesai';
+
+  @override
+  String get merchantQueueManageOffers => 'Kelola penawaran';
+
+  @override
+  String get merchantQueueCompletedEmpty =>
+      'Belum ada pesanan selesai dalam contoh ini.';
+
+  @override
+  String get merchantNavSurplus => 'Surplus';
+
+  @override
+  String get merchantNavResults => 'Hasil';
 }
