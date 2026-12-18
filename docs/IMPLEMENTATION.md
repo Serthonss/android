@@ -185,3 +185,11 @@ Recovery email opens /recover and the example OTP screen; no email is sent.
 ## Integrated payment preview examples (PRs #39, #40, #43)
 
 The payment-status screen links to illustrative success and unsuccessful-payment layouts. Both are previews only: no charge, confirmed order, or server transaction is created. The success example handles multiple merchants without attributing their pickup times to one merchant. The unsuccessful example also lists merchants accurately. The checkout and failure screens can open the local payment-method selection preview; no payment method is saved or charged. These screens reconcile contributions from @Serthonss in PRs #39, #40, and #43.
+
+## Merchant example: offer management
+
+From Kelola surplus, open an active sample offer menu and select Kelola
+penawaran. The detail shows example prices, counts, and pickup hours. Pause
+and resume only change the detail page while it is open; the main list and
+quantities do not change. No real offer is edited, published, shared, or
+ordered, and the example provides no food-safety guidance.

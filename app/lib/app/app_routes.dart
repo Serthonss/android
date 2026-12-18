@@ -82,6 +82,10 @@ abstract final class AppRoutes {
   /// Illustrative merchant surplus dashboard; no inventory is connected.
   static const merchantSurplusPreview = '/merchant/surplus-preview';
 
+  /// A simulated active/paused merchant offer detail; no live management.
+  static const merchantOfferManagementPreview =
+      '/merchant/offer-management-preview';
+
   /// Display-only profile example; no account data is loaded.
   static const profile = '/profile';
 

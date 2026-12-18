@@ -1989,5 +1989,32 @@
   "uiDemoOfferOptions": "Opsi penawaran contoh",
   "@uiDemoOfferOptions": {
     "description": "Merchant preview label."
-  }
+  },
+  "merchantManageTitle": "Kelola penawaran",
+  "merchantManageMerchant": "Toko Roti Sore · Medan",
+  "merchantManageDemo": "Simulasi toko. Tidak ada perubahan pada stok, pesanan, atau penawaran nyata.",
+  "merchantManageCroissant": "Croissant isi krim",
+  "merchantManageChocolate": "Roti isi cokelat",
+  "merchantManageActive": "Aktif (contoh)",
+  "merchantManagePaused": "Dijeda (contoh)",
+  "merchantManageActiveTitle": "Penawaran contoh aktif",
+  "merchantManagePausedTitle": "Penawaran contoh dijeda",
+  "merchantManageActiveDescription": "Hanya status pada pratinjau ini, bukan penawaran yang diterbitkan.",
+  "merchantManagePausedDescription": "Jeda hanya ditampilkan di halaman ini.",
+  "merchantManageDismiss": "Tutup pemberitahuan",
+  "merchantManageAvailable": "Tersedia",
+  "merchantManageReserved": "Dipesan",
+  "merchantManagePickedUp": "Diambil",
+  "merchantManageSampleStats": "Jumlah contoh · stok tidak dapat diubah di sini",
+  "merchantManageDetails": "Rincian penawaran contoh",
+  "merchantManagePickup": "Jadwal pengambilan contoh · 18.00–20.00 WIB",
+  "merchantManageConsume": "Batas konsumsi tidak ditetapkan dalam simulasi.",
+  "merchantManageStorage": "Tidak ada panduan penyimpanan atau penanganan makanan.",
+  "merchantManagePause": "Jeda penawaran contoh",
+  "merchantManageResume": "Aktifkan kembali contoh",
+  "merchantManagePauseQuestion": "Jeda penawaran contoh?",
+  "merchantManagePauseExplanation": "Simulasi hanya mengubah label di halaman ini. Tidak ada pesanan atau stok yang berubah.",
+  "merchantManageCancel": "Batal",
+  "merchantManageBack": "Kembali ke surplus",
+  "merchantManageUnavailable": "Contoh penawaran tidak tersedia."
 }
