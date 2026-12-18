@@ -1989,5 +1989,32 @@
   "uiDemoOfferOptions": "示例商品选项",
   "@uiDemoOfferOptions": {
     "description": "Merchant preview label."
-  }
+  },
+  "merchantManageTitle": "管理优惠",
+  "merchantManageMerchant": "Toko Roti Sore · 棉兰",
+  "merchantManageDemo": "店铺模拟。不会更改实际库存、订单或优惠。",
+  "merchantManageCroissant": "奶油可颂",
+  "merchantManageChocolate": "巧克力夹心面包",
+  "merchantManageActive": "已启用（示例）",
+  "merchantManagePaused": "已暂停（示例）",
+  "merchantManageActiveTitle": "示例优惠已启用",
+  "merchantManagePausedTitle": "示例优惠已暂停",
+  "merchantManageActiveDescription": "这只是预览状态，并非已发布的优惠。",
+  "merchantManagePausedDescription": "暂停状态仅显示于此页面。",
+  "merchantManageDismiss": "关闭提示",
+  "merchantManageAvailable": "可用",
+  "merchantManageReserved": "已预订",
+  "merchantManagePickedUp": "已取货",
+  "merchantManageSampleStats": "示例数量 · 无法在此修改库存",
+  "merchantManageDetails": "示例优惠详情",
+  "merchantManagePickup": "示例取货时段 · 印尼西部时间 18:00–20:00",
+  "merchantManageConsume": "此模拟未设置食用期限。",
+  "merchantManageStorage": "未提供食物储存或处理建议。",
+  "merchantManagePause": "暂停示例优惠",
+  "merchantManageResume": "重新启用示例优惠",
+  "merchantManagePauseQuestion": "要暂停示例优惠吗？",
+  "merchantManagePauseExplanation": "此模拟只会更改本页标签，不会影响订单或库存。",
+  "merchantManageCancel": "取消",
+  "merchantManageBack": "返回剩余食品",
+  "merchantManageUnavailable": "优惠示例不可用。"
 }

@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
+import 'package:pangankita/app/app_routes.dart';
 import 'package:pangankita/app/pangan_kita_theme.dart';
+import 'package:pangankita/features/merchant_preview/merchant_offer_example.dart';
+import 'package:pangankita/i18n/generated/app_localizations.dart';
 import 'package:pangankita/i18n/i18n_text.dart';
 import 'package:pangankita/shared/demo_notice.dart';
+import 'package:pangankita/shared/format_rupiah.dart';
 
 const _ink = Color(0xFF102638);
 const _muted = Color(0xFF5F6874);
@@ -179,17 +183,13 @@ class _ActiveListings extends StatelessWidget {
       _SurplusItem(
         name: 'Croissant isi krim',
         image: 'assets/prototype/store-croissants.webp',
-        price: 'Rp15.000',
-        oldPrice: 'Rp30.000',
-        count: '3 tersedia · 4 dipesan',
+        example: MerchantOfferExample.croissant,
       ),
       Divider(height: 20),
       _SurplusItem(
         name: 'Roti isi cokelat',
         image: 'assets/prototype/roti.webp',
-        price: 'Rp10.000',
-        oldPrice: 'Rp20.000',
-        count: '5 tersedia · 2 dipesan',
+        example: MerchantOfferExample.chocolate,
       ),
       Divider(height: 20),
       Row(
@@ -318,19 +318,18 @@ class _SurplusTabs extends StatelessWidget {
 }
 
 class _SurplusItem extends StatelessWidget {
-  const new({
-    required this.name,
-    required this.image,
-    required this.price,
-    required this.oldPrice,
-    required this.count,
-  });
+  const new({required this.name, required this.image, required this.example});
 
   final String name;
   final String image;
-  final String price;
-  final String oldPrice;
-  final String count;
+  final MerchantOfferExample example;
+
+  void _openDetails(BuildContext context) => Navigator.of(context)
+      .pushNamed<void>(
+        AppRoutes.merchantOfferManagementPreview,
+        arguments: example,
+      )
+      .ignore();
 
   @override
   Widget build(BuildContext context) => Row(
@@ -349,19 +348,23 @@ class _SurplusItem extends StatelessWidget {
       Expanded(
         child: _SurplusItemDetails(
           name: name,
-          price: price,
-          oldPrice: oldPrice,
-          count: count,
+          price: formatRupiah(example.priceRupiah),
+          oldPrice: formatRupiah(example.originalPriceRupiah),
+          count: '${example.available} tersedia · ${example.reserved} dipesan',
         ),
       ),
       PopupMenuButton<String>(
         tooltip: translateDisplayText(context, 'Opsi penawaran contoh'),
-        onSelected: (_) => DemoNotice.show(
-          context,
-          'Mengelola penawaran belum tersedia dalam pratinjau ini.',
-        ),
+        onSelected: (_) => _openDetails(context),
         itemBuilder: (context) => [
-          const PopupMenuItem(value: 'edit', child: I18nText('Edit penawaran')),
+          PopupMenuItem(
+            value: 'manage',
+            child: Text(
+              (AppLocalizations.of(context) ??
+                      lookupAppLocalizations(const Locale('id')))
+                  .merchantManageTitle,
+            ),
+          ),
         ],
       ),
     ],
