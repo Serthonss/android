@@ -2,8 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:pangankita/app/app_routes.dart';
 import 'package:pangankita/app/pangan_kita_theme.dart';
 import 'package:pangankita/features/merchant_preview/merchant_offer_draft.dart';
-import 'package:pangankita/i18n/i18n_text.dart';
+import 'package:pangankita/i18n/i18n.dart';
 import 'package:pangankita/shared/demo_notice.dart';
+
+part 'surplus_empty_preview.dart';
 
 const _ink = Color(0xFF102638);
 const _muted = Color(0xFF5F6874);
@@ -25,13 +27,46 @@ class SurplusPage extends StatefulWidget {
 }
 
 class _SurplusPageState extends State<SurplusPage> {
+  static const _closedTab = 2;
+  static const _titleSize = 25.0;
+  static const _tallTitleThreshold = 34.0;
+  static const _twoLineTitleAllowance = 28.0;
+
   int _tab = 0;
+  bool _showEmpty = false;
   final _offerDraft = ValueNotifier<MerchantOfferDraft?>(null);
+  final _freshDraft = ValueNotifier<MerchantOfferDraft?>(null);
 
   @override
   void dispose() {
     _offerDraft.dispose();
+    _freshDraft.dispose();
     super.dispose();
+  }
+
+  void _openEmpty() => setState(() => _showEmpty = true);
+
+  void _closeEmpty() => setState(() => _showEmpty = false);
+
+  void _openClosedTab() => setState(() {
+    _tab = _closedTab;
+    _showEmpty = false;
+  });
+
+  void _onBack() {
+    if (_showEmpty) {
+      _closeEmpty();
+    } else {
+      Navigator.pop(context);
+    }
+  }
+
+  double? _emptyToolbarHeight(BuildContext context) {
+    if (!_showEmpty) return null;
+    final scale = MediaQuery.textScalerOf(context).scale(_titleSize);
+    return scale > _tallTitleThreshold
+        ? scale * 2 + _twoLineTitleAllowance
+        : null;
   }
 
   void _storeUnavailable() => DemoNotice.show(
@@ -45,82 +80,169 @@ class _SurplusPageState extends State<SurplusPage> {
     arguments: _offerDraft,
   ).ignore();
 
+  String get _backTooltip => _showEmpty
+      ? _surplusEmptyCopy(context).merchantEmptyBack
+      : translateDisplayText(context, 'Kembali ke Home pembeli');
+
+  Future<void> _openFreshOffer() async {
+    _freshDraft.value = null;
+    await Navigator.pushNamed<void>(
+      context,
+      AppRoutes.merchantOfferEditorPreview,
+      arguments: _freshDraft,
+    );
+    if (!mounted) return;
+    final saved = _freshDraft.value;
+    if (saved != null) _offerDraft.value = saved;
+  }
+
   @override
-  Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(
-      leading: IconButton(
-        tooltip: translateDisplayText(context, 'Kembali ke Home pembeli'),
-        onPressed: () => Navigator.pop(context),
-        icon: const Icon(Icons.arrow_back),
-      ),
-      title: const I18nText('Kelola surplus'),
-      titleTextStyle: const TextStyle(
-        fontFamily: PanganKitaTheme.emphasisFontFamily,
-        fontSize: 25,
-        fontWeight: FontWeight.w700,
-        color: _ink,
-      ),
-      actions: [
-        IconButton(
-          tooltip: translateDisplayText(context, 'Toko contoh'),
-          onPressed: _storeUnavailable,
-          icon: const Icon(Icons.storefront_outlined),
+  Widget build(BuildContext context) => PopScope<void>(
+    canPop: !_showEmpty,
+    onPopInvokedWithResult: (didPop, _) {
+      if (!didPop && _showEmpty) _closeEmpty();
+    },
+    child: Scaffold(
+      appBar: AppBar(
+        leading: IconButton(
+          tooltip: _backTooltip,
+          onPressed: _onBack,
+          icon: const Icon(Icons.arrow_back),
         ),
-      ],
-    ),
-    body: SafeArea(
-      child: Column(
-        children: [
-          Expanded(
-            child: _SurplusOverview(
-              selected: _tab,
-              onSelected: (value) => setState(() => _tab = value),
+        toolbarHeight: _emptyToolbarHeight(context),
+        title: I18nText('Kelola surplus', maxLines: _showEmpty ? 2 : null),
+        titleTextStyle: const TextStyle(
+          fontFamily: PanganKitaTheme.emphasisFontFamily,
+          fontSize: _titleSize,
+          fontWeight: FontWeight.w700,
+          color: _ink,
+        ),
+        actions: [
+          if (!_showEmpty) ...[
+            IconButton(
+              tooltip: translateDisplayText(context, 'Toko contoh'),
+              onPressed: _storeUnavailable,
+              icon: const Icon(Icons.storefront_outlined),
             ),
-          ),
-          Padding(
-            padding: const EdgeInsets.fromLTRB(20, 10, 20, 12),
-            child: FilledButton.icon(
-              onPressed: _openOfferEditor,
-              icon: const Icon(Icons.add),
-              label: const I18nText('Tambah makanan'),
-            ),
-          ),
+            _SurplusEmptyMenu(onOpen: _openEmpty),
+          ],
         ],
       ),
+      body: SafeArea(
+        child: _showEmpty
+            ? _SurplusEmptyPreview(
+                drafts: _offerDraft,
+                onAdd: () => _openFreshOffer().ignore(),
+                onResume: _openOfferEditor,
+                onClosed: _openClosedTab,
+              )
+            : _SurplusAvailablePanel(
+                selected: _tab,
+                onSelected: (value) => setState(() => _tab = value),
+                onCreate: _openOfferEditor,
+              ),
+      ),
+      bottomNavigationBar: _SellerBottomNav(emptyPreview: _showEmpty),
     ),
-    bottomNavigationBar: const _SellerBottomNav(),
   );
 }
 
-class _SellerBottomNav extends StatelessWidget {
-  const new();
+enum _SurplusEmptyOption { empty }
+
+class _SurplusEmptyMenu extends StatelessWidget {
+  const new({required this.onOpen});
+
+  final VoidCallback onOpen;
 
   @override
-  Widget build(BuildContext context) => NavigationBar(
-    onDestinationSelected: (index) {
-      if (index == 0) return;
-      DemoNotice.show(context, 'Halaman toko ini belum tersedia.');
-    },
-    destinations: const [
-      NavigationDestination(
-        icon: Icon(Icons.inventory_2_outlined),
-        selectedIcon: Icon(Icons.inventory_2),
-        label: 'Surplus',
+  Widget build(BuildContext context) {
+    final copy = _surplusEmptyCopy(context);
+
+    return PopupMenuButton<_SurplusEmptyOption>(
+      tooltip: copy.merchantEmptyMenu,
+      onSelected: (_) => onOpen(),
+      itemBuilder: (context) => [
+        PopupMenuItem(
+          value: _SurplusEmptyOption.empty,
+          child: Text(copy.merchantEmptyEntry),
+        ),
+      ],
+    );
+  }
+}
+
+class _SurplusAvailablePanel extends StatelessWidget {
+  const new({
+    required this.selected,
+    required this.onSelected,
+    required this.onCreate,
+  });
+
+  final int selected;
+  final ValueChanged<int> onSelected;
+  final VoidCallback onCreate;
+
+  @override
+  Widget build(BuildContext context) => Column(
+    children: [
+      Expanded(
+        child: _SurplusOverview(selected: selected, onSelected: onSelected),
       ),
-      NavigationDestination(
-        icon: Icon(Icons.shopping_bag_outlined),
-        label: 'Pesanan',
-      ),
-      NavigationDestination(
-        icon: Icon(Icons.bar_chart_outlined),
-        label: 'Hasil',
-      ),
-      NavigationDestination(
-        icon: Icon(Icons.storefront_outlined),
-        label: 'Toko',
+      Padding(
+        padding: const EdgeInsets.fromLTRB(20, 10, 20, 12),
+        child: FilledButton.icon(
+          onPressed: onCreate,
+          icon: const Icon(Icons.add),
+          label: const I18nText('Tambah makanan'),
+        ),
       ),
     ],
   );
+}
+
+AppLocalizations _surplusEmptyCopy(BuildContext context) =>
+    context.i18n ?? lookupAppLocalizations(const Locale('id'));
+
+class _SellerBottomNav extends StatelessWidget {
+  const new({required this.emptyPreview});
+
+  final bool emptyPreview;
+
+  void _showUnavailable(BuildContext context, int index) {
+    if (index == 0) return;
+    final message = emptyPreview
+        ? _surplusEmptyCopy(context).merchantEmptyOtherArea
+        : 'Halaman toko ini belum tersedia.';
+    DemoNotice.show(context, message);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final copy = emptyPreview ? _surplusEmptyCopy(context) : null;
+
+    return NavigationBar(
+      onDestinationSelected: (index) => _showUnavailable(context, index),
+      destinations: [
+        NavigationDestination(
+          icon: const Icon(Icons.inventory_2_outlined),
+          selectedIcon: const Icon(Icons.inventory_2),
+          label: copy?.merchantEmptyNavSurplus ?? 'Surplus',
+        ),
+        NavigationDestination(
+          icon: const Icon(Icons.shopping_bag_outlined),
+          label: copy?.navOrders ?? 'Pesanan',
+        ),
+        NavigationDestination(
+          icon: const Icon(Icons.bar_chart_outlined),
+          label: copy?.merchantEmptyNavResults ?? 'Hasil',
+        ),
+        NavigationDestination(
+          icon: const Icon(Icons.storefront_outlined),
+          label: copy?.merchantEmptyNavStore ?? 'Toko',
+        ),
+      ],
+    );
+  }
 }
 
 class _SurplusOverview extends StatelessWidget {

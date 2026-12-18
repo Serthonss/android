@@ -1703,4 +1703,68 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get merchantOfferDiscountError =>
       'Harga surplus harus di bawah harga awal.';
+
+  @override
+  String get merchantEmptyMenu => 'Opsi pratinjau toko';
+
+  @override
+  String get merchantEmptyEntry => 'Simulasi surplus kosong';
+
+  @override
+  String get merchantEmptyBack => 'Kembali ke daftar contoh';
+
+  @override
+  String get merchantEmptyTitle => 'Belum ada penawaran aktif';
+
+  @override
+  String get merchantEmptyNotice =>
+      'Contoh tab Aktif kosong. Daftar penawaran biasa tidak diubah.';
+
+  @override
+  String get merchantEmptyChecklist => 'Siapkan 3 hal untuk contoh';
+
+  @override
+  String get merchantEmptyPhoto => 'Foto dan deskripsi contoh';
+
+  @override
+  String get merchantEmptyTiming => 'Jadwal pengambilan dan batas waktu contoh';
+
+  @override
+  String get merchantEmptyPriceQuantity => 'Harga surplus dan jumlah contoh';
+
+  @override
+  String get merchantEmptyAdd => 'Tambah makanan';
+
+  @override
+  String get merchantEmptyResume => 'Lanjutkan draf tersimpan';
+
+  @override
+  String get merchantEmptyNoDraft =>
+      'Belum ada draf tersimpan di sesi pratinjau ini.';
+
+  @override
+  String get merchantEmptyReplacementNote =>
+      'Menyimpan draf baru akan menggantikan draf contoh sesi ini.';
+
+  @override
+  String get merchantEmptyTabActive => 'Aktif';
+
+  @override
+  String get merchantEmptyTabDraft => 'Draf';
+
+  @override
+  String get merchantEmptyTabClosed => 'Ditutup';
+
+  @override
+  String get merchantEmptyNavSurplus => 'Surplus';
+
+  @override
+  String get merchantEmptyNavResults => 'Hasil';
+
+  @override
+  String get merchantEmptyNavStore => 'Toko';
+
+  @override
+  String get merchantEmptyOtherArea =>
+      'Bagian toko ini tidak tersambung dalam contoh.';
 }
