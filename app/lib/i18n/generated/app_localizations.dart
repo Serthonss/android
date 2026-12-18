@@ -3117,14 +3117,8 @@ abstract class AppLocalizations {
   /// Merchant offer editor preview: Next.
   ///
   /// In en, this message translates to:
-  /// **'Continue to timing & storage'**
+  /// **'Review this offer'**
   String get merchantOfferNext;
-
-  /// Merchant offer editor preview: NextUnavailable.
-  ///
-  /// In en, this message translates to:
-  /// **'Timing and storage are not available yet. No offer was published.'**
-  String get merchantOfferNextUnavailable;
 
   /// Merchant offer editor preview: Required.
   ///
@@ -3143,6 +3137,108 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Surplus price must be below the original price.'**
   String get merchantOfferDiscountError;
+
+  /// Merchant offer review preview: Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Review offer'**
+  String get merchantReviewTitle;
+
+  /// Merchant offer review preview: Subtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Double-check the offer details in this draft.'**
+  String get merchantReviewSubtitle;
+
+  /// Merchant offer review preview: Draft.
+  ///
+  /// In en, this message translates to:
+  /// **'Draft · Not visible to customers'**
+  String get merchantReviewDraft;
+
+  /// Merchant offer review preview: Packages.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{1 pack in this draft} other{{count} packs in this draft}}'**
+  String merchantReviewPackages(int count);
+
+  /// Merchant offer review preview: Details.
+  ///
+  /// In en, this message translates to:
+  /// **'Offer details'**
+  String get merchantReviewDetails;
+
+  /// Merchant offer review preview: Pickup.
+  ///
+  /// In en, this message translates to:
+  /// **'Pickup'**
+  String get merchantReviewPickup;
+
+  /// Merchant offer review preview: Preparation.
+  ///
+  /// In en, this message translates to:
+  /// **'Preparation time'**
+  String get merchantReviewPreparation;
+
+  /// Merchant offer review preview: ConsumeBy.
+  ///
+  /// In en, this message translates to:
+  /// **'Store-provided consume-by time'**
+  String get merchantReviewConsumeBy;
+
+  /// Merchant offer review preview: Storage.
+  ///
+  /// In en, this message translates to:
+  /// **'Storage'**
+  String get merchantReviewStorage;
+
+  /// Merchant offer review preview: Allergens.
+  ///
+  /// In en, this message translates to:
+  /// **'Ingredients & allergens'**
+  String get merchantReviewAllergens;
+
+  /// Merchant offer review preview: Missing.
+  ///
+  /// In en, this message translates to:
+  /// **'Not entered in this preview.'**
+  String get merchantReviewMissing;
+
+  /// Merchant offer review preview: PreviewNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Timing, storage, and allergens have not been confirmed. This offer will not be published.'**
+  String get merchantReviewPreviewNote;
+
+  /// Merchant offer review preview: Confirm.
+  ///
+  /// In en, this message translates to:
+  /// **'I’ve reviewed the details in this draft.'**
+  String get merchantReviewConfirm;
+
+  /// Merchant offer review preview: Publish.
+  ///
+  /// In en, this message translates to:
+  /// **'Publish offer'**
+  String get merchantReviewPublish;
+
+  /// Merchant offer review preview: NotPublished.
+  ///
+  /// In en, this message translates to:
+  /// **'Publishing is unavailable in this preview. No offer was published.'**
+  String get merchantReviewNotPublished;
+
+  /// Merchant offer review preview: Back.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to draft'**
+  String get merchantReviewBack;
+
+  /// Merchant offer review preview: Unavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Open this preview from the offer editor.'**
+  String get merchantReviewUnavailable;
 }
 
 class _AppLocalizationsDelegate

@@ -85,6 +85,9 @@ abstract final class AppRoutes {
   /// Merchant offer details preview. No listing is published or persisted.
   static const merchantOfferEditorPreview = '/merchant/offer-editor-preview';
 
+  /// Read-only preview of validated Editor details; nothing is published.
+  static const merchantOfferReviewPreview = '/merchant/offer-review-preview';
+
   /// Display-only profile example; no account data is loaded.
   static const profile = '/profile';
 

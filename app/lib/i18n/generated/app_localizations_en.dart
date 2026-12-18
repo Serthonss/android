@@ -1678,11 +1678,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Drafts are kept only in the preview session.';
 
   @override
-  String get merchantOfferNext => 'Continue to timing & storage';
-
-  @override
-  String get merchantOfferNextUnavailable =>
-      'Timing and storage are not available yet. No offer was published.';
+  String get merchantOfferNext => 'Review this offer';
 
   @override
   String get merchantOfferRequired => 'Required.';
@@ -1693,4 +1689,68 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get merchantOfferDiscountError =>
       'Surplus price must be below the original price.';
+
+  @override
+  String get merchantReviewTitle => 'Review offer';
+
+  @override
+  String get merchantReviewSubtitle =>
+      'Double-check the offer details in this draft.';
+
+  @override
+  String get merchantReviewDraft => 'Draft · Not visible to customers';
+
+  @override
+  String merchantReviewPackages(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count packs in this draft',
+      one: '1 pack in this draft',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get merchantReviewDetails => 'Offer details';
+
+  @override
+  String get merchantReviewPickup => 'Pickup';
+
+  @override
+  String get merchantReviewPreparation => 'Preparation time';
+
+  @override
+  String get merchantReviewConsumeBy => 'Store-provided consume-by time';
+
+  @override
+  String get merchantReviewStorage => 'Storage';
+
+  @override
+  String get merchantReviewAllergens => 'Ingredients & allergens';
+
+  @override
+  String get merchantReviewMissing => 'Not entered in this preview.';
+
+  @override
+  String get merchantReviewPreviewNote =>
+      'Timing, storage, and allergens have not been confirmed. This offer will not be published.';
+
+  @override
+  String get merchantReviewConfirm =>
+      'I’ve reviewed the details in this draft.';
+
+  @override
+  String get merchantReviewPublish => 'Publish offer';
+
+  @override
+  String get merchantReviewNotPublished =>
+      'Publishing is unavailable in this preview. No offer was published.';
+
+  @override
+  String get merchantReviewBack => 'Back to draft';
+
+  @override
+  String get merchantReviewUnavailable =>
+      'Open this preview from the offer editor.';
 }

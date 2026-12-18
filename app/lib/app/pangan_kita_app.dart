@@ -7,6 +7,8 @@ import 'package:pangankita/features/discovery/product_detail_page.dart';
 import 'package:pangankita/features/discovery/search_page.dart';
 import 'package:pangankita/features/merchant_preview/merchant_offer_draft.dart';
 import 'package:pangankita/features/merchant_preview/merchant_offer_editor_page.dart';
+import 'package:pangankita/features/merchant_preview/merchant_offer_review_data.dart';
+import 'package:pangankita/features/merchant_preview/merchant_offer_review_page.dart';
 import 'package:pangankita/features/merchant_preview/surplus_page.dart';
 import 'package:pangankita/features/merchants/directions_page.dart';
 import 'package:pangankita/features/merchants/nearby_map_page.dart';
@@ -157,6 +159,12 @@ class _PanganKitaAppState extends State<PanganKitaApp> {
       final draft = ModalRoute.of(context)?.settings.arguments;
       return MerchantOfferEditorPage(
         draft: draft is ValueNotifier<MerchantOfferDraft?> ? draft : null,
+      );
+    },
+    AppRoutes.merchantOfferReviewPreview: (context) {
+      final offer = ModalRoute.of(context)?.settings.arguments;
+      return MerchantOfferReviewPage(
+        offer: offer is MerchantOfferReviewData ? offer : null,
       );
     },
   };
