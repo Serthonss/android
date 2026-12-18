@@ -189,11 +189,13 @@ The payment-status screen links to illustrative success and unsuccessful-payment
 ## Customer report status example
 
 Under Help on a customer order preview, expand Pesanan tidak sesuai and choose
-Lihat contoh status laporan. The /orders/report-status-preview screen shows
-one fixed, unrelated example under review, including the illustrative timeline
-and an undecided refund request. The attachment viewer uses a built-in icon,
-not an actual photo.
-There is no real report, upload, refund, or support conversation. The add-info
-and support actions explicitly explain the offline limits. Headings, status
-text and image labels remain readable without color, and the page scrolls with
-larger text.
+Lihat contoh status laporan opens /orders/report-status-preview. The default
+example under review and its built-in attachment illustration remain unrelated
+to the selected order. Opsi pratinjau status laporan switches to the same
+screen's example states: a packaging-photo request with a pending decision,
+and a closed report with an illustrative refund result. No real photo,
+refund, upload, report, or support conversation is created. Add-information
+and help actions explain the offline limit rather than requesting personal data.
+Kembali ke pesanan closes the help sheet and returns to the original order
+preview. Ordinary Back returns to the help sheet. The examples retain full
+scrolling and text-scaling support.

@@ -3005,6 +3005,162 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'View'**
   String get uiOrderReportStatusViewPhoto;
+
+  /// No description provided for @reportStatusPreviewOptions.
+  ///
+  /// In en, this message translates to:
+  /// **'Report status preview options'**
+  String get reportStatusPreviewOptions;
+
+  /// No description provided for @reportStatusNeedsInfo.
+  ///
+  /// In en, this message translates to:
+  /// **'More information needed'**
+  String get reportStatusNeedsInfo;
+
+  /// No description provided for @reportStatusClosed.
+  ///
+  /// In en, this message translates to:
+  /// **'Report closed'**
+  String get reportStatusClosed;
+
+  /// No description provided for @reportStatusClosedSample.
+  ///
+  /// In en, this message translates to:
+  /// **'Report closed · example'**
+  String get reportStatusClosedSample;
+
+  /// No description provided for @reportStatusPhotoNeeded.
+  ///
+  /// In en, this message translates to:
+  /// **'Packaging photo requested'**
+  String get reportStatusPhotoNeeded;
+
+  /// No description provided for @reportStatusPhotoRequest.
+  ///
+  /// In en, this message translates to:
+  /// **'In this example, the store asks for a photo of the product label or packaging.'**
+  String get reportStatusPhotoRequest;
+
+  /// No description provided for @reportStatusReplyHint.
+  ///
+  /// In en, this message translates to:
+  /// **'No photo? You can also preview replying without a photo.'**
+  String get reportStatusReplyHint;
+
+  /// No description provided for @reportStatusSampleRequest.
+  ///
+  /// In en, this message translates to:
+  /// **'Example request'**
+  String get reportStatusSampleRequest;
+
+  /// No description provided for @reportStatusReplyWithoutPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Reply without a photo'**
+  String get reportStatusReplyWithoutPhoto;
+
+  /// No description provided for @reportStatusSampleReceivedAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Example time · 19:32 WIB'**
+  String get reportStatusSampleReceivedAt;
+
+  /// No description provided for @reportStatusInfoRequested.
+  ///
+  /// In en, this message translates to:
+  /// **'Information requested'**
+  String get reportStatusInfoRequested;
+
+  /// No description provided for @reportStatusSampleRequestedAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Example time · 20:05 WIB'**
+  String get reportStatusSampleRequestedAt;
+
+  /// No description provided for @reportStatusRefundOutcome.
+  ///
+  /// In en, this message translates to:
+  /// **'Refund received'**
+  String get reportStatusRefundOutcome;
+
+  /// No description provided for @reportStatusSampleConfirmation.
+  ///
+  /// In en, this message translates to:
+  /// **'Customer confirmation · example'**
+  String get reportStatusSampleConfirmation;
+
+  /// No description provided for @reportStatusAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount'**
+  String get reportStatusAmount;
+
+  /// No description provided for @reportStatusSampleAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Rp30,000 · example'**
+  String get reportStatusSampleAmount;
+
+  /// No description provided for @reportStatusMethod.
+  ///
+  /// In en, this message translates to:
+  /// **'Method'**
+  String get reportStatusMethod;
+
+  /// No description provided for @reportStatusSampleMethod.
+  ///
+  /// In en, this message translates to:
+  /// **'Returned directly by the store · example'**
+  String get reportStatusSampleMethod;
+
+  /// No description provided for @reportStatusConfirmed.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirmed'**
+  String get reportStatusConfirmed;
+
+  /// No description provided for @reportStatusSampleDoneAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Example time · 20:20 WIB'**
+  String get reportStatusSampleDoneAt;
+
+  /// No description provided for @reportStatusStoreApproved.
+  ///
+  /// In en, this message translates to:
+  /// **'Approved by the store'**
+  String get reportStatusStoreApproved;
+
+  /// No description provided for @reportStatusSampleApprovalAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Example time · 18:00 WIB'**
+  String get reportStatusSampleApprovalAt;
+
+  /// No description provided for @reportStatusReceiptConfirmed.
+  ///
+  /// In en, this message translates to:
+  /// **'Receipt confirmed'**
+  String get reportStatusReceiptConfirmed;
+
+  /// No description provided for @reportStatusNoRefund.
+  ///
+  /// In en, this message translates to:
+  /// **'This is only an example. No money was refunded.'**
+  String get reportStatusNoRefund;
+
+  /// No description provided for @reportStatusBackToOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to order'**
+  String get reportStatusBackToOrder;
+
+  /// No description provided for @reportStatusStillAnIssue.
+  ///
+  /// In en, this message translates to:
+  /// **'Still having an issue?'**
+  String get reportStatusStillAnIssue;
 }
 
 class _AppLocalizationsDelegate

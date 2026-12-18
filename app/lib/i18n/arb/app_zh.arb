@@ -2021,5 +2021,31 @@
   "uiOrderReportStatusViewPhoto": "查看",
   "@uiOrderReportStatusViewPhoto": {
     "description": "Customer report status preview label."
-  }
+  },
+  "reportStatusPreviewOptions": "报告状态预览选项",
+  "reportStatusNeedsInfo": "需要补充信息",
+  "reportStatusClosed": "报告已结束",
+  "reportStatusClosedSample": "报告已结束 · 示例",
+  "reportStatusPhotoNeeded": "需要包装照片",
+  "reportStatusPhotoRequest": "在此示例中，店铺请求提供商品标签或包装照片。",
+  "reportStatusReplyHint": "没有照片？也可以预览不附照片的回复。",
+  "reportStatusSampleRequest": "示例请求",
+  "reportStatusReplyWithoutPhoto": "回复但不附照片",
+  "reportStatusSampleReceivedAt": "示例时间 · 19:32（印尼西部时间）",
+  "reportStatusInfoRequested": "已请求补充信息",
+  "reportStatusSampleRequestedAt": "示例时间 · 20:05（印尼西部时间）",
+  "reportStatusRefundOutcome": "已收到退款",
+  "reportStatusSampleConfirmation": "顾客确认 · 示例",
+  "reportStatusAmount": "金额",
+  "reportStatusSampleAmount": "30,000 印尼盾 · 示例",
+  "reportStatusMethod": "方式",
+  "reportStatusSampleMethod": "由店铺直接退还 · 示例",
+  "reportStatusConfirmed": "已确认",
+  "reportStatusSampleDoneAt": "示例时间 · 20:20（印尼西部时间）",
+  "reportStatusStoreApproved": "店铺已同意",
+  "reportStatusSampleApprovalAt": "示例时间 · 18:00（印尼西部时间）",
+  "reportStatusReceiptConfirmed": "已确认收款",
+  "reportStatusNoRefund": "这只是示例，没有发生任何退款。",
+  "reportStatusBackToOrder": "返回订单",
+  "reportStatusStillAnIssue": "还有问题？"
 }

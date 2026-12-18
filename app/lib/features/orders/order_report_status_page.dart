@@ -5,6 +5,8 @@ import 'package:pangankita/app/pangan_kita_theme.dart';
 import 'package:pangankita/i18n/i18n.dart';
 import 'package:pangankita/shared/demo_notice.dart';
 
+part 'report_closed.dart';
+part 'report_needs_information.dart';
 part 'report_timeline.dart';
 
 const double _gutter = PanganKitaSpacing.md;
@@ -14,39 +16,52 @@ const Color _ink = PanganKitaColors.inkDeep;
 const Color _muted = PanganKitaColors.textSecondaryCool;
 const Color _green = PanganKitaColors.brandPrimaryStrong;
 const _attachmentIconSize = 72.0;
+const _cannotSendReportInformation =
+    'Informasi dan foto tidak dapat dikirim dalam pratinjau offline.';
+const _helpUnavailable =
+    'Bantuan langsung tidak terhubung dalam pratinjau offline.';
 
 /// A customer's illustrative report status, separate from merchant results.
 ///
 /// Every entry is fixed sample data. No report, upload, refund or message is
 /// submitted, and the example is not linked to the order that opened it.
-class OrderReportStatusPage extends StatelessWidget {
-  /// Creates the read-only report status example.
+class OrderReportStatusPage extends StatefulWidget {
+  /// Creates the read-only report status examples.
+  ///
+  /// The route returns true when the customer explicitly chooses to close help
+  /// and go back to the preview order, or null on ordinary back navigation.
   const new({super.key});
+
+  @override
+  State<OrderReportStatusPage> createState() => _OrderReportStatusPageState();
+}
+
+enum _ReportView { review, moreInfo, closed }
+
+class _OrderReportStatusPageState extends State<OrderReportStatusPage> {
+  _ReportView _view = _ReportView.review;
 
   @override
   Widget build(BuildContext context) => Scaffold(
     body: SafeArea(
       child: ListView(
+        key: ValueKey(_view),
         padding: const EdgeInsets.only(bottom: _section),
         children: [
-          const _ReportHeader(),
+          _ReportHeader(
+            view: _view,
+            onSelected: (view) => setState(() => _view = view),
+          ),
           const Divider(color: PanganKitaColors.borderNeutral, height: 1),
           Padding(
             padding: const EdgeInsets.all(_gutter),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                const _ReviewSummary(),
-                const SizedBox(height: _section),
-                const _ReportTimeline(),
-                const SizedBox(height: _section),
-                _RequestSummary(
-                  onPreview: () => _showExampleAttachment(context),
-                ),
-                const SizedBox(height: _section),
-                const _ReportActions(),
-              ],
-            ),
+            child: switch (_view) {
+              _ReportView.review => _ReviewContent(
+                onPreview: () => _showExampleAttachment(context),
+              ),
+              _ReportView.moreInfo => const _ReportNeedsInformation(),
+              _ReportView.closed => const _ReportClosed(),
+            },
           ),
         ],
       ),
@@ -70,8 +85,31 @@ class OrderReportStatusPage extends StatelessWidget {
   }
 }
 
+class _ReviewContent extends StatelessWidget {
+  const new({required this.onPreview});
+
+  final VoidCallback onPreview;
+
+  @override
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [
+      const _ReviewSummary(),
+      const SizedBox(height: _section),
+      const _ReportTimeline(),
+      const SizedBox(height: _section),
+      _RequestSummary(onPreview: onPreview),
+      const SizedBox(height: _section),
+      const _ReportActions(),
+    ],
+  );
+}
+
 class _ReportHeader extends StatelessWidget {
-  const new();
+  const new({required this.view, required this.onSelected});
+
+  final _ReportView view;
+  final ValueChanged<_ReportView> onSelected;
 
   @override
   Widget build(BuildContext context) => Padding(
@@ -93,21 +131,68 @@ class _ReportHeader extends StatelessWidget {
                       ?.copyWith(color: _ink, fontWeight: FontWeight.w700),
                 ),
               ),
-              const I18nText(
-                '#LP-DEMO-0241 · Pesanan #PK-DEMO-1042',
-                style: TextStyle(color: _muted),
-              ),
-              const SizedBox(height: PanganKitaSpacing.xs),
-              const I18nText(
-                'Pratinjau offline · bukan laporan nyata',
-                style: TextStyle(color: _green),
-              ),
+              if (view == _ReportView.review) const _ExampleReportIdentity(),
             ],
           ),
         ),
+        _ReportPreviewMenu(view: view, onSelected: onSelected),
       ],
     ),
   );
+}
+
+class _ExampleReportIdentity extends StatelessWidget {
+  const new();
+
+  @override
+  Widget build(BuildContext context) => const Column(
+    crossAxisAlignment: CrossAxisAlignment.start,
+    children: [
+      I18nText(
+        '#LP-DEMO-0241 · Pesanan #PK-DEMO-1042',
+        style: TextStyle(color: _muted),
+      ),
+      SizedBox(height: PanganKitaSpacing.xs),
+      I18nText(
+        'Pratinjau offline · bukan laporan nyata',
+        style: TextStyle(color: _green),
+      ),
+    ],
+  );
+}
+
+AppLocalizations _reportStrings(BuildContext context) =>
+    context.i18n ?? lookupAppLocalizations(const Locale('id'));
+
+class _ReportPreviewMenu extends StatelessWidget {
+  const new({required this.view, required this.onSelected});
+
+  final _ReportView view;
+  final ValueChanged<_ReportView> onSelected;
+
+  @override
+  Widget build(BuildContext context) {
+    final strings = _reportStrings(context);
+    return PopupMenuButton<_ReportView>(
+      tooltip: strings.reportStatusPreviewOptions,
+      initialValue: view,
+      onSelected: onSelected,
+      itemBuilder: (context) => [
+        const PopupMenuItem(
+          value: _ReportView.review,
+          child: I18nText('Sedang ditinjau'),
+        ),
+        PopupMenuItem(
+          value: _ReportView.moreInfo,
+          child: Text(strings.reportStatusNeedsInfo),
+        ),
+        PopupMenuItem(
+          value: _ReportView.closed,
+          child: Text(strings.reportStatusClosed),
+        ),
+      ],
+    );
+  }
 }
 
 class _ReviewSummary extends StatelessWidget {
@@ -224,18 +309,12 @@ class _ReportActions extends StatelessWidget {
       const SizedBox(height: _space),
       OutlinedButton.icon(
         icon: const Icon(Icons.chat_bubble_outline),
-        onPressed: () => DemoNotice.show(
-          context,
-          'Informasi dan foto tidak dapat dikirim dalam pratinjau offline.',
-        ),
+        onPressed: () => DemoNotice.show(context, _cannotSendReportInformation),
         label: const I18nText('Tambahkan informasi'),
       ),
       const SizedBox(height: _space),
       TextButton(
-        onPressed: () => DemoNotice.show(
-          context,
-          'Bantuan langsung tidak terhubung dalam pratinjau offline.',
-        ),
+        onPressed: () => DemoNotice.show(context, _helpUnavailable),
         child: const I18nText('Hubungi bantuan'),
       ),
     ],
