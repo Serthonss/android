@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:pangankita/app/app_routes.dart';
 import 'package:pangankita/app/pangan_kita_theme.dart';
 import 'package:pangankita/features/merchant_preview/merchant_offer_draft.dart';
+import 'package:pangankita/features/merchant_preview/merchant_offer_ingredients_draft.dart';
 import 'package:pangankita/features/merchant_preview/merchant_offer_timing_draft.dart';
 import 'package:pangankita/i18n/i18n.dart';
 
@@ -59,6 +60,7 @@ class MerchantOfferEditorPage extends StatefulWidget {
 class _MerchantOfferEditorPageState extends State<MerchantOfferEditorPage> {
   final _form = GlobalKey<FormState>();
   final _timing = ValueNotifier<MerchantOfferTimingDraft?>(null);
+  final _ingredients = ValueNotifier<MerchantOfferIngredientsDraft?>(null);
   final _name = TextEditingController();
   final _original = TextEditingController();
   final _surplus = TextEditingController();
@@ -93,6 +95,7 @@ class _MerchantOfferEditorPageState extends State<MerchantOfferEditorPage> {
     _surplus.dispose();
     _contents.dispose();
     _timing.dispose();
+    _ingredients.dispose();
     super.dispose();
   }
 
@@ -138,7 +141,7 @@ class _MerchantOfferEditorPageState extends State<MerchantOfferEditorPage> {
       await Navigator.pushNamed<void>(
         context,
         AppRoutes.merchantOfferTimingPreview,
-        arguments: _timing,
+        arguments: (timing: _timing, ingredients: _ingredients),
       );
       return;
     }

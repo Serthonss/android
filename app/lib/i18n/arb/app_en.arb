@@ -2224,10 +2224,6 @@
   "@merchantTimingNext": {
     "description": "Merchant time and storage demo form text."
   },
-  "merchantTimingNextUnavailable": "Ingredients and allergens are not available yet. The offer was not published.",
-  "@merchantTimingNextUnavailable": {
-    "description": "Merchant time and storage demo form text."
-  },
   "merchantTimingIncomplete": "Complete the example dates, times, and storage choice.",
   "@merchantTimingIncomplete": {
     "description": "Merchant time and storage demo form text."
@@ -2243,5 +2239,117 @@
   "merchantTimingBoundsError": "Example pickup must not start before preparation or end after the example limit.",
   "@merchantTimingBoundsError": {
     "description": "Merchant time and storage demo form text."
+  },
+  "merchantIngredientsTitle": "Ingredients & Allergens",
+  "@merchantIngredientsTitle": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsStep": "Step 3 of 3 · Ingredients & allergens",
+  "@merchantIngredientsStep": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsNotice": "Merchant preview. These sample entries are not verified food information.",
+  "@merchantIngredientsNotice": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsMain": "Main ingredients",
+  "@merchantIngredientsMain": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsMainHint": "Enter sample main ingredients",
+  "@merchantIngredientsMainHint": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsSpecial": "Special ingredients & handling",
+  "@merchantIngredientsSpecial": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsSpecialHint": "Sample notes (optional)",
+  "@merchantIngredientsSpecialHint": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsAllergens": "Contains allergens",
+  "@merchantIngredientsAllergens": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsAllergenHint": "Select which allergens to list in the example.",
+  "@merchantIngredientsAllergenHint": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsWheat": "Wheat",
+  "@merchantIngredientsWheat": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsMilk": "Milk",
+  "@merchantIngredientsMilk": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsEgg": "Egg",
+  "@merchantIngredientsEgg": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsPeanut": "Peanuts",
+  "@merchantIngredientsPeanut": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsSoy": "Soy",
+  "@merchantIngredientsSoy": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsSeafood": "Seafood",
+  "@merchantIngredientsSeafood": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsNone": "List none in the example",
+  "@merchantIngredientsNone": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsCross": "Cross-contact",
+  "@merchantIngredientsCross": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsCrossSelect": "Example status",
+  "@merchantIngredientsCrossSelect": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsCrossUnknown": "Unknown",
+  "@merchantIngredientsCrossUnknown": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsCrossPossible": "Possible (example)",
+  "@merchantIngredientsCrossPossible": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsAllergenCaution": "Leaving this blank or listing none does not mean allergen-free.",
+  "@merchantIngredientsAllergenCaution": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsConfirmed": "I have reviewed these sample entries.",
+  "@merchantIngredientsConfirmed": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsNext": "Review offer",
+  "@merchantIngredientsNext": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsSaved": "Ingredient draft saved for this Editor session.",
+  "@merchantIngredientsSaved": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsRequired": "Enter the sample main ingredients first.",
+  "@merchantIngredientsRequired": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsAllergenRequired": "Select sample allergens or explicitly choose to list none.",
+  "@merchantIngredientsAllergenRequired": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsReviewRequired": "Confirm that you have reviewed the sample entries.",
+  "@merchantIngredientsReviewRequired": {
+    "description": "Merchant ingredients and allergens demo form text."
+  },
+  "merchantIngredientsNextUnavailable": "Offer review is not connected yet. No offer was published.",
+  "@merchantIngredientsNextUnavailable": {
+    "description": "Merchant ingredients and allergens demo form text."
   }
 }
