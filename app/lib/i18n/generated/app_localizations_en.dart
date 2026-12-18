@@ -1609,4 +1609,72 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get orderReportChecked =>
       'The demo form is complete. No report was sent.';
+
+  @override
+  String get orderReportDemoOptions => 'Report simulation options';
+
+  @override
+  String get orderReportDemoNormal => 'Standard form';
+
+  @override
+  String get orderReportDemoSendOption => 'Simulate report submission';
+
+  @override
+  String get orderReportDemoPhotoOption => 'Simulate a photo upload failure';
+
+  @override
+  String get orderReportDemoStart => 'Simulate sending';
+
+  @override
+  String get orderReportDemoSending => 'Simulating submission…';
+
+  @override
+  String get orderReportDemoProgressHint =>
+      'One moment. This simulation does not create a report number.';
+
+  @override
+  String get orderReportDemoSendFailed => 'Report not sent · simulation';
+
+  @override
+  String get orderReportDemoFailureRetains =>
+      'Your entries remain while this page is open.';
+
+  @override
+  String get orderReportDemoRetryHint =>
+      'Retry the simulation without sending data.';
+
+  @override
+  String get orderReportDemoRetrySend => 'Simulate sending again';
+
+  @override
+  String get orderReportDemoKeepDraft => 'Keep draft in this session';
+
+  @override
+  String get orderReportDemoDraftKept =>
+      'Your entries stay in this form until the page closes.';
+
+  @override
+  String get orderReportDemoPhotoFailed => 'Photo upload failed · simulation';
+
+  @override
+  String get orderReportDemoRetryPhoto => 'Try again';
+
+  @override
+  String get orderReportDemoNoPhotoHint =>
+      'No files were accessed. You can continue the simulation without a photo.';
+
+  @override
+  String get orderReportDemoSendWithoutPhoto =>
+      'Simulate sending without a photo';
+
+  @override
+  String get orderReportDemoPhotoReady =>
+      'The illustration is ready for the simulation. No photo was uploaded.';
+
+  @override
+  String get orderReportDemoRemovePhoto => 'Remove';
+
+  @override
+  String get orderReportDemoOffline =>
+      'Offline simulation. Entries stay only while this page is open.';
 }

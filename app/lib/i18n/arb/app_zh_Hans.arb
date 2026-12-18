@@ -2010,5 +2010,25 @@
   "orderReportChecked": "示例表单已填写完整。未发送任何报告。",
   "@orderReportChecked": {
     "description": "Customer problem-report preview text."
-  }
+  },
+  "orderReportDemoOptions": "报告模拟选项",
+  "orderReportDemoNormal": "常规表单",
+  "orderReportDemoSendOption": "模拟提交报告",
+  "orderReportDemoPhotoOption": "模拟照片上传失败",
+  "orderReportDemoStart": "模拟发送",
+  "orderReportDemoSending": "正在模拟提交…",
+  "orderReportDemoProgressHint": "请稍候。此模拟不会生成报告编号。",
+  "orderReportDemoSendFailed": "报告未发送 · 模拟",
+  "orderReportDemoFailureRetains": "此页面保持打开时会保留已填内容。",
+  "orderReportDemoRetryHint": "可再次模拟，不会发送数据。",
+  "orderReportDemoRetrySend": "模拟重新发送",
+  "orderReportDemoKeepDraft": "在本次会话中保留草稿",
+  "orderReportDemoDraftKept": "已填内容仅保留在此表单中，关闭页面后清除。",
+  "orderReportDemoPhotoFailed": "照片上传失败 · 模拟",
+  "orderReportDemoRetryPhoto": "重试",
+  "orderReportDemoNoPhotoHint": "未访问任何文件。无需照片即可继续模拟。",
+  "orderReportDemoSendWithoutPhoto": "模拟不附照片发送",
+  "orderReportDemoPhotoReady": "示例图片已就绪。未上传任何照片。",
+  "orderReportDemoRemovePhoto": "移除",
+  "orderReportDemoOffline": "离线模拟。已填内容只在此页面打开时保留。"
 }

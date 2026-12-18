@@ -1617,4 +1617,71 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get orderReportChecked =>
       'Isian contoh sudah lengkap. Tidak ada laporan yang dikirim.';
+
+  @override
+  String get orderReportDemoOptions => 'Opsi simulasi laporan';
+
+  @override
+  String get orderReportDemoNormal => 'Formulir biasa';
+
+  @override
+  String get orderReportDemoSendOption => 'Simulasi pengiriman laporan';
+
+  @override
+  String get orderReportDemoPhotoOption => 'Simulasi unggah foto gagal';
+
+  @override
+  String get orderReportDemoStart => 'Simulasikan pengiriman';
+
+  @override
+  String get orderReportDemoSending => 'Simulasi mengirim…';
+
+  @override
+  String get orderReportDemoProgressHint =>
+      'Tunggu sebentar. Simulasi ini tidak menghasilkan nomor laporan.';
+
+  @override
+  String get orderReportDemoSendFailed => 'Laporan belum terkirim · simulasi';
+
+  @override
+  String get orderReportDemoFailureRetains =>
+      'Isian masih ada selama halaman ini terbuka.';
+
+  @override
+  String get orderReportDemoRetryHint =>
+      'Coba ulang simulasi tanpa mengirim data.';
+
+  @override
+  String get orderReportDemoRetrySend => 'Simulasikan kirim ulang';
+
+  @override
+  String get orderReportDemoKeepDraft => 'Simpan draf di sesi ini';
+
+  @override
+  String get orderReportDemoDraftKept =>
+      'Isian tetap di formulir ini sampai halaman ditutup.';
+
+  @override
+  String get orderReportDemoPhotoFailed => 'Foto gagal diunggah · simulasi';
+
+  @override
+  String get orderReportDemoRetryPhoto => 'Coba lagi';
+
+  @override
+  String get orderReportDemoNoPhotoHint =>
+      'Tidak ada file yang diakses. Simulasi dapat dilanjutkan tanpa foto.';
+
+  @override
+  String get orderReportDemoSendWithoutPhoto => 'Simulasikan kirim tanpa foto';
+
+  @override
+  String get orderReportDemoPhotoReady =>
+      'Ilustrasi siap dalam simulasi. Tidak ada foto yang diunggah.';
+
+  @override
+  String get orderReportDemoRemovePhoto => 'Hapus';
+
+  @override
+  String get orderReportDemoOffline =>
+      'Simulasi offline. Isian hanya ada selama halaman terbuka.';
 }

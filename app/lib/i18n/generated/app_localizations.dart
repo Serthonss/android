@@ -2981,6 +2981,126 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The demo form is complete. No report was sent.'**
   String get orderReportChecked;
+
+  /// No description provided for @orderReportDemoOptions.
+  ///
+  /// In en, this message translates to:
+  /// **'Report simulation options'**
+  String get orderReportDemoOptions;
+
+  /// No description provided for @orderReportDemoNormal.
+  ///
+  /// In en, this message translates to:
+  /// **'Standard form'**
+  String get orderReportDemoNormal;
+
+  /// No description provided for @orderReportDemoSendOption.
+  ///
+  /// In en, this message translates to:
+  /// **'Simulate report submission'**
+  String get orderReportDemoSendOption;
+
+  /// No description provided for @orderReportDemoPhotoOption.
+  ///
+  /// In en, this message translates to:
+  /// **'Simulate a photo upload failure'**
+  String get orderReportDemoPhotoOption;
+
+  /// No description provided for @orderReportDemoStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Simulate sending'**
+  String get orderReportDemoStart;
+
+  /// No description provided for @orderReportDemoSending.
+  ///
+  /// In en, this message translates to:
+  /// **'Simulating submission…'**
+  String get orderReportDemoSending;
+
+  /// No description provided for @orderReportDemoProgressHint.
+  ///
+  /// In en, this message translates to:
+  /// **'One moment. This simulation does not create a report number.'**
+  String get orderReportDemoProgressHint;
+
+  /// No description provided for @orderReportDemoSendFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Report not sent · simulation'**
+  String get orderReportDemoSendFailed;
+
+  /// No description provided for @orderReportDemoFailureRetains.
+  ///
+  /// In en, this message translates to:
+  /// **'Your entries remain while this page is open.'**
+  String get orderReportDemoFailureRetains;
+
+  /// No description provided for @orderReportDemoRetryHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Retry the simulation without sending data.'**
+  String get orderReportDemoRetryHint;
+
+  /// No description provided for @orderReportDemoRetrySend.
+  ///
+  /// In en, this message translates to:
+  /// **'Simulate sending again'**
+  String get orderReportDemoRetrySend;
+
+  /// No description provided for @orderReportDemoKeepDraft.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep draft in this session'**
+  String get orderReportDemoKeepDraft;
+
+  /// No description provided for @orderReportDemoDraftKept.
+  ///
+  /// In en, this message translates to:
+  /// **'Your entries stay in this form until the page closes.'**
+  String get orderReportDemoDraftKept;
+
+  /// No description provided for @orderReportDemoPhotoFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Photo upload failed · simulation'**
+  String get orderReportDemoPhotoFailed;
+
+  /// No description provided for @orderReportDemoRetryPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get orderReportDemoRetryPhoto;
+
+  /// No description provided for @orderReportDemoNoPhotoHint.
+  ///
+  /// In en, this message translates to:
+  /// **'No files were accessed. You can continue the simulation without a photo.'**
+  String get orderReportDemoNoPhotoHint;
+
+  /// No description provided for @orderReportDemoSendWithoutPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Simulate sending without a photo'**
+  String get orderReportDemoSendWithoutPhoto;
+
+  /// No description provided for @orderReportDemoPhotoReady.
+  ///
+  /// In en, this message translates to:
+  /// **'The illustration is ready for the simulation. No photo was uploaded.'**
+  String get orderReportDemoPhotoReady;
+
+  /// No description provided for @orderReportDemoRemovePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove'**
+  String get orderReportDemoRemovePhoto;
+
+  /// No description provided for @orderReportDemoOffline.
+  ///
+  /// In en, this message translates to:
+  /// **'Offline simulation. Entries stay only while this page is open.'**
+  String get orderReportDemoOffline;
 }
 
 class _AppLocalizationsDelegate

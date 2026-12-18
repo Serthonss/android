@@ -2010,5 +2010,25 @@
   "orderReportChecked": "The demo form is complete. No report was sent.",
   "@orderReportChecked": {
     "description": "Customer problem-report preview text."
-  }
+  },
+  "orderReportDemoOptions": "Report simulation options",
+  "orderReportDemoNormal": "Standard form",
+  "orderReportDemoSendOption": "Simulate report submission",
+  "orderReportDemoPhotoOption": "Simulate a photo upload failure",
+  "orderReportDemoStart": "Simulate sending",
+  "orderReportDemoSending": "Simulating submission…",
+  "orderReportDemoProgressHint": "One moment. This simulation does not create a report number.",
+  "orderReportDemoSendFailed": "Report not sent · simulation",
+  "orderReportDemoFailureRetains": "Your entries remain while this page is open.",
+  "orderReportDemoRetryHint": "Retry the simulation without sending data.",
+  "orderReportDemoRetrySend": "Simulate sending again",
+  "orderReportDemoKeepDraft": "Keep draft in this session",
+  "orderReportDemoDraftKept": "Your entries stay in this form until the page closes.",
+  "orderReportDemoPhotoFailed": "Photo upload failed · simulation",
+  "orderReportDemoRetryPhoto": "Try again",
+  "orderReportDemoNoPhotoHint": "No files were accessed. You can continue the simulation without a photo.",
+  "orderReportDemoSendWithoutPhoto": "Simulate sending without a photo",
+  "orderReportDemoPhotoReady": "The illustration is ready for the simulation. No photo was uploaded.",
+  "orderReportDemoRemovePhoto": "Remove",
+  "orderReportDemoOffline": "Offline simulation. Entries stay only while this page is open."
 }

@@ -195,3 +195,12 @@ built-in illustration; it does not read a camera, gallery, or file.
 Inputs are temporary and do not create or update a report, open a
 support case, or request a replacement or refund. No order or report
 identifier is fabricated, and the form does not change report status.
+
+The opt-in Opsi simulasi laporan menu runs the sending-and-failure example or
+opens the failed-photo layout. Standard Periksa isian contoh still only
+validates the form. Simulated sending disables duplicate actions, then reaches
+the same local failure. Retry, remove and continue-without-photo affect only
+a built-in illustration. Simpan draf di sesi ini returns to the standard
+form and preserves input only while that page remains open; nothing is
+written to the device or sent anywhere. This preview has no report number,
+network, support, photo upload, refund, or device permissions.
