@@ -1550,6 +1550,164 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get uiMerchantChatTooltip => '示例订单聊天';
+
+  @override
+  String get uiMerchantVerificationAction => '查看取餐码';
+
+  @override
+  String get uiMerchantVerificationEnterTitle => '检查取餐码';
+
+  @override
+  String get uiMerchantVerificationTitle => '取餐核验';
+
+  @override
+  String get uiMerchantVerificationStatus => '取餐状态';
+
+  @override
+  String get uiMerchantVerificationDisclaimer => '离线预览 · 仅限示例订单和示例码';
+
+  @override
+  String get uiMerchantVerificationHandoffIntro => '交付餐品前的核验示例';
+
+  @override
+  String get uiMerchantVerificationMismatch => '此代码不在店铺示例中。';
+
+  @override
+  String get uiMerchantVerificationLength => '请输入六位示例码。';
+
+  @override
+  String get uiMerchantVerificationCameraTitle => '演示中无法使用摄像头';
+
+  @override
+  String get uiMerchantVerificationCameraHelp => '演示不会访问摄像头。请手动输入示例码。';
+
+  @override
+  String get uiMerchantVerificationEnterInstruction => '请输入示例取餐码。';
+
+  @override
+  String get uiMerchantVerificationSampleCodes =>
+      '输入 000000 查看匹配结果，或输入 000001 查看状态未确认示例。请勿使用顾客的取餐码。';
+
+  @override
+  String get uiMerchantVerificationQrPreview => '预览扫码';
+
+  @override
+  String get uiMerchantVerificationSixDigits => '6 位数字';
+
+  @override
+  String get uiMerchantVerificationCheck => '检查代码';
+
+  @override
+  String get uiMerchantVerificationRetry => '重新检查';
+
+  @override
+  String get uiMerchantVerificationMatch => '代码匹配 · 订单 #DEMO-1042';
+
+  @override
+  String get uiMerchantVerificationKeepCold => '冷藏交付';
+
+  @override
+  String get uiMerchantVerificationStoreNote => '店铺备注示例：请于印尼西部时间 21:00 前食用。';
+
+  @override
+  String get uiMerchantVerificationSimulateOnly => '仅供模拟，不会修改订单。';
+
+  @override
+  String get uiMerchantVerificationConfirm => '模拟交付';
+
+  @override
+  String get uiMerchantVerificationOtherCode => '检查其他代码';
+
+  @override
+  String get uiMerchantVerificationFoodCheck => '示例餐品及数量相符。';
+
+  @override
+  String get uiMerchantVerificationPaymentCheck => '已收到示例付款。';
+
+  @override
+  String get uiMerchantVerificationVerificationCode => '核验码';
+
+  @override
+  String get uiMerchantVerificationWindowLabel => '取餐时段';
+
+  @override
+  String get uiMerchantVerificationWindow => '18:00 至 19:00（印尼西部时间）';
+
+  @override
+  String get uiMerchantVerificationAtStore => '到店付款';
+
+  @override
+  String get uiMerchantVerificationUnpaid => '30,000 印尼盾 · 未付款';
+
+  @override
+  String get uiMerchantVerificationBuyer => 'Nadia（示例）';
+
+  @override
+  String get uiMerchantVerificationItem => '2 份 · 奶油可颂';
+
+  @override
+  String get uiMerchantVerificationReady => '可取餐（示例）';
+
+  @override
+  String get uiMerchantVerificationSuccess => '取餐模拟成功';
+
+  @override
+  String get uiMerchantVerificationSuccessBody => '在模拟中，Nadia 已收到 2 份餐品。';
+
+  @override
+  String get uiMerchantVerificationNoTransaction => '这仅为剩余食品交付流程示例，未记录任何交易。';
+
+  @override
+  String get uiMerchantVerificationReturn => '返回队列';
+
+  @override
+  String get uiMerchantVerificationViewDetails => '查看详情';
+
+  @override
+  String get uiMerchantVerificationProduct => '奶油可颂';
+
+  @override
+  String get uiMerchantVerificationPacks => '2 份';
+
+  @override
+  String get uiMerchantVerificationConfirmationTime => '示例确认时间';
+
+  @override
+  String get uiMerchantVerificationConfirmationDate =>
+      '12 月 14 日 · 18:42（印尼西部时间）';
+
+  @override
+  String get uiMerchantVerificationUsed => '示例订单已取餐';
+
+  @override
+  String get uiMerchantVerificationUsedHelp => '此示例码在本次模拟中已使用。';
+
+  @override
+  String get uiMerchantVerificationViewOrderDetails => '查看订单详情';
+
+  @override
+  String get uiMerchantVerificationUncertain => '取餐状态未确认';
+
+  @override
+  String get uiMerchantVerificationUncertainHelp => '这是连接中断的示例。请先检查状态再重试。';
+
+  @override
+  String get uiMerchantVerificationPending => '等待示例状态检查';
+
+  @override
+  String get uiMerchantVerificationDuplicateGuard => '请勿重复交付同一订单。';
+
+  @override
+  String get uiMerchantVerificationStatusUnavailable => '离线演示无法检查状态。';
+
+  @override
+  String get uiMerchantVerificationCheckStatus => '检查状态';
+
+  @override
+  String get uiMerchantVerificationSupportUnavailable => '离线演示未连接店铺支持。';
+
+  @override
+  String get uiMerchantVerificationStoreSupport => '店铺支持';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -3097,4 +3255,162 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get uiMerchantChatTooltip => '示例订单聊天';
+
+  @override
+  String get uiMerchantVerificationAction => '查看取餐码';
+
+  @override
+  String get uiMerchantVerificationEnterTitle => '检查取餐码';
+
+  @override
+  String get uiMerchantVerificationTitle => '取餐核验';
+
+  @override
+  String get uiMerchantVerificationStatus => '取餐状态';
+
+  @override
+  String get uiMerchantVerificationDisclaimer => '离线预览 · 仅限示例订单和示例码';
+
+  @override
+  String get uiMerchantVerificationHandoffIntro => '交付餐品前的核验示例';
+
+  @override
+  String get uiMerchantVerificationMismatch => '此代码不在店铺示例中。';
+
+  @override
+  String get uiMerchantVerificationLength => '请输入六位示例码。';
+
+  @override
+  String get uiMerchantVerificationCameraTitle => '演示中无法使用摄像头';
+
+  @override
+  String get uiMerchantVerificationCameraHelp => '演示不会访问摄像头。请手动输入示例码。';
+
+  @override
+  String get uiMerchantVerificationEnterInstruction => '请输入示例取餐码。';
+
+  @override
+  String get uiMerchantVerificationSampleCodes =>
+      '输入 000000 查看匹配结果，或输入 000001 查看状态未确认示例。请勿使用顾客的取餐码。';
+
+  @override
+  String get uiMerchantVerificationQrPreview => '预览扫码';
+
+  @override
+  String get uiMerchantVerificationSixDigits => '6 位数字';
+
+  @override
+  String get uiMerchantVerificationCheck => '检查代码';
+
+  @override
+  String get uiMerchantVerificationRetry => '重新检查';
+
+  @override
+  String get uiMerchantVerificationMatch => '代码匹配 · 订单 #DEMO-1042';
+
+  @override
+  String get uiMerchantVerificationKeepCold => '冷藏交付';
+
+  @override
+  String get uiMerchantVerificationStoreNote => '店铺备注示例：请于印尼西部时间 21:00 前食用。';
+
+  @override
+  String get uiMerchantVerificationSimulateOnly => '仅供模拟，不会修改订单。';
+
+  @override
+  String get uiMerchantVerificationConfirm => '模拟交付';
+
+  @override
+  String get uiMerchantVerificationOtherCode => '检查其他代码';
+
+  @override
+  String get uiMerchantVerificationFoodCheck => '示例餐品及数量相符。';
+
+  @override
+  String get uiMerchantVerificationPaymentCheck => '已收到示例付款。';
+
+  @override
+  String get uiMerchantVerificationVerificationCode => '核验码';
+
+  @override
+  String get uiMerchantVerificationWindowLabel => '取餐时段';
+
+  @override
+  String get uiMerchantVerificationWindow => '18:00 至 19:00（印尼西部时间）';
+
+  @override
+  String get uiMerchantVerificationAtStore => '到店付款';
+
+  @override
+  String get uiMerchantVerificationUnpaid => '30,000 印尼盾 · 未付款';
+
+  @override
+  String get uiMerchantVerificationBuyer => 'Nadia（示例）';
+
+  @override
+  String get uiMerchantVerificationItem => '2 份 · 奶油可颂';
+
+  @override
+  String get uiMerchantVerificationReady => '可取餐（示例）';
+
+  @override
+  String get uiMerchantVerificationSuccess => '取餐模拟成功';
+
+  @override
+  String get uiMerchantVerificationSuccessBody => '在模拟中，Nadia 已收到 2 份餐品。';
+
+  @override
+  String get uiMerchantVerificationNoTransaction => '这仅为剩余食品交付流程示例，未记录任何交易。';
+
+  @override
+  String get uiMerchantVerificationReturn => '返回队列';
+
+  @override
+  String get uiMerchantVerificationViewDetails => '查看详情';
+
+  @override
+  String get uiMerchantVerificationProduct => '奶油可颂';
+
+  @override
+  String get uiMerchantVerificationPacks => '2 份';
+
+  @override
+  String get uiMerchantVerificationConfirmationTime => '示例确认时间';
+
+  @override
+  String get uiMerchantVerificationConfirmationDate =>
+      '12 月 14 日 · 18:42（印尼西部时间）';
+
+  @override
+  String get uiMerchantVerificationUsed => '示例订单已取餐';
+
+  @override
+  String get uiMerchantVerificationUsedHelp => '此示例码在本次模拟中已使用。';
+
+  @override
+  String get uiMerchantVerificationViewOrderDetails => '查看订单详情';
+
+  @override
+  String get uiMerchantVerificationUncertain => '取餐状态未确认';
+
+  @override
+  String get uiMerchantVerificationUncertainHelp => '这是连接中断的示例。请先检查状态再重试。';
+
+  @override
+  String get uiMerchantVerificationPending => '等待示例状态检查';
+
+  @override
+  String get uiMerchantVerificationDuplicateGuard => '请勿重复交付同一订单。';
+
+  @override
+  String get uiMerchantVerificationStatusUnavailable => '离线演示无法检查状态。';
+
+  @override
+  String get uiMerchantVerificationCheckStatus => '检查状态';
+
+  @override
+  String get uiMerchantVerificationSupportUnavailable => '离线演示未连接店铺支持。';
+
+  @override
+  String get uiMerchantVerificationStoreSupport => '店铺支持';
 }

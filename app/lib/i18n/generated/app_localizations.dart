@@ -2999,6 +2999,318 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Chat about sample order'**
   String get uiMerchantChatTooltip;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Check code'**
+  String get uiMerchantVerificationAction;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Check pickup code'**
+  String get uiMerchantVerificationEnterTitle;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Pickup Verification'**
+  String get uiMerchantVerificationTitle;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Pickup status'**
+  String get uiMerchantVerificationStatus;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Offline preview · sample orders and codes only'**
+  String get uiMerchantVerificationDisclaimer;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample checks before handing over food'**
+  String get uiMerchantVerificationHandoffIntro;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'This code was not found in the store demo.'**
+  String get uiMerchantVerificationMismatch;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a six-digit sample code.'**
+  String get uiMerchantVerificationLength;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera unavailable in the demo'**
+  String get uiMerchantVerificationCameraTitle;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'The camera is not accessed. Enter a sample code manually.'**
+  String get uiMerchantVerificationCameraHelp;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a sample pickup code.'**
+  String get uiMerchantVerificationEnterInstruction;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Try 000000 for a match or 000001 for an uncertain status. Do not use customer codes.'**
+  String get uiMerchantVerificationSampleCodes;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Preview QR scan'**
+  String get uiMerchantVerificationQrPreview;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'6 digits'**
+  String get uiMerchantVerificationSixDigits;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Check code'**
+  String get uiMerchantVerificationCheck;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Check again'**
+  String get uiMerchantVerificationRetry;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Code matches · Order #DEMO-1042'**
+  String get uiMerchantVerificationMatch;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Hand over chilled'**
+  String get uiMerchantVerificationKeepCold;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample store note: consume before 21:00 WIB.'**
+  String get uiMerchantVerificationStoreNote;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Simulation only. Orders are not changed.'**
+  String get uiMerchantVerificationSimulateOnly;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Simulate handoff'**
+  String get uiMerchantVerificationConfirm;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Check another code'**
+  String get uiMerchantVerificationOtherCode;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'The sample items and quantity match.'**
+  String get uiMerchantVerificationFoodCheck;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'The sample payment has been received.'**
+  String get uiMerchantVerificationPaymentCheck;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Verification code'**
+  String get uiMerchantVerificationVerificationCode;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Pickup window'**
+  String get uiMerchantVerificationWindowLabel;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'18:00–19:00 WIB'**
+  String get uiMerchantVerificationWindow;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'In-store payment'**
+  String get uiMerchantVerificationAtStore;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Rp30,000 · unpaid'**
+  String get uiMerchantVerificationUnpaid;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Nadia (sample)'**
+  String get uiMerchantVerificationBuyer;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'2 packs · Cream-filled croissants'**
+  String get uiMerchantVerificationItem;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready for pickup (sample)'**
+  String get uiMerchantVerificationReady;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Pickup simulation completed'**
+  String get uiMerchantVerificationSuccess;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Nadia received 2 packs in the simulation.'**
+  String get uiMerchantVerificationSuccessBody;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'This only illustrates a surplus food handoff. No transaction was recorded.'**
+  String get uiMerchantVerificationNoTransaction;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to queue'**
+  String get uiMerchantVerificationReturn;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'View details'**
+  String get uiMerchantVerificationViewDetails;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Cream-filled croissants'**
+  String get uiMerchantVerificationProduct;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'2 packs'**
+  String get uiMerchantVerificationPacks;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample confirmation time'**
+  String get uiMerchantVerificationConfirmationTime;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'14 Dec · 18:42 WIB'**
+  String get uiMerchantVerificationConfirmationDate;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample order already picked up'**
+  String get uiMerchantVerificationUsed;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'This sample code has already been used in this simulation.'**
+  String get uiMerchantVerificationUsedHelp;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'View order details'**
+  String get uiMerchantVerificationViewOrderDetails;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Pickup status uncertain'**
+  String get uiMerchantVerificationUncertain;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Example of a lost connection. Check the status before retrying.'**
+  String get uiMerchantVerificationUncertainHelp;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for a sample status check'**
+  String get uiMerchantVerificationPending;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Do not hand over the same order twice.'**
+  String get uiMerchantVerificationDuplicateGuard;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Status checks are unavailable in the offline demo.'**
+  String get uiMerchantVerificationStatusUnavailable;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Check status'**
+  String get uiMerchantVerificationCheckStatus;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Store support is not connected in the offline demo.'**
+  String get uiMerchantVerificationSupportUnavailable;
+
+  /// Offline merchant pickup verification sample label.
+  ///
+  /// In en, this message translates to:
+  /// **'Store support'**
+  String get uiMerchantVerificationStoreSupport;
 }
 
 class _AppLocalizationsDelegate

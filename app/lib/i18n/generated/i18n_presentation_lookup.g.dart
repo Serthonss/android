@@ -56,6 +56,77 @@ final _patternuiDigitValue = RegExp(r'^Digit\ (.+?)$');
 String translateI18nPresentation(AppLocalizations? strings, String value) {
   if (strings == null) return value;
   final literal = switch (value) {
+    "Cek kode" => strings.uiMerchantVerificationAction,
+    "Cek kode pengambilan" => strings.uiMerchantVerificationEnterTitle,
+    "Verifikasi Pengambilan" => strings.uiMerchantVerificationTitle,
+    "Status pengambilan" => strings.uiMerchantVerificationStatus,
+    "Pratinjau offline · hanya pesanan dan kode contoh" =>
+      strings.uiMerchantVerificationDisclaimer,
+    "Verifikasi contoh sebelum makanan diserahkan" =>
+      strings.uiMerchantVerificationHandoffIntro,
+    "Kode tidak ditemukan dalam contoh toko ini." =>
+      strings.uiMerchantVerificationMismatch,
+    "Masukkan 6 digit kode contoh." => strings.uiMerchantVerificationLength,
+    "Kamera tidak tersedia dalam demo" =>
+      strings.uiMerchantVerificationCameraTitle,
+    "Tidak ada akses kamera. Gunakan kode contoh secara manual." =>
+      strings.uiMerchantVerificationCameraHelp,
+    "Masukkan kode pengambilan contoh." =>
+      strings.uiMerchantVerificationEnterInstruction,
+    "Coba 000000 untuk kode cocok atau 000001 untuk status belum pasti. Jangan gunakan kode pelanggan." =>
+      strings.uiMerchantVerificationSampleCodes,
+    "Pratinjau pindai QR" => strings.uiMerchantVerificationQrPreview,
+    "6 digit" => strings.uiMerchantVerificationSixDigits,
+    "Periksa kode" => strings.uiMerchantVerificationCheck,
+    "Periksa lagi" => strings.uiMerchantVerificationRetry,
+    "Kode cocok · Pesanan #DEMO-1042" => strings.uiMerchantVerificationMatch,
+    "Serahkan tetap dingin" => strings.uiMerchantVerificationKeepCold,
+    "Contoh catatan toko: konsumsi sebelum 21.00 WIB." =>
+      strings.uiMerchantVerificationStoreNote,
+    "Simulasi saja. Tidak mengubah pesanan." =>
+      strings.uiMerchantVerificationSimulateOnly,
+    "Simulasikan penyerahan" => strings.uiMerchantVerificationConfirm,
+    "Periksa kode lain" => strings.uiMerchantVerificationOtherCode,
+    "Jumlah dan makanan contoh sudah sesuai." =>
+      strings.uiMerchantVerificationFoodCheck,
+    "Pembayaran contoh sudah diterima." =>
+      strings.uiMerchantVerificationPaymentCheck,
+    "Kode verifikasi" => strings.uiMerchantVerificationVerificationCode,
+    "Jadwal ambil" => strings.uiMerchantVerificationWindowLabel,
+    "18.00 – 19.00 WIB" => strings.uiMerchantVerificationWindow,
+    "Pembayaran di toko" => strings.uiMerchantVerificationAtStore,
+    "Rp30.000 · belum dibayar" => strings.uiMerchantVerificationUnpaid,
+    "Nadia (contoh)" => strings.uiMerchantVerificationBuyer,
+    "2 paket · Croissant isi krim" => strings.uiMerchantVerificationItem,
+    "Siap diambil (contoh)" => strings.uiMerchantVerificationReady,
+    "Simulasi pengambilan berhasil" => strings.uiMerchantVerificationSuccess,
+    "2 paket diterima Nadia dalam simulasi." =>
+      strings.uiMerchantVerificationSuccessBody,
+    "Ini hanya contoh alur penyerahan makanan surplus. Tidak ada transaksi yang tercatat." =>
+      strings.uiMerchantVerificationNoTransaction,
+    "Kembali ke antrean" => strings.uiMerchantVerificationReturn,
+    "Lihat rincian" => strings.uiMerchantVerificationViewDetails,
+    "Croissant isi krim" => strings.uiMerchantVerificationProduct,
+    "2 paket" => strings.uiMerchantVerificationPacks,
+    "Waktu konfirmasi contoh" => strings.uiMerchantVerificationConfirmationTime,
+    "14 Des · 18.42 WIB" => strings.uiMerchantVerificationConfirmationDate,
+    "Pesanan contoh sudah diambil" => strings.uiMerchantVerificationUsed,
+    "Kode contoh ini sudah dipakai dalam simulasi ini." =>
+      strings.uiMerchantVerificationUsedHelp,
+    "Lihat rincian pesanan" => strings.uiMerchantVerificationViewOrderDetails,
+    "Status belum terpastikan" => strings.uiMerchantVerificationUncertain,
+    "Contoh ketika koneksi terputus. Periksa status sebelum mencoba lagi." =>
+      strings.uiMerchantVerificationUncertainHelp,
+    "Menunggu pemeriksaan status contoh" =>
+      strings.uiMerchantVerificationPending,
+    "Jangan serahkan pesanan yang sama dua kali." =>
+      strings.uiMerchantVerificationDuplicateGuard,
+    "Pemeriksaan status tidak tersedia dalam demo offline." =>
+      strings.uiMerchantVerificationStatusUnavailable,
+    "Periksa status" => strings.uiMerchantVerificationCheckStatus,
+    "Bantuan toko tidak terhubung dalam demo offline." =>
+      strings.uiMerchantVerificationSupportUnavailable,
+    "Bantuan toko" => strings.uiMerchantVerificationStoreSupport,
     "Pesanan toko" => strings.uiMerchantOrdersTitle,
     "Scan QR" => strings.uiMerchantScanQr,
     "Pratinjau toko · semua pesanan adalah contoh" =>

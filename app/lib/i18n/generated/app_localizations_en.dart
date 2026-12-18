@@ -1613,4 +1613,180 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get uiMerchantChatTooltip => 'Chat about sample order';
+
+  @override
+  String get uiMerchantVerificationAction => 'Check code';
+
+  @override
+  String get uiMerchantVerificationEnterTitle => 'Check pickup code';
+
+  @override
+  String get uiMerchantVerificationTitle => 'Pickup Verification';
+
+  @override
+  String get uiMerchantVerificationStatus => 'Pickup status';
+
+  @override
+  String get uiMerchantVerificationDisclaimer =>
+      'Offline preview · sample orders and codes only';
+
+  @override
+  String get uiMerchantVerificationHandoffIntro =>
+      'Sample checks before handing over food';
+
+  @override
+  String get uiMerchantVerificationMismatch =>
+      'This code was not found in the store demo.';
+
+  @override
+  String get uiMerchantVerificationLength => 'Enter a six-digit sample code.';
+
+  @override
+  String get uiMerchantVerificationCameraTitle =>
+      'Camera unavailable in the demo';
+
+  @override
+  String get uiMerchantVerificationCameraHelp =>
+      'The camera is not accessed. Enter a sample code manually.';
+
+  @override
+  String get uiMerchantVerificationEnterInstruction =>
+      'Enter a sample pickup code.';
+
+  @override
+  String get uiMerchantVerificationSampleCodes =>
+      'Try 000000 for a match or 000001 for an uncertain status. Do not use customer codes.';
+
+  @override
+  String get uiMerchantVerificationQrPreview => 'Preview QR scan';
+
+  @override
+  String get uiMerchantVerificationSixDigits => '6 digits';
+
+  @override
+  String get uiMerchantVerificationCheck => 'Check code';
+
+  @override
+  String get uiMerchantVerificationRetry => 'Check again';
+
+  @override
+  String get uiMerchantVerificationMatch => 'Code matches · Order #DEMO-1042';
+
+  @override
+  String get uiMerchantVerificationKeepCold => 'Hand over chilled';
+
+  @override
+  String get uiMerchantVerificationStoreNote =>
+      'Sample store note: consume before 21:00 WIB.';
+
+  @override
+  String get uiMerchantVerificationSimulateOnly =>
+      'Simulation only. Orders are not changed.';
+
+  @override
+  String get uiMerchantVerificationConfirm => 'Simulate handoff';
+
+  @override
+  String get uiMerchantVerificationOtherCode => 'Check another code';
+
+  @override
+  String get uiMerchantVerificationFoodCheck =>
+      'The sample items and quantity match.';
+
+  @override
+  String get uiMerchantVerificationPaymentCheck =>
+      'The sample payment has been received.';
+
+  @override
+  String get uiMerchantVerificationVerificationCode => 'Verification code';
+
+  @override
+  String get uiMerchantVerificationWindowLabel => 'Pickup window';
+
+  @override
+  String get uiMerchantVerificationWindow => '18:00–19:00 WIB';
+
+  @override
+  String get uiMerchantVerificationAtStore => 'In-store payment';
+
+  @override
+  String get uiMerchantVerificationUnpaid => 'Rp30,000 · unpaid';
+
+  @override
+  String get uiMerchantVerificationBuyer => 'Nadia (sample)';
+
+  @override
+  String get uiMerchantVerificationItem => '2 packs · Cream-filled croissants';
+
+  @override
+  String get uiMerchantVerificationReady => 'Ready for pickup (sample)';
+
+  @override
+  String get uiMerchantVerificationSuccess => 'Pickup simulation completed';
+
+  @override
+  String get uiMerchantVerificationSuccessBody =>
+      'Nadia received 2 packs in the simulation.';
+
+  @override
+  String get uiMerchantVerificationNoTransaction =>
+      'This only illustrates a surplus food handoff. No transaction was recorded.';
+
+  @override
+  String get uiMerchantVerificationReturn => 'Back to queue';
+
+  @override
+  String get uiMerchantVerificationViewDetails => 'View details';
+
+  @override
+  String get uiMerchantVerificationProduct => 'Cream-filled croissants';
+
+  @override
+  String get uiMerchantVerificationPacks => '2 packs';
+
+  @override
+  String get uiMerchantVerificationConfirmationTime =>
+      'Sample confirmation time';
+
+  @override
+  String get uiMerchantVerificationConfirmationDate => '14 Dec · 18:42 WIB';
+
+  @override
+  String get uiMerchantVerificationUsed => 'Sample order already picked up';
+
+  @override
+  String get uiMerchantVerificationUsedHelp =>
+      'This sample code has already been used in this simulation.';
+
+  @override
+  String get uiMerchantVerificationViewOrderDetails => 'View order details';
+
+  @override
+  String get uiMerchantVerificationUncertain => 'Pickup status uncertain';
+
+  @override
+  String get uiMerchantVerificationUncertainHelp =>
+      'Example of a lost connection. Check the status before retrying.';
+
+  @override
+  String get uiMerchantVerificationPending =>
+      'Waiting for a sample status check';
+
+  @override
+  String get uiMerchantVerificationDuplicateGuard =>
+      'Do not hand over the same order twice.';
+
+  @override
+  String get uiMerchantVerificationStatusUnavailable =>
+      'Status checks are unavailable in the offline demo.';
+
+  @override
+  String get uiMerchantVerificationCheckStatus => 'Check status';
+
+  @override
+  String get uiMerchantVerificationSupportUnavailable =>
+      'Store support is not connected in the offline demo.';
+
+  @override
+  String get uiMerchantVerificationStoreSupport => 'Store support';
 }

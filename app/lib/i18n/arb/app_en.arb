@@ -2017,5 +2017,213 @@
   "uiMerchantChatTooltip": "Chat about sample order",
   "@uiMerchantChatTooltip": {
     "description": "Merchant orders preview label."
+  },
+  "uiMerchantVerificationAction": "Check code",
+  "@uiMerchantVerificationAction": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationEnterTitle": "Check pickup code",
+  "@uiMerchantVerificationEnterTitle": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationTitle": "Pickup Verification",
+  "@uiMerchantVerificationTitle": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationStatus": "Pickup status",
+  "@uiMerchantVerificationStatus": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationDisclaimer": "Offline preview · sample orders and codes only",
+  "@uiMerchantVerificationDisclaimer": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationHandoffIntro": "Sample checks before handing over food",
+  "@uiMerchantVerificationHandoffIntro": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationMismatch": "This code was not found in the store demo.",
+  "@uiMerchantVerificationMismatch": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationLength": "Enter a six-digit sample code.",
+  "@uiMerchantVerificationLength": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationCameraTitle": "Camera unavailable in the demo",
+  "@uiMerchantVerificationCameraTitle": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationCameraHelp": "The camera is not accessed. Enter a sample code manually.",
+  "@uiMerchantVerificationCameraHelp": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationEnterInstruction": "Enter a sample pickup code.",
+  "@uiMerchantVerificationEnterInstruction": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationSampleCodes": "Try 000000 for a match or 000001 for an uncertain status. Do not use customer codes.",
+  "@uiMerchantVerificationSampleCodes": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationQrPreview": "Preview QR scan",
+  "@uiMerchantVerificationQrPreview": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationSixDigits": "6 digits",
+  "@uiMerchantVerificationSixDigits": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationCheck": "Check code",
+  "@uiMerchantVerificationCheck": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationRetry": "Check again",
+  "@uiMerchantVerificationRetry": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationMatch": "Code matches · Order #DEMO-1042",
+  "@uiMerchantVerificationMatch": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationKeepCold": "Hand over chilled",
+  "@uiMerchantVerificationKeepCold": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationStoreNote": "Sample store note: consume before 21:00 WIB.",
+  "@uiMerchantVerificationStoreNote": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationSimulateOnly": "Simulation only. Orders are not changed.",
+  "@uiMerchantVerificationSimulateOnly": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationConfirm": "Simulate handoff",
+  "@uiMerchantVerificationConfirm": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationOtherCode": "Check another code",
+  "@uiMerchantVerificationOtherCode": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationFoodCheck": "The sample items and quantity match.",
+  "@uiMerchantVerificationFoodCheck": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationPaymentCheck": "The sample payment has been received.",
+  "@uiMerchantVerificationPaymentCheck": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationVerificationCode": "Verification code",
+  "@uiMerchantVerificationVerificationCode": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationWindowLabel": "Pickup window",
+  "@uiMerchantVerificationWindowLabel": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationWindow": "18:00–19:00 WIB",
+  "@uiMerchantVerificationWindow": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationAtStore": "In-store payment",
+  "@uiMerchantVerificationAtStore": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationUnpaid": "Rp30,000 · unpaid",
+  "@uiMerchantVerificationUnpaid": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationBuyer": "Nadia (sample)",
+  "@uiMerchantVerificationBuyer": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationItem": "2 packs · Cream-filled croissants",
+  "@uiMerchantVerificationItem": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationReady": "Ready for pickup (sample)",
+  "@uiMerchantVerificationReady": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationSuccess": "Pickup simulation completed",
+  "@uiMerchantVerificationSuccess": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationSuccessBody": "Nadia received 2 packs in the simulation.",
+  "@uiMerchantVerificationSuccessBody": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationNoTransaction": "This only illustrates a surplus food handoff. No transaction was recorded.",
+  "@uiMerchantVerificationNoTransaction": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationReturn": "Back to queue",
+  "@uiMerchantVerificationReturn": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationViewDetails": "View details",
+  "@uiMerchantVerificationViewDetails": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationProduct": "Cream-filled croissants",
+  "@uiMerchantVerificationProduct": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationPacks": "2 packs",
+  "@uiMerchantVerificationPacks": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationConfirmationTime": "Sample confirmation time",
+  "@uiMerchantVerificationConfirmationTime": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationConfirmationDate": "14 Dec · 18:42 WIB",
+  "@uiMerchantVerificationConfirmationDate": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationUsed": "Sample order already picked up",
+  "@uiMerchantVerificationUsed": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationUsedHelp": "This sample code has already been used in this simulation.",
+  "@uiMerchantVerificationUsedHelp": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationViewOrderDetails": "View order details",
+  "@uiMerchantVerificationViewOrderDetails": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationUncertain": "Pickup status uncertain",
+  "@uiMerchantVerificationUncertain": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationUncertainHelp": "Example of a lost connection. Check the status before retrying.",
+  "@uiMerchantVerificationUncertainHelp": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationPending": "Waiting for a sample status check",
+  "@uiMerchantVerificationPending": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationDuplicateGuard": "Do not hand over the same order twice.",
+  "@uiMerchantVerificationDuplicateGuard": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationStatusUnavailable": "Status checks are unavailable in the offline demo.",
+  "@uiMerchantVerificationStatusUnavailable": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationCheckStatus": "Check status",
+  "@uiMerchantVerificationCheckStatus": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationSupportUnavailable": "Store support is not connected in the offline demo.",
+  "@uiMerchantVerificationSupportUnavailable": {
+    "description": "Offline merchant pickup verification sample label."
+  },
+  "uiMerchantVerificationStoreSupport": "Store support",
+  "@uiMerchantVerificationStoreSupport": {
+    "description": "Offline merchant pickup verification sample label."
   }
 }
