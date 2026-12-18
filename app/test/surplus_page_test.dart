@@ -20,10 +20,17 @@ void main() {
 
     await tester.tap(find.text('Ditutup'));
     await tester.pumpAndSettle();
-    expect(
-      find.text('Belum ada penawaran ditutup dalam contoh ini'),
-      findsOneWidget,
-    );
+    expect(find.text('Croissant isi krim'), findsOneWidget);
+    final action = find.text('Tawarkan lagi');
+    if (action.evaluate().isEmpty) {
+      await tester.scrollUntilVisible(
+        action,
+        150,
+        scrollable: find.byType(Scrollable).first,
+      );
+    }
+    expect(action, findsOneWidget);
+    expect(find.text('Penawaran lama · contoh'), findsOneWidget);
   });
 
   testWidgets('Home opens the separate merchant preview', (tester) async {

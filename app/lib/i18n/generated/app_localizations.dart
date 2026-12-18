@@ -2957,6 +2957,228 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Sample offer options'**
   String get uiDemoOfferOptions;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Copied Draft'**
+  String get merchantCopyTitle;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Unpublished'**
+  String get merchantCopyUnpublished;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Merchant preview. This is a sample copy, not real stock or an actual offer.'**
+  String get merchantCopyNotice;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Copied to the sample draft'**
+  String get merchantCopyBanner;
+
+  /// Existing sample draft count; editing is unavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'1 sample draft · editing unavailable'**
+  String get merchantCopyExistingDraftStub;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Closed'**
+  String get merchantCopyClosedTab;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous offer · sample'**
+  String get merchantCopyClosedSample;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Offer again'**
+  String get merchantCopyEntry;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Product name'**
+  String get merchantCopyProductName;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Cream-filled croissant'**
+  String get merchantCopySampleName;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample regular price'**
+  String get merchantCopyNormalPrice;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample surplus price'**
+  String get merchantCopyDiscountPrice;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'50% off'**
+  String get merchantCopyDiscount;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete the new batch details'**
+  String get merchantCopyBatch;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample pack quantity'**
+  String get merchantCopyQuantity;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Prepared / cooked on'**
+  String get merchantCopyPrepared;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Store\'s consumption limit (sample)'**
+  String get merchantCopyLimit;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample pickup window · WIB'**
+  String get merchantCopyPickup;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Preparation date'**
+  String get merchantCopyPreparedDate;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Preparation time'**
+  String get merchantCopyPreparedTime;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample limit date'**
+  String get merchantCopyLimitDate;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample limit time'**
+  String get merchantCopyLimitTime;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Pickup start time'**
+  String get merchantCopyPickupStart;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Pickup end time'**
+  String get merchantCopyPickupEnd;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Start'**
+  String get merchantCopyStart;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'End'**
+  String get merchantCopyEnd;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose date'**
+  String get merchantCopyChooseDate;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose time'**
+  String get merchantCopyChooseTime;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Only the sample name and prices are copied. Enter a new quantity and schedule. Sample pickup is on the preparation date.'**
+  String get merchantCopyFresh;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Publish Offer'**
+  String get merchantCopyPublish;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Save Draft First'**
+  String get merchantCopySave;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample draft saved while this Surplus screen remains open.'**
+  String get merchantCopySaved;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a positive pack quantity and the sample batch dates and times.'**
+  String get merchantCopyIncomplete;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'The sample limit must be after preparation.'**
+  String get merchantCopyLimitOrder;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'The sample pickup end must be after its start.'**
+  String get merchantCopyPickupOrder;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'The sample pickup window must be between preparation and the sample limit.'**
+  String get merchantCopyPickupBounds;
+
+  /// Merchant copied draft preview form text.
+  ///
+  /// In en, this message translates to:
+  /// **'No offer was published. This button is for preview only.'**
+  String get merchantCopyUnavailable;
 }
 
 class _AppLocalizationsDelegate

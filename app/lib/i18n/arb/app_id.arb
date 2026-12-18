@@ -1989,5 +1989,153 @@
   "uiDemoOfferOptions": "Opsi penawaran contoh",
   "@uiDemoOfferOptions": {
     "description": "Merchant preview label."
+  },
+  "merchantCopyTitle": "Draf Salinan",
+  "@merchantCopyTitle": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyUnpublished": "Belum diterbitkan",
+  "@merchantCopyUnpublished": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyNotice": "Pratinjau toko. Ini salinan contoh, bukan stok atau penawaran nyata.",
+  "@merchantCopyNotice": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyBanner": "Berhasil disalin ke draf contoh",
+  "@merchantCopyBanner": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyExistingDraftStub": "1 draf contoh · belum dapat diedit",
+  "@merchantCopyExistingDraftStub": {
+    "description": "Existing sample draft count; editing is unavailable."
+  },
+  "merchantCopyClosedTab": "Ditutup",
+  "@merchantCopyClosedTab": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyClosedSample": "Penawaran lama · contoh",
+  "@merchantCopyClosedSample": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyEntry": "Tawarkan lagi",
+  "@merchantCopyEntry": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyProductName": "Nama produk",
+  "@merchantCopyProductName": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopySampleName": "Croissant isi krim",
+  "@merchantCopySampleName": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyNormalPrice": "Harga normal contoh",
+  "@merchantCopyNormalPrice": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyDiscountPrice": "Harga surplus contoh",
+  "@merchantCopyDiscountPrice": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyDiscount": "Diskon 50%",
+  "@merchantCopyDiscount": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyBatch": "Lengkapi data batch baru",
+  "@merchantCopyBatch": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyQuantity": "Jumlah paket contoh",
+  "@merchantCopyQuantity": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPrepared": "Dibuat / dimasak pada",
+  "@merchantCopyPrepared": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyLimit": "Batas konsumsi dari toko (contoh)",
+  "@merchantCopyLimit": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPickup": "Jadwal pengambilan contoh · WIB",
+  "@merchantCopyPickup": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPreparedDate": "Tanggal dibuat",
+  "@merchantCopyPreparedDate": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPreparedTime": "Jam dibuat",
+  "@merchantCopyPreparedTime": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyLimitDate": "Tanggal batas contoh",
+  "@merchantCopyLimitDate": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyLimitTime": "Jam batas contoh",
+  "@merchantCopyLimitTime": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPickupStart": "Jam mulai pengambilan",
+  "@merchantCopyPickupStart": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPickupEnd": "Jam selesai pengambilan",
+  "@merchantCopyPickupEnd": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyStart": "Mulai",
+  "@merchantCopyStart": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyEnd": "Selesai",
+  "@merchantCopyEnd": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyChooseDate": "Pilih tanggal",
+  "@merchantCopyChooseDate": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyChooseTime": "Pilih jam",
+  "@merchantCopyChooseTime": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyFresh": "Hanya nama dan harga contoh yang disalin. Isi jumlah dan jadwal baru. Jam pengambilan contoh mengikuti tanggal dibuat.",
+  "@merchantCopyFresh": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPublish": "Terbitkan Penawaran",
+  "@merchantCopyPublish": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopySave": "Simpan Draf Terlebih Dahulu",
+  "@merchantCopySave": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopySaved": "Draf contoh tersimpan selama halaman Kelola surplus ini terbuka.",
+  "@merchantCopySaved": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyIncomplete": "Isi jumlah paket positif serta tanggal dan jam batch contoh.",
+  "@merchantCopyIncomplete": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyLimitOrder": "Batas contoh harus setelah waktu dibuat.",
+  "@merchantCopyLimitOrder": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPickupOrder": "Jam selesai contoh harus setelah jam mulai.",
+  "@merchantCopyPickupOrder": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPickupBounds": "Jam pengambilan contoh harus di antara waktu dibuat dan batas contoh.",
+  "@merchantCopyPickupBounds": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyUnavailable": "Penawaran tidak diterbitkan. Tombol ini hanya pratinjau.",
+  "@merchantCopyUnavailable": {
+    "description": "Merchant copied draft preview form text."
   }
 }

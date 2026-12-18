@@ -1989,5 +1989,153 @@
   "uiDemoOfferOptions": "Sample offer options",
   "@uiDemoOfferOptions": {
     "description": "Merchant preview label."
+  },
+  "merchantCopyTitle": "Copied Draft",
+  "@merchantCopyTitle": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyUnpublished": "Unpublished",
+  "@merchantCopyUnpublished": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyNotice": "Merchant preview. This is a sample copy, not real stock or an actual offer.",
+  "@merchantCopyNotice": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyBanner": "Copied to the sample draft",
+  "@merchantCopyBanner": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyExistingDraftStub": "1 sample draft · editing unavailable",
+  "@merchantCopyExistingDraftStub": {
+    "description": "Existing sample draft count; editing is unavailable."
+  },
+  "merchantCopyClosedTab": "Closed",
+  "@merchantCopyClosedTab": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyClosedSample": "Previous offer · sample",
+  "@merchantCopyClosedSample": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyEntry": "Offer again",
+  "@merchantCopyEntry": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyProductName": "Product name",
+  "@merchantCopyProductName": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopySampleName": "Cream-filled croissant",
+  "@merchantCopySampleName": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyNormalPrice": "Sample regular price",
+  "@merchantCopyNormalPrice": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyDiscountPrice": "Sample surplus price",
+  "@merchantCopyDiscountPrice": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyDiscount": "50% off",
+  "@merchantCopyDiscount": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyBatch": "Complete the new batch details",
+  "@merchantCopyBatch": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyQuantity": "Sample pack quantity",
+  "@merchantCopyQuantity": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPrepared": "Prepared / cooked on",
+  "@merchantCopyPrepared": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyLimit": "Store's consumption limit (sample)",
+  "@merchantCopyLimit": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPickup": "Sample pickup window · WIB",
+  "@merchantCopyPickup": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPreparedDate": "Preparation date",
+  "@merchantCopyPreparedDate": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPreparedTime": "Preparation time",
+  "@merchantCopyPreparedTime": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyLimitDate": "Sample limit date",
+  "@merchantCopyLimitDate": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyLimitTime": "Sample limit time",
+  "@merchantCopyLimitTime": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPickupStart": "Pickup start time",
+  "@merchantCopyPickupStart": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPickupEnd": "Pickup end time",
+  "@merchantCopyPickupEnd": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyStart": "Start",
+  "@merchantCopyStart": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyEnd": "End",
+  "@merchantCopyEnd": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyChooseDate": "Choose date",
+  "@merchantCopyChooseDate": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyChooseTime": "Choose time",
+  "@merchantCopyChooseTime": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyFresh": "Only the sample name and prices are copied. Enter a new quantity and schedule. Sample pickup is on the preparation date.",
+  "@merchantCopyFresh": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPublish": "Publish Offer",
+  "@merchantCopyPublish": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopySave": "Save Draft First",
+  "@merchantCopySave": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopySaved": "Sample draft saved while this Surplus screen remains open.",
+  "@merchantCopySaved": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyIncomplete": "Enter a positive pack quantity and the sample batch dates and times.",
+  "@merchantCopyIncomplete": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyLimitOrder": "The sample limit must be after preparation.",
+  "@merchantCopyLimitOrder": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPickupOrder": "The sample pickup end must be after its start.",
+  "@merchantCopyPickupOrder": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPickupBounds": "The sample pickup window must be between preparation and the sample limit.",
+  "@merchantCopyPickupBounds": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyUnavailable": "No offer was published. This button is for preview only.",
+  "@merchantCopyUnavailable": {
+    "description": "Merchant copied draft preview form text."
   }
 }

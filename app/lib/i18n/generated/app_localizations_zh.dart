@@ -1529,6 +1529,117 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get uiDemoOfferOptions => '示例商品选项';
+
+  @override
+  String get merchantCopyTitle => '复制草稿';
+
+  @override
+  String get merchantCopyUnpublished => '尚未发布';
+
+  @override
+  String get merchantCopyNotice => '商家预览。这是示例副本，不代表真实库存或优惠。';
+
+  @override
+  String get merchantCopyBanner => '已复制到示例草稿';
+
+  @override
+  String get merchantCopyExistingDraftStub => '1 份示例草稿 · 暂不可编辑';
+
+  @override
+  String get merchantCopyClosedTab => '已关闭';
+
+  @override
+  String get merchantCopyClosedSample => '过往优惠 · 示例';
+
+  @override
+  String get merchantCopyEntry => '再次提供';
+
+  @override
+  String get merchantCopyProductName => '商品名称';
+
+  @override
+  String get merchantCopySampleName => '奶油可颂';
+
+  @override
+  String get merchantCopyNormalPrice => '示例原价';
+
+  @override
+  String get merchantCopyDiscountPrice => '示例余量价';
+
+  @override
+  String get merchantCopyDiscount => '五折';
+
+  @override
+  String get merchantCopyBatch => '填写新批次信息';
+
+  @override
+  String get merchantCopyQuantity => '示例份数';
+
+  @override
+  String get merchantCopyPrepared => '制作或烹饪时间';
+
+  @override
+  String get merchantCopyLimit => '商家标注的食用时限（示例）';
+
+  @override
+  String get merchantCopyPickup => '示例取餐时段 · 印尼西部时间';
+
+  @override
+  String get merchantCopyPreparedDate => '制作日期';
+
+  @override
+  String get merchantCopyPreparedTime => '制作时间';
+
+  @override
+  String get merchantCopyLimitDate => '示例时限日期';
+
+  @override
+  String get merchantCopyLimitTime => '示例时限时间';
+
+  @override
+  String get merchantCopyPickupStart => '取餐开始时间';
+
+  @override
+  String get merchantCopyPickupEnd => '取餐结束时间';
+
+  @override
+  String get merchantCopyStart => '开始';
+
+  @override
+  String get merchantCopyEnd => '结束';
+
+  @override
+  String get merchantCopyChooseDate => '选择日期';
+
+  @override
+  String get merchantCopyChooseTime => '选择时间';
+
+  @override
+  String get merchantCopyFresh => '仅复制示例名称和价格。请填写新的数量与时间。示例取餐安排在制作当日。';
+
+  @override
+  String get merchantCopyPublish => '发布优惠';
+
+  @override
+  String get merchantCopySave => '先保存草稿';
+
+  @override
+  String get merchantCopySaved => '示例草稿仅在本次余量管理页面保持打开时保存。';
+
+  @override
+  String get merchantCopyIncomplete => '请填写大于零的份数以及示例批次的日期和时间。';
+
+  @override
+  String get merchantCopyLimitOrder => '示例时限必须晚于制作时间。';
+
+  @override
+  String get merchantCopyPickupOrder => '示例取餐结束时间必须晚于开始时间。';
+
+  @override
+  String get merchantCopyPickupBounds => '示例取餐时段必须在制作时间和示例时限之间。';
+
+  @override
+  String get merchantCopyUnavailable => '未发布任何优惠。此按钮仅用于预览。';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -3055,4 +3166,115 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get uiDemoOfferOptions => '示例商品选项';
+
+  @override
+  String get merchantCopyTitle => '复制草稿';
+
+  @override
+  String get merchantCopyUnpublished => '尚未发布';
+
+  @override
+  String get merchantCopyNotice => '商家预览。这是示例副本，不代表真实库存或优惠。';
+
+  @override
+  String get merchantCopyBanner => '已复制到示例草稿';
+
+  @override
+  String get merchantCopyExistingDraftStub => '1 份示例草稿 · 暂不可编辑';
+
+  @override
+  String get merchantCopyClosedTab => '已关闭';
+
+  @override
+  String get merchantCopyClosedSample => '过往优惠 · 示例';
+
+  @override
+  String get merchantCopyEntry => '再次提供';
+
+  @override
+  String get merchantCopyProductName => '商品名称';
+
+  @override
+  String get merchantCopySampleName => '奶油可颂';
+
+  @override
+  String get merchantCopyNormalPrice => '示例原价';
+
+  @override
+  String get merchantCopyDiscountPrice => '示例余量价';
+
+  @override
+  String get merchantCopyDiscount => '五折';
+
+  @override
+  String get merchantCopyBatch => '填写新批次信息';
+
+  @override
+  String get merchantCopyQuantity => '示例份数';
+
+  @override
+  String get merchantCopyPrepared => '制作或烹饪时间';
+
+  @override
+  String get merchantCopyLimit => '商家标注的食用时限（示例）';
+
+  @override
+  String get merchantCopyPickup => '示例取餐时段 · 印尼西部时间';
+
+  @override
+  String get merchantCopyPreparedDate => '制作日期';
+
+  @override
+  String get merchantCopyPreparedTime => '制作时间';
+
+  @override
+  String get merchantCopyLimitDate => '示例时限日期';
+
+  @override
+  String get merchantCopyLimitTime => '示例时限时间';
+
+  @override
+  String get merchantCopyPickupStart => '取餐开始时间';
+
+  @override
+  String get merchantCopyPickupEnd => '取餐结束时间';
+
+  @override
+  String get merchantCopyStart => '开始';
+
+  @override
+  String get merchantCopyEnd => '结束';
+
+  @override
+  String get merchantCopyChooseDate => '选择日期';
+
+  @override
+  String get merchantCopyChooseTime => '选择时间';
+
+  @override
+  String get merchantCopyFresh => '仅复制示例名称和价格。请填写新的数量与时间。示例取餐安排在制作当日。';
+
+  @override
+  String get merchantCopyPublish => '发布优惠';
+
+  @override
+  String get merchantCopySave => '先保存草稿';
+
+  @override
+  String get merchantCopySaved => '示例草稿仅在本次余量管理页面保持打开时保存。';
+
+  @override
+  String get merchantCopyIncomplete => '请填写大于零的份数以及示例批次的日期和时间。';
+
+  @override
+  String get merchantCopyLimitOrder => '示例时限必须晚于制作时间。';
+
+  @override
+  String get merchantCopyPickupOrder => '示例取餐结束时间必须晚于开始时间。';
+
+  @override
+  String get merchantCopyPickupBounds => '示例取餐时段必须在制作时间和示例时限之间。';
+
+  @override
+  String get merchantCopyUnavailable => '未发布任何优惠。此按钮仅用于预览。';
 }

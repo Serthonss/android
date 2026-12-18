@@ -1601,4 +1601,124 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get uiDemoOfferOptions => 'Opsi penawaran contoh';
+
+  @override
+  String get merchantCopyTitle => 'Draf Salinan';
+
+  @override
+  String get merchantCopyUnpublished => 'Belum diterbitkan';
+
+  @override
+  String get merchantCopyNotice =>
+      'Pratinjau toko. Ini salinan contoh, bukan stok atau penawaran nyata.';
+
+  @override
+  String get merchantCopyBanner => 'Berhasil disalin ke draf contoh';
+
+  @override
+  String get merchantCopyExistingDraftStub =>
+      '1 draf contoh · belum dapat diedit';
+
+  @override
+  String get merchantCopyClosedTab => 'Ditutup';
+
+  @override
+  String get merchantCopyClosedSample => 'Penawaran lama · contoh';
+
+  @override
+  String get merchantCopyEntry => 'Tawarkan lagi';
+
+  @override
+  String get merchantCopyProductName => 'Nama produk';
+
+  @override
+  String get merchantCopySampleName => 'Croissant isi krim';
+
+  @override
+  String get merchantCopyNormalPrice => 'Harga normal contoh';
+
+  @override
+  String get merchantCopyDiscountPrice => 'Harga surplus contoh';
+
+  @override
+  String get merchantCopyDiscount => 'Diskon 50%';
+
+  @override
+  String get merchantCopyBatch => 'Lengkapi data batch baru';
+
+  @override
+  String get merchantCopyQuantity => 'Jumlah paket contoh';
+
+  @override
+  String get merchantCopyPrepared => 'Dibuat / dimasak pada';
+
+  @override
+  String get merchantCopyLimit => 'Batas konsumsi dari toko (contoh)';
+
+  @override
+  String get merchantCopyPickup => 'Jadwal pengambilan contoh · WIB';
+
+  @override
+  String get merchantCopyPreparedDate => 'Tanggal dibuat';
+
+  @override
+  String get merchantCopyPreparedTime => 'Jam dibuat';
+
+  @override
+  String get merchantCopyLimitDate => 'Tanggal batas contoh';
+
+  @override
+  String get merchantCopyLimitTime => 'Jam batas contoh';
+
+  @override
+  String get merchantCopyPickupStart => 'Jam mulai pengambilan';
+
+  @override
+  String get merchantCopyPickupEnd => 'Jam selesai pengambilan';
+
+  @override
+  String get merchantCopyStart => 'Mulai';
+
+  @override
+  String get merchantCopyEnd => 'Selesai';
+
+  @override
+  String get merchantCopyChooseDate => 'Pilih tanggal';
+
+  @override
+  String get merchantCopyChooseTime => 'Pilih jam';
+
+  @override
+  String get merchantCopyFresh =>
+      'Hanya nama dan harga contoh yang disalin. Isi jumlah dan jadwal baru. Jam pengambilan contoh mengikuti tanggal dibuat.';
+
+  @override
+  String get merchantCopyPublish => 'Terbitkan Penawaran';
+
+  @override
+  String get merchantCopySave => 'Simpan Draf Terlebih Dahulu';
+
+  @override
+  String get merchantCopySaved =>
+      'Draf contoh tersimpan selama halaman Kelola surplus ini terbuka.';
+
+  @override
+  String get merchantCopyIncomplete =>
+      'Isi jumlah paket positif serta tanggal dan jam batch contoh.';
+
+  @override
+  String get merchantCopyLimitOrder =>
+      'Batas contoh harus setelah waktu dibuat.';
+
+  @override
+  String get merchantCopyPickupOrder =>
+      'Jam selesai contoh harus setelah jam mulai.';
+
+  @override
+  String get merchantCopyPickupBounds =>
+      'Jam pengambilan contoh harus di antara waktu dibuat dan batas contoh.';
+
+  @override
+  String get merchantCopyUnavailable =>
+      'Penawaran tidak diterbitkan. Tombol ini hanya pratinjau.';
 }
