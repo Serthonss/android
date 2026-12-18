@@ -2016,8 +2016,7 @@
   "merchantOfferSaveDraft": "保存草稿",
   "merchantOfferSaved": "草稿已在本次会话中保存 · {time}",
   "merchantOfferLocalOnly": "草稿仅在本次预览会话中保留。",
-  "merchantOfferNext": "继续设置时间和储存条件",
-  "merchantOfferNextUnavailable": "暂未提供时间和储存设置。优惠未发布。",
+  "merchantOfferNext": "查看此优惠",
   "merchantOfferRequired": "必填。",
   "merchantOfferPriceError": "请输入大于零的整数印尼盾金额。",
   "merchantOfferDiscountError": "余量食品价必须低于原价。",
@@ -2036,5 +2035,29 @@
         "type": "String"
       }
     }
-  }
+  },
+  "merchantReviewTitle": "查看优惠",
+  "merchantReviewSubtitle": "请再次检查优惠草稿的详细信息。",
+  "merchantReviewDraft": "草稿 · 买家不可见",
+  "merchantReviewPackages": "草稿中有 {count} 份",
+  "@merchantReviewPackages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "merchantReviewDetails": "优惠详情",
+  "merchantReviewPickup": "取餐",
+  "merchantReviewPreparation": "制作时间",
+  "merchantReviewConsumeBy": "商家标注的食用期限",
+  "merchantReviewStorage": "储存",
+  "merchantReviewAllergens": "配料和过敏原",
+  "merchantReviewMissing": "此预览中尚未填写。",
+  "merchantReviewPreviewNote": "时间、储存条件和过敏原尚未确认。此优惠不会发布。",
+  "merchantReviewConfirm": "我已检查此草稿的详细信息。",
+  "merchantReviewPublish": "发布优惠",
+  "merchantReviewNotPublished": "此预览不支持发布。未发布任何优惠。",
+  "merchantReviewBack": "返回草稿",
+  "merchantReviewUnavailable": "请从优惠编辑器打开此预览。"
 }

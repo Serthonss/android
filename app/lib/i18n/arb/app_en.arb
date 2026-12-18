@@ -2104,13 +2104,9 @@
   "@merchantOfferLocalOnly": {
     "description": "Merchant offer editor preview: LocalOnly."
   },
-  "merchantOfferNext": "Continue to timing & storage",
+  "merchantOfferNext": "Review this offer",
   "@merchantOfferNext": {
     "description": "Merchant offer editor preview: Next."
-  },
-  "merchantOfferNextUnavailable": "Timing and storage are not available yet. No offer was published.",
-  "@merchantOfferNextUnavailable": {
-    "description": "Merchant offer editor preview: NextUnavailable."
   },
   "merchantOfferRequired": "Required.",
   "@merchantOfferRequired": {
@@ -2123,5 +2119,78 @@
   "merchantOfferDiscountError": "Surplus price must be below the original price.",
   "@merchantOfferDiscountError": {
     "description": "Merchant offer editor preview: DiscountError."
+  },
+  "merchantReviewTitle": "Review offer",
+  "@merchantReviewTitle": {
+    "description": "Merchant offer review preview: Title."
+  },
+  "merchantReviewSubtitle": "Double-check the offer details in this draft.",
+  "@merchantReviewSubtitle": {
+    "description": "Merchant offer review preview: Subtitle."
+  },
+  "merchantReviewDraft": "Draft · Not visible to customers",
+  "@merchantReviewDraft": {
+    "description": "Merchant offer review preview: Draft."
+  },
+  "merchantReviewPackages": "{count, plural, one{1 pack in this draft} other{{count} packs in this draft}}",
+  "@merchantReviewPackages": {
+    "description": "Merchant offer review preview: Packages.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "merchantReviewDetails": "Offer details",
+  "@merchantReviewDetails": {
+    "description": "Merchant offer review preview: Details."
+  },
+  "merchantReviewPickup": "Pickup",
+  "@merchantReviewPickup": {
+    "description": "Merchant offer review preview: Pickup."
+  },
+  "merchantReviewPreparation": "Preparation time",
+  "@merchantReviewPreparation": {
+    "description": "Merchant offer review preview: Preparation."
+  },
+  "merchantReviewConsumeBy": "Store-provided consume-by time",
+  "@merchantReviewConsumeBy": {
+    "description": "Merchant offer review preview: ConsumeBy."
+  },
+  "merchantReviewStorage": "Storage",
+  "@merchantReviewStorage": {
+    "description": "Merchant offer review preview: Storage."
+  },
+  "merchantReviewAllergens": "Ingredients & allergens",
+  "@merchantReviewAllergens": {
+    "description": "Merchant offer review preview: Allergens."
+  },
+  "merchantReviewMissing": "Not entered in this preview.",
+  "@merchantReviewMissing": {
+    "description": "Merchant offer review preview: Missing."
+  },
+  "merchantReviewPreviewNote": "Timing, storage, and allergens have not been confirmed. This offer will not be published.",
+  "@merchantReviewPreviewNote": {
+    "description": "Merchant offer review preview: PreviewNote."
+  },
+  "merchantReviewConfirm": "I’ve reviewed the details in this draft.",
+  "@merchantReviewConfirm": {
+    "description": "Merchant offer review preview: Confirm."
+  },
+  "merchantReviewPublish": "Publish offer",
+  "@merchantReviewPublish": {
+    "description": "Merchant offer review preview: Publish."
+  },
+  "merchantReviewNotPublished": "Publishing is unavailable in this preview. No offer was published.",
+  "@merchantReviewNotPublished": {
+    "description": "Merchant offer review preview: NotPublished."
+  },
+  "merchantReviewBack": "Back to draft",
+  "@merchantReviewBack": {
+    "description": "Merchant offer review preview: Back."
+  },
+  "merchantReviewUnavailable": "Open this preview from the offer editor.",
+  "@merchantReviewUnavailable": {
+    "description": "Merchant offer review preview: Unavailable."
   }
 }

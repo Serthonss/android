@@ -2016,8 +2016,7 @@
   "merchantOfferSaveDraft": "Simpan draf",
   "merchantOfferSaved": "Draf tersimpan untuk sesi ini · {time}",
   "merchantOfferLocalOnly": "Draf hanya berlaku dalam sesi pratinjau.",
-  "merchantOfferNext": "Lanjut ke waktu & penyimpanan",
-  "merchantOfferNextUnavailable": "Waktu dan penyimpanan belum tersedia. Penawaran tidak diterbitkan.",
+  "merchantOfferNext": "Tinjau penawaran",
   "merchantOfferRequired": "Wajib diisi.",
   "merchantOfferPriceError": "Masukkan harga rupiah bulat di atas nol.",
   "merchantOfferDiscountError": "Harga surplus harus di bawah harga awal.",
@@ -2036,5 +2035,29 @@
         "type": "String"
       }
     }
-  }
+  },
+  "merchantReviewTitle": "Tinjau Penawaran",
+  "merchantReviewSubtitle": "Periksa kembali detail draf penawaran.",
+  "merchantReviewDraft": "Draf · Belum terlihat oleh pembeli",
+  "merchantReviewPackages": "{count} paket dalam draf",
+  "@merchantReviewPackages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "merchantReviewDetails": "Detail penawaran",
+  "merchantReviewPickup": "Pengambilan",
+  "merchantReviewPreparation": "Waktu pembuatan",
+  "merchantReviewConsumeBy": "Batas konsumsi dari toko",
+  "merchantReviewStorage": "Penyimpanan",
+  "merchantReviewAllergens": "Bahan & alergen",
+  "merchantReviewMissing": "Belum diisi dalam pratinjau.",
+  "merchantReviewPreviewNote": "Jadwal, penyimpanan, dan alergen belum dikonfirmasi. Penawaran ini tidak akan diterbitkan.",
+  "merchantReviewConfirm": "Saya sudah memeriksa detail draf ini.",
+  "merchantReviewPublish": "Terbitkan penawaran",
+  "merchantReviewNotPublished": "Penerbitan tidak tersedia dalam pratinjau. Tidak ada penawaran yang diterbitkan.",
+  "merchantReviewBack": "Kembali ke draf",
+  "merchantReviewUnavailable": "Buka pratinjau ini dari Editor Penawaran."
 }

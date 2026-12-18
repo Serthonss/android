@@ -1687,11 +1687,7 @@ class AppLocalizationsId extends AppLocalizations {
       'Draf hanya berlaku dalam sesi pratinjau.';
 
   @override
-  String get merchantOfferNext => 'Lanjut ke waktu & penyimpanan';
-
-  @override
-  String get merchantOfferNextUnavailable =>
-      'Waktu dan penyimpanan belum tersedia. Penawaran tidak diterbitkan.';
+  String get merchantOfferNext => 'Tinjau penawaran';
 
   @override
   String get merchantOfferRequired => 'Wajib diisi.';
@@ -1703,4 +1699,60 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get merchantOfferDiscountError =>
       'Harga surplus harus di bawah harga awal.';
+
+  @override
+  String get merchantReviewTitle => 'Tinjau Penawaran';
+
+  @override
+  String get merchantReviewSubtitle => 'Periksa kembali detail draf penawaran.';
+
+  @override
+  String get merchantReviewDraft => 'Draf · Belum terlihat oleh pembeli';
+
+  @override
+  String merchantReviewPackages(int count) {
+    return '$count paket dalam draf';
+  }
+
+  @override
+  String get merchantReviewDetails => 'Detail penawaran';
+
+  @override
+  String get merchantReviewPickup => 'Pengambilan';
+
+  @override
+  String get merchantReviewPreparation => 'Waktu pembuatan';
+
+  @override
+  String get merchantReviewConsumeBy => 'Batas konsumsi dari toko';
+
+  @override
+  String get merchantReviewStorage => 'Penyimpanan';
+
+  @override
+  String get merchantReviewAllergens => 'Bahan & alergen';
+
+  @override
+  String get merchantReviewMissing => 'Belum diisi dalam pratinjau.';
+
+  @override
+  String get merchantReviewPreviewNote =>
+      'Jadwal, penyimpanan, dan alergen belum dikonfirmasi. Penawaran ini tidak akan diterbitkan.';
+
+  @override
+  String get merchantReviewConfirm => 'Saya sudah memeriksa detail draf ini.';
+
+  @override
+  String get merchantReviewPublish => 'Terbitkan penawaran';
+
+  @override
+  String get merchantReviewNotPublished =>
+      'Penerbitan tidak tersedia dalam pratinjau. Tidak ada penawaran yang diterbitkan.';
+
+  @override
+  String get merchantReviewBack => 'Kembali ke draf';
+
+  @override
+  String get merchantReviewUnavailable =>
+      'Buka pratinjau ini dari Editor Penawaran.';
 }

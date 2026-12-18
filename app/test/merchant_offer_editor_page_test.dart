@@ -53,28 +53,18 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets(
-    'accepts a bundled photo only and labels publishing unavailable',
-    (tester) async {
-      await _pumpEditor(tester);
-      await tester.tap(find.text('Ubah foto'));
-      await tester.pumpAndSettle();
-      await tester.tap(find.text('Roti isi cokelat'));
-      await tester.pumpAndSettle();
-      expect(find.bySemanticsLabel('Roti isi cokelat'), findsOneWidget);
+  testWidgets('accepts a bundled preview photo without saving a draft', (
+    tester,
+  ) async {
+    await _pumpEditor(tester);
+    await tester.tap(find.text('Ubah foto'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Roti isi cokelat'));
+    await tester.pumpAndSettle();
+    expect(find.bySemanticsLabel('Roti isi cokelat'), findsOneWidget);
 
-      await tester.tap(find.text('Lanjut ke waktu & penyimpanan'));
-      await tester.pump();
-      expect(
-        find.textContaining('Penawaran tidak diterbitkan'),
-        findsOneWidget,
-      );
-      expect(
-        find.textContaining('Draf tersimpan untuk sesi ini'),
-        findsNothing,
-      );
-    },
-  );
+    expect(find.textContaining('Draf tersimpan untuk sesi ini'), findsNothing);
+  });
 
   testWidgets('discount rejects decimals and inverted prices', (tester) async {
     await _pumpEditor(tester);
@@ -88,7 +78,7 @@ void main() {
     await tester.enterText(surplus, '12,5');
     await tester.pumpAndSettle();
     expect(find.textContaining('Hemat'), findsNothing);
-    await tester.tap(find.text('Lanjut ke waktu & penyimpanan'));
+    await tester.tap(find.text('Tinjau penawaran'));
     await tester.pumpAndSettle();
     expect(
       find.text('Masukkan harga rupiah bulat di atas nol.'),
@@ -96,7 +86,7 @@ void main() {
     );
 
     await tester.enterText(surplus, '40.000');
-    await tester.tap(find.text('Lanjut ke waktu & penyimpanan'));
+    await tester.tap(find.text('Tinjau penawaran'));
     await tester.pumpAndSettle();
     expect(
       find.text('Harga surplus harus di bawah harga awal.'),
@@ -116,10 +106,10 @@ void main() {
         const Offset(0, 400),
       );
       await tester.pumpAndSettle();
-      await tester.tap(find.text('Lanjut ke waktu & penyimpanan'));
+      await tester.tap(find.text('Tinjau penawaran'));
       await tester.pumpAndSettle();
       expect(find.text('Wajib diisi.'), findsOneWidget);
-      expect(find.textContaining('Penawaran tidak diterbitkan'), findsNothing);
+      expect(find.byType(MerchantOfferEditorPage), findsOneWidget);
     },
   );
 
@@ -165,41 +155,31 @@ void main() {
       await tester.tap(contents);
       tester.view.viewInsets = const FakeViewPadding(bottom: 310);
       await tester.pumpAndSettle();
-      expect(find.text('Lanjut ke waktu & penyimpanan'), findsNothing);
+      expect(find.text('Tinjau penawaran'), findsNothing);
       await tester.ensureVisible(contents);
       await tester.enterText(contents, '2 roti');
       expect(find.text('2 roti'), findsOneWidget);
       tester.view.resetViewInsets();
       await tester.pumpAndSettle();
-      expect(find.text('Lanjut ke waktu & penyimpanan'), findsOneWidget);
+      expect(find.text('Tinjau penawaran'), findsOneWidget);
       expect(tester.takeException(), isNull);
     });
   }
 
-  for (final (locale, title, action, fallback) in [
-    (
-      const Locale('en'),
-      'Add food',
-      'Save draft',
-      'Timing and storage are not available yet. No offer was published.',
-    ),
+  for (final (locale, title, save, reviewAction) in [
+    (const Locale('en'), 'Add food', 'Save draft', 'Review this offer'),
     (
       const Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hans'),
       '添加食品',
       '保存草稿',
-      '暂未提供时间和储存设置。优惠未发布。',
+      '查看此优惠',
     ),
   ]) {
-    testWidgets('editor content and unavailable notice localize to $locale', (
-      tester,
-    ) async {
+    testWidgets('editor title and actions localize to $locale', (tester) async {
       await _pumpEditor(tester, locale: locale);
       expect(find.text(title), findsOneWidget);
-      expect(find.text(action), findsOneWidget);
-      final button = find.byType(FilledButton).last;
-      await tester.tap(button);
-      await tester.pump();
-      expect(find.text(fallback), findsOneWidget);
+      expect(find.text(save), findsOneWidget);
+      expect(find.text(reviewAction), findsOneWidget);
       expect(tester.takeException(), isNull);
     });
   }

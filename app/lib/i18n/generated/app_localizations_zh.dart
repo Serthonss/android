@@ -1613,10 +1613,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get merchantOfferLocalOnly => '草稿仅在本次预览会话中保留。';
 
   @override
-  String get merchantOfferNext => '继续设置时间和储存条件';
-
-  @override
-  String get merchantOfferNextUnavailable => '暂未提供时间和储存设置。优惠未发布。';
+  String get merchantOfferNext => '查看此优惠';
 
   @override
   String get merchantOfferRequired => '必填。';
@@ -1626,6 +1623,59 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get merchantOfferDiscountError => '余量食品价必须低于原价。';
+
+  @override
+  String get merchantReviewTitle => '查看优惠';
+
+  @override
+  String get merchantReviewSubtitle => '请再次检查优惠草稿的详细信息。';
+
+  @override
+  String get merchantReviewDraft => '草稿 · 买家不可见';
+
+  @override
+  String merchantReviewPackages(int count) {
+    return '草稿中有 $count 份';
+  }
+
+  @override
+  String get merchantReviewDetails => '优惠详情';
+
+  @override
+  String get merchantReviewPickup => '取餐';
+
+  @override
+  String get merchantReviewPreparation => '制作时间';
+
+  @override
+  String get merchantReviewConsumeBy => '商家标注的食用期限';
+
+  @override
+  String get merchantReviewStorage => '储存';
+
+  @override
+  String get merchantReviewAllergens => '配料和过敏原';
+
+  @override
+  String get merchantReviewMissing => '此预览中尚未填写。';
+
+  @override
+  String get merchantReviewPreviewNote => '时间、储存条件和过敏原尚未确认。此优惠不会发布。';
+
+  @override
+  String get merchantReviewConfirm => '我已检查此草稿的详细信息。';
+
+  @override
+  String get merchantReviewPublish => '发布优惠';
+
+  @override
+  String get merchantReviewNotPublished => '此预览不支持发布。未发布任何优惠。';
+
+  @override
+  String get merchantReviewBack => '返回草稿';
+
+  @override
+  String get merchantReviewUnavailable => '请从优惠编辑器打开此预览。';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -3236,10 +3286,7 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
   String get merchantOfferLocalOnly => '草稿仅在本次预览会话中保留。';
 
   @override
-  String get merchantOfferNext => '继续设置时间和储存条件';
-
-  @override
-  String get merchantOfferNextUnavailable => '暂未提供时间和储存设置。优惠未发布。';
+  String get merchantOfferNext => '查看此优惠';
 
   @override
   String get merchantOfferRequired => '必填。';
@@ -3249,4 +3296,57 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get merchantOfferDiscountError => '余量食品价必须低于原价。';
+
+  @override
+  String get merchantReviewTitle => '查看优惠';
+
+  @override
+  String get merchantReviewSubtitle => '请再次检查优惠草稿的详细信息。';
+
+  @override
+  String get merchantReviewDraft => '草稿 · 买家不可见';
+
+  @override
+  String merchantReviewPackages(int count) {
+    return '草稿中有 $count 份';
+  }
+
+  @override
+  String get merchantReviewDetails => '优惠详情';
+
+  @override
+  String get merchantReviewPickup => '取餐';
+
+  @override
+  String get merchantReviewPreparation => '制作时间';
+
+  @override
+  String get merchantReviewConsumeBy => '商家标注的食用期限';
+
+  @override
+  String get merchantReviewStorage => '储存';
+
+  @override
+  String get merchantReviewAllergens => '配料和过敏原';
+
+  @override
+  String get merchantReviewMissing => '此预览中尚未填写。';
+
+  @override
+  String get merchantReviewPreviewNote => '时间、储存条件和过敏原尚未确认。此优惠不会发布。';
+
+  @override
+  String get merchantReviewConfirm => '我已检查此草稿的详细信息。';
+
+  @override
+  String get merchantReviewPublish => '发布优惠';
+
+  @override
+  String get merchantReviewNotPublished => '此预览不支持发布。未发布任何优惠。';
+
+  @override
+  String get merchantReviewBack => '返回草稿';
+
+  @override
+  String get merchantReviewUnavailable => '请从优惠编辑器打开此预览。';
 }

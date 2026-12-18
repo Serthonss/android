@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:pangankita/app/app_routes.dart';
 import 'package:pangankita/app/pangan_kita_theme.dart';
 import 'package:pangankita/features/merchant_preview/merchant_offer_draft.dart';
 import 'package:pangankita/i18n/i18n.dart';
-import 'package:pangankita/shared/demo_notice.dart';
 
 const Color _green = PanganKitaColors.brandPrimary;
 const Color _ink = PanganKitaColors.inkDeep;
@@ -132,10 +132,7 @@ class _MerchantOfferEditorPageState extends State<MerchantOfferEditorPage> {
     FocusScope.of(context).unfocus();
     final invalid = _form.currentState?.validateGranularly() ?? {};
     if (invalid.isEmpty) {
-      DemoNotice.show(
-        context,
-        context.editorStrings.merchantOfferNextUnavailable,
-      );
+      _openReview();
       return;
     }
     await WidgetsBinding.instance.endOfFrame;
@@ -144,6 +141,25 @@ class _MerchantOfferEditorPageState extends State<MerchantOfferEditorPage> {
       invalid.first.context,
       alignment: _invalidFieldAlignment,
     );
+  }
+
+  void _openReview() {
+    final original = _positiveRupiah(_original.text);
+    final surplus = _positiveRupiah(_surplus.text);
+    if (original == null || surplus == null) return;
+    final offer = (
+      name: _name.text.trim(),
+      originalPrice: original,
+      surplusPrice: surplus,
+      packages: _packages,
+      alternatePhoto: _alternatePhoto,
+      savingsPercent: _savings ?? 0,
+    );
+    Navigator.pushNamed<void>(
+      context,
+      AppRoutes.merchantOfferReviewPreview,
+      arguments: offer,
+    ).ignore();
   }
 
   Future<void> _changePhoto() async {
