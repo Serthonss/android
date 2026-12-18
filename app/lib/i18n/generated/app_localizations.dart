@@ -3263,6 +3263,96 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'This merchant area is not connected in the example.'**
   String get merchantEmptyOtherArea;
+
+  /// Label for the merchant Surplus connectivity simulation.
+  ///
+  /// In en, this message translates to:
+  /// **'Simulate surplus loading'**
+  String get merchantConnectivityLoadingEntry;
+
+  /// Label for the merchant Surplus connectivity simulation.
+  ///
+  /// In en, this message translates to:
+  /// **'Simulate offline surplus'**
+  String get merchantConnectivityOfflineEntry;
+
+  /// Label for the merchant Surplus connectivity simulation.
+  ///
+  /// In en, this message translates to:
+  /// **'Loading the sample list…'**
+  String get merchantConnectivityLoadingLabel;
+
+  /// Label for the merchant Surplus connectivity simulation.
+  ///
+  /// In en, this message translates to:
+  /// **'Offline simulation'**
+  String get merchantConnectivityOfflineTitle;
+
+  /// Label for the merchant Surplus connectivity simulation.
+  ///
+  /// In en, this message translates to:
+  /// **'Illustrative data, not current stock.'**
+  String get merchantConnectivityOfflineSubtitle;
+
+  /// Label for the merchant Surplus connectivity simulation.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get merchantConnectivityRetry;
+
+  /// Label for the merchant Surplus connectivity simulation.
+  ///
+  /// In en, this message translates to:
+  /// **'Cream-filled croissant'**
+  String get merchantConnectivityCroissant;
+
+  /// Label for the merchant Surplus connectivity simulation.
+  ///
+  /// In en, this message translates to:
+  /// **'Chocolate-filled bun'**
+  String get merchantConnectivityChocolate;
+
+  /// Label for the merchant Surplus connectivity simulation.
+  ///
+  /// In en, this message translates to:
+  /// **'3 available · sample'**
+  String get merchantConnectivityThree;
+
+  /// Label for the merchant Surplus connectivity simulation.
+  ///
+  /// In en, this message translates to:
+  /// **'5 available · sample'**
+  String get merchantConnectivityFive;
+
+  /// Label for the merchant Surplus connectivity simulation.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample pickup 18:00–20:00 WIB'**
+  String get merchantConnectivityPickup;
+
+  /// Label for the merchant Surplus connectivity simulation.
+  ///
+  /// In en, this message translates to:
+  /// **'Offline example · stock is read-only.'**
+  String get merchantConnectivityReadOnly;
+
+  /// Label for the merchant Surplus connectivity simulation.
+  ///
+  /// In en, this message translates to:
+  /// **'Draft while offline'**
+  String get merchantConnectivityDraftTitle;
+
+  /// Label for the merchant Surplus connectivity simulation.
+  ///
+  /// In en, this message translates to:
+  /// **'The sample draft stays only for this preview session. Nothing uploads or synchronizes.'**
+  String get merchantConnectivityDraftNote;
+
+  /// Label for the merchant Surplus connectivity simulation.
+  ///
+  /// In en, this message translates to:
+  /// **'Create offline draft'**
+  String get merchantConnectivityDraftAction;
 }
 
 class _AppLocalizationsDelegate

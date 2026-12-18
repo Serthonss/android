@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:pangankita/app/app_routes.dart';
 import 'package:pangankita/app/pangan_kita_theme.dart';
@@ -5,7 +7,9 @@ import 'package:pangankita/features/merchant_preview/merchant_offer_draft.dart';
 import 'package:pangankita/i18n/i18n.dart';
 import 'package:pangankita/shared/demo_notice.dart';
 
+part 'surplus_connectivity_preview.dart';
 part 'surplus_empty_preview.dart';
+part 'surplus_offline_panel.dart';
 
 const _ink = Color(0xFF102638);
 const _muted = Color(0xFF5F6874);
@@ -16,6 +20,8 @@ const _noticeRadius = BorderRadius.all(Radius.circular(24));
 const _photoWidth = 82.0;
 const _photoHeight = 90.0;
 const _priceGap = 6.0;
+
+enum _SurplusSimulation { empty, loading, offline }
 
 /// A storefront-side surplus screen using local examples only.
 class SurplusPage extends StatefulWidget {
@@ -29,50 +35,80 @@ class SurplusPage extends StatefulWidget {
 class _SurplusPageState extends State<SurplusPage> {
   static const _closedTab = 2;
   static const _titleSize = 25.0;
+  static const _titleStyle = TextStyle(
+    fontFamily: PanganKitaTheme.emphasisFontFamily,
+    fontSize: _titleSize,
+    fontWeight: FontWeight.w700,
+    color: _ink,
+  );
   static const _tallTitleThreshold = 34.0;
   static const _twoLineTitleAllowance = 28.0;
+  static const _loadingDuration = Duration(seconds: 3);
 
   int _tab = 0;
-  bool _showEmpty = false;
+  _SurplusSimulation? _simulation;
+  Timer? _loadingEnd;
+
+  bool get _simulating => _simulation != null;
   final _offerDraft = ValueNotifier<MerchantOfferDraft?>(null);
   final _freshDraft = ValueNotifier<MerchantOfferDraft?>(null);
 
   @override
   void dispose() {
+    _loadingEnd?.cancel();
     _offerDraft.dispose();
     _freshDraft.dispose();
     super.dispose();
   }
 
-  void _openEmpty() => setState(() => _showEmpty = true);
+  void _openSimulation(_SurplusSimulation simulation) {
+    _loadingEnd?.cancel();
+    setState(() => _simulation = simulation);
+    if (simulation == _SurplusSimulation.loading) {
+      _loadingEnd = Timer(_loadingDuration, _finishLoading);
+    }
+  }
 
-  void _closeEmpty() => setState(() => _showEmpty = false);
+  void _closeSimulation() {
+    _loadingEnd?.cancel();
+    setState(() => _simulation = null);
+  }
 
-  void _openClosedTab() => setState(() {
-    _tab = _closedTab;
-    _showEmpty = false;
-  });
+  void _finishLoading() {
+    if (!mounted) return;
+    setState(() {
+      _tab = 0;
+      _simulation = null;
+    });
+  }
+
+  void _openClosedTab() {
+    _loadingEnd?.cancel();
+    setState(() {
+      _tab = _closedTab;
+      _simulation = null;
+    });
+  }
+
+  void _retryExample() => _openSimulation(_SurplusSimulation.loading);
+
+  void _createExample() => _openFreshOffer().ignore();
 
   void _onBack() {
-    if (_showEmpty) {
-      _closeEmpty();
+    if (_simulating) {
+      _closeSimulation();
     } else {
       Navigator.pop(context);
     }
   }
 
-  double? _emptyToolbarHeight(BuildContext context) {
-    if (!_showEmpty) return null;
+  double? _simulationToolbarHeight(BuildContext context) {
+    if (!_simulating) return null;
     final scale = MediaQuery.textScalerOf(context).scale(_titleSize);
     return scale > _tallTitleThreshold
         ? scale * 2 + _twoLineTitleAllowance
         : null;
   }
-
-  void _storeUnavailable() => DemoNotice.show(
-    context,
-    'Profil toko belum tersedia dalam pratinjau ini.',
-  );
 
   void _openOfferEditor() => Navigator.pushNamed<void>(
     context,
@@ -80,7 +116,7 @@ class _SurplusPageState extends State<SurplusPage> {
     arguments: _offerDraft,
   ).ignore();
 
-  String get _backTooltip => _showEmpty
+  String get _backTooltip => _simulating
       ? _surplusEmptyCopy(context).merchantEmptyBack
       : translateDisplayText(context, 'Kembali ke Home pembeli');
 
@@ -98,73 +134,105 @@ class _SurplusPageState extends State<SurplusPage> {
 
   @override
   Widget build(BuildContext context) => PopScope<void>(
-    canPop: !_showEmpty,
+    canPop: !_simulating,
     onPopInvokedWithResult: (didPop, _) {
-      if (!didPop && _showEmpty) _closeEmpty();
+      if (!didPop && _simulating) _closeSimulation();
     },
     child: Scaffold(
       appBar: AppBar(
-        leading: IconButton(
-          tooltip: _backTooltip,
-          onPressed: _onBack,
-          icon: const Icon(Icons.arrow_back),
-        ),
-        toolbarHeight: _emptyToolbarHeight(context),
-        title: I18nText('Kelola surplus', maxLines: _showEmpty ? 2 : null),
-        titleTextStyle: const TextStyle(
-          fontFamily: PanganKitaTheme.emphasisFontFamily,
-          fontSize: _titleSize,
-          fontWeight: FontWeight.w700,
-          color: _ink,
-        ),
-        actions: [
-          if (!_showEmpty) ...[
-            IconButton(
-              tooltip: translateDisplayText(context, 'Toko contoh'),
-              onPressed: _storeUnavailable,
-              icon: const Icon(Icons.storefront_outlined),
-            ),
-            _SurplusEmptyMenu(onOpen: _openEmpty),
-          ],
-        ],
+        leading: _SurplusBackButton(label: _backTooltip, onBack: _onBack),
+        toolbarHeight: _simulationToolbarHeight(context),
+        title: I18nText('Kelola surplus', maxLines: _simulating ? 2 : null),
+        titleTextStyle: _titleStyle,
+        actions: _simulating
+            ? const []
+            : [
+                const _SurplusStoreButton(),
+                _SurplusSimulationMenu(onOpen: _openSimulation),
+              ],
       ),
       body: SafeArea(
-        child: _showEmpty
-            ? _SurplusEmptyPreview(
-                drafts: _offerDraft,
-                onAdd: () => _openFreshOffer().ignore(),
-                onResume: _openOfferEditor,
-                onClosed: _openClosedTab,
-              )
-            : _SurplusAvailablePanel(
-                selected: _tab,
-                onSelected: (value) => setState(() => _tab = value),
-                onCreate: _openOfferEditor,
-              ),
+        child: switch (_simulation) {
+          _SurplusSimulation.empty => _SurplusEmptyPreview(
+            drafts: _offerDraft,
+            onAdd: _createExample,
+            onResume: _openOfferEditor,
+            onClosed: _openClosedTab,
+          ),
+          _SurplusSimulation.loading ||
+          _SurplusSimulation.offline => _SurplusConnectivityPreview(
+            drafts: _offerDraft,
+            onCreate: _createExample,
+            onResume: _openOfferEditor,
+            onClosed: _openClosedTab,
+            onRetry: _simulation == _SurplusSimulation.offline
+                ? _retryExample
+                : null,
+          ),
+          null => _SurplusAvailablePanel(
+            selected: _tab,
+            onSelected: (value) => setState(() => _tab = value),
+            onCreate: _openOfferEditor,
+          ),
+        },
       ),
-      bottomNavigationBar: _SellerBottomNav(emptyPreview: _showEmpty),
+      bottomNavigationBar: _SellerBottomNav(emptyPreview: _simulating),
     ),
   );
 }
 
-enum _SurplusEmptyOption { empty }
+class _SurplusBackButton extends StatelessWidget {
+  const new({required this.label, required this.onBack});
 
-class _SurplusEmptyMenu extends StatelessWidget {
+  final String label;
+  final VoidCallback onBack;
+
+  @override
+  Widget build(BuildContext context) => IconButton(
+    tooltip: label,
+    onPressed: onBack,
+    icon: const Icon(Icons.arrow_back),
+  );
+}
+
+class _SurplusStoreButton extends StatelessWidget {
+  const new();
+
+  @override
+  Widget build(BuildContext context) => IconButton(
+    tooltip: translateDisplayText(context, 'Toko contoh'),
+    onPressed: () => DemoNotice.show(
+      context,
+      'Profil toko belum tersedia dalam pratinjau ini.',
+    ),
+    icon: const Icon(Icons.storefront_outlined),
+  );
+}
+
+class _SurplusSimulationMenu extends StatelessWidget {
   const new({required this.onOpen});
 
-  final VoidCallback onOpen;
+  final ValueChanged<_SurplusSimulation> onOpen;
 
   @override
   Widget build(BuildContext context) {
     final copy = _surplusEmptyCopy(context);
 
-    return PopupMenuButton<_SurplusEmptyOption>(
+    return PopupMenuButton<_SurplusSimulation>(
       tooltip: copy.merchantEmptyMenu,
-      onSelected: (_) => onOpen(),
+      onSelected: onOpen,
       itemBuilder: (context) => [
         PopupMenuItem(
-          value: _SurplusEmptyOption.empty,
+          value: _SurplusSimulation.empty,
           child: Text(copy.merchantEmptyEntry),
+        ),
+        PopupMenuItem(
+          value: _SurplusSimulation.loading,
+          child: Text(copy.merchantConnectivityLoadingEntry),
+        ),
+        PopupMenuItem(
+          value: _SurplusSimulation.offline,
+          child: Text(copy.merchantConnectivityOfflineEntry),
         ),
       ],
     );

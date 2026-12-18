@@ -1686,6 +1686,51 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get merchantEmptyOtherArea => '此示例未连接该商家功能。';
+
+  @override
+  String get merchantConnectivityLoadingEntry => '模拟加载余量';
+
+  @override
+  String get merchantConnectivityOfflineEntry => '模拟离线余量';
+
+  @override
+  String get merchantConnectivityLoadingLabel => '正在加载示例列表…';
+
+  @override
+  String get merchantConnectivityOfflineTitle => '离线模拟';
+
+  @override
+  String get merchantConnectivityOfflineSubtitle => '仅为示例，不代表最新库存。';
+
+  @override
+  String get merchantConnectivityRetry => '重试';
+
+  @override
+  String get merchantConnectivityCroissant => '奶油可颂';
+
+  @override
+  String get merchantConnectivityChocolate => '巧克力夹心面包';
+
+  @override
+  String get merchantConnectivityThree => '示例可用 3 份';
+
+  @override
+  String get merchantConnectivityFive => '示例可用 5 份';
+
+  @override
+  String get merchantConnectivityPickup => '示例取货时段 · 印尼西部时间 18:00–20:00';
+
+  @override
+  String get merchantConnectivityReadOnly => '离线示例 · 库存仅供查看。';
+
+  @override
+  String get merchantConnectivityDraftTitle => '离线创建草稿';
+
+  @override
+  String get merchantConnectivityDraftNote => '示例草稿仅在此次预览期间保留，不会上传或同步。';
+
+  @override
+  String get merchantConnectivityDraftAction => '创建离线草稿';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -3369,4 +3414,49 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get merchantEmptyOtherArea => '此示例未连接该商家功能。';
+
+  @override
+  String get merchantConnectivityLoadingEntry => '模拟加载余量';
+
+  @override
+  String get merchantConnectivityOfflineEntry => '模拟离线余量';
+
+  @override
+  String get merchantConnectivityLoadingLabel => '正在加载示例列表…';
+
+  @override
+  String get merchantConnectivityOfflineTitle => '离线模拟';
+
+  @override
+  String get merchantConnectivityOfflineSubtitle => '仅为示例，不代表最新库存。';
+
+  @override
+  String get merchantConnectivityRetry => '重试';
+
+  @override
+  String get merchantConnectivityCroissant => '奶油可颂';
+
+  @override
+  String get merchantConnectivityChocolate => '巧克力夹心面包';
+
+  @override
+  String get merchantConnectivityThree => '示例可用 3 份';
+
+  @override
+  String get merchantConnectivityFive => '示例可用 5 份';
+
+  @override
+  String get merchantConnectivityPickup => '示例取货时段 · 印尼西部时间 18:00–20:00';
+
+  @override
+  String get merchantConnectivityReadOnly => '离线示例 · 库存仅供查看。';
+
+  @override
+  String get merchantConnectivityDraftTitle => '离线创建草稿';
+
+  @override
+  String get merchantConnectivityDraftNote => '示例草稿仅在此次预览期间保留，不会上传或同步。';
+
+  @override
+  String get merchantConnectivityDraftAction => '创建离线草稿';
 }
