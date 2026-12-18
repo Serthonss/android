@@ -1758,4 +1758,52 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get merchantEmptyOtherArea =>
       'This merchant area is not connected in the example.';
+
+  @override
+  String get merchantConnectivityLoadingEntry => 'Simulate surplus loading';
+
+  @override
+  String get merchantConnectivityOfflineEntry => 'Simulate offline surplus';
+
+  @override
+  String get merchantConnectivityLoadingLabel => 'Loading the sample list…';
+
+  @override
+  String get merchantConnectivityOfflineTitle => 'Offline simulation';
+
+  @override
+  String get merchantConnectivityOfflineSubtitle =>
+      'Illustrative data, not current stock.';
+
+  @override
+  String get merchantConnectivityRetry => 'Try again';
+
+  @override
+  String get merchantConnectivityCroissant => 'Cream-filled croissant';
+
+  @override
+  String get merchantConnectivityChocolate => 'Chocolate-filled bun';
+
+  @override
+  String get merchantConnectivityThree => '3 available · sample';
+
+  @override
+  String get merchantConnectivityFive => '5 available · sample';
+
+  @override
+  String get merchantConnectivityPickup => 'Sample pickup 18:00–20:00 WIB';
+
+  @override
+  String get merchantConnectivityReadOnly =>
+      'Offline example · stock is read-only.';
+
+  @override
+  String get merchantConnectivityDraftTitle => 'Draft while offline';
+
+  @override
+  String get merchantConnectivityDraftNote =>
+      'The sample draft stays only for this preview session. Nothing uploads or synchronizes.';
+
+  @override
+  String get merchantConnectivityDraftAction => 'Create offline draft';
 }

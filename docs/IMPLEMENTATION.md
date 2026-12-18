@@ -196,3 +196,12 @@ Lanjutkan draf tersimpan appears only after an explicit save in that session.
 Backing out of a fresh Editor without saving keeps the existing draft.
 Saving a fresh example replaces only the current in-memory draft. Nothing is
 published or written to inventory, an account, or a server.
+
+## Merchant example: Surplus loading and offline
+
+On Kelola surplus, use Opsi pratinjau toko to simulate loading or offline.
+Loading shows three placeholders and returns to the sample list after three
+seconds. The offline state shows a read-only example, not cached stock or a
+connection check. Coba lagi replays the local loading example. Buat draf
+offline opens the existing Editor; explicitly saved input stays only in the
+open Surplus session. The demo does not fetch, upload or synchronize data.

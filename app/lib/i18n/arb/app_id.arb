@@ -2116,5 +2116,20 @@
   "merchantEmptyOtherArea": "Bagian toko ini tidak tersambung dalam contoh.",
   "@merchantEmptyOtherArea": {
     "description": "Merchant preview copy for the intentional empty Active state."
-  }
+  },
+  "merchantConnectivityLoadingEntry": "Simulasi surplus memuat",
+  "merchantConnectivityOfflineEntry": "Simulasi surplus offline",
+  "merchantConnectivityLoadingLabel": "Memuat daftar contoh…",
+  "merchantConnectivityOfflineTitle": "Simulasi offline",
+  "merchantConnectivityOfflineSubtitle": "Data contoh, bukan stok terbaru.",
+  "merchantConnectivityRetry": "Coba lagi",
+  "merchantConnectivityCroissant": "Croissant isi krim",
+  "merchantConnectivityChocolate": "Roti isi cokelat",
+  "merchantConnectivityThree": "3 tersedia · contoh",
+  "merchantConnectivityFive": "5 tersedia · contoh",
+  "merchantConnectivityPickup": "Ambil 18.00–20.00 WIB · contoh",
+  "merchantConnectivityReadOnly": "Mode contoh offline · stok hanya dapat dilihat.",
+  "merchantConnectivityDraftTitle": "Buat draf saat offline",
+  "merchantConnectivityDraftNote": "Draf contoh hanya tersimpan selama sesi pratinjau ini. Tidak ada unggahan atau sinkronisasi.",
+  "merchantConnectivityDraftAction": "Buat draf offline"
 }

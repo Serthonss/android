@@ -2116,5 +2116,20 @@
   "merchantEmptyOtherArea": "此示例未连接该商家功能。",
   "@merchantEmptyOtherArea": {
     "description": "Merchant preview copy for the intentional empty Active state."
-  }
+  },
+  "merchantConnectivityLoadingEntry": "模拟加载余量",
+  "merchantConnectivityOfflineEntry": "模拟离线余量",
+  "merchantConnectivityLoadingLabel": "正在加载示例列表…",
+  "merchantConnectivityOfflineTitle": "离线模拟",
+  "merchantConnectivityOfflineSubtitle": "仅为示例，不代表最新库存。",
+  "merchantConnectivityRetry": "重试",
+  "merchantConnectivityCroissant": "奶油可颂",
+  "merchantConnectivityChocolate": "巧克力夹心面包",
+  "merchantConnectivityThree": "示例可用 3 份",
+  "merchantConnectivityFive": "示例可用 5 份",
+  "merchantConnectivityPickup": "示例取货时段 · 印尼西部时间 18:00–20:00",
+  "merchantConnectivityReadOnly": "离线示例 · 库存仅供查看。",
+  "merchantConnectivityDraftTitle": "离线创建草稿",
+  "merchantConnectivityDraftNote": "示例草稿仅在此次预览期间保留，不会上传或同步。",
+  "merchantConnectivityDraftAction": "创建离线草稿"
 }

@@ -1767,4 +1767,52 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get merchantEmptyOtherArea =>
       'Bagian toko ini tidak tersambung dalam contoh.';
+
+  @override
+  String get merchantConnectivityLoadingEntry => 'Simulasi surplus memuat';
+
+  @override
+  String get merchantConnectivityOfflineEntry => 'Simulasi surplus offline';
+
+  @override
+  String get merchantConnectivityLoadingLabel => 'Memuat daftar contoh…';
+
+  @override
+  String get merchantConnectivityOfflineTitle => 'Simulasi offline';
+
+  @override
+  String get merchantConnectivityOfflineSubtitle =>
+      'Data contoh, bukan stok terbaru.';
+
+  @override
+  String get merchantConnectivityRetry => 'Coba lagi';
+
+  @override
+  String get merchantConnectivityCroissant => 'Croissant isi krim';
+
+  @override
+  String get merchantConnectivityChocolate => 'Roti isi cokelat';
+
+  @override
+  String get merchantConnectivityThree => '3 tersedia · contoh';
+
+  @override
+  String get merchantConnectivityFive => '5 tersedia · contoh';
+
+  @override
+  String get merchantConnectivityPickup => 'Ambil 18.00–20.00 WIB · contoh';
+
+  @override
+  String get merchantConnectivityReadOnly =>
+      'Mode contoh offline · stok hanya dapat dilihat.';
+
+  @override
+  String get merchantConnectivityDraftTitle => 'Buat draf saat offline';
+
+  @override
+  String get merchantConnectivityDraftNote =>
+      'Draf contoh hanya tersimpan selama sesi pratinjau ini. Tidak ada unggahan atau sinkronisasi.';
+
+  @override
+  String get merchantConnectivityDraftAction => 'Buat draf offline';
 }
