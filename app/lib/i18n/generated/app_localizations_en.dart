@@ -1624,4 +1624,87 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get uiOrderReportStatusViewPhoto => 'View';
+
+  @override
+  String get reportStatusPreviewOptions => 'Report status preview options';
+
+  @override
+  String get reportStatusNeedsInfo => 'More information needed';
+
+  @override
+  String get reportStatusClosed => 'Report closed';
+
+  @override
+  String get reportStatusClosedSample => 'Report closed · example';
+
+  @override
+  String get reportStatusPhotoNeeded => 'Packaging photo requested';
+
+  @override
+  String get reportStatusPhotoRequest =>
+      'In this example, the store asks for a photo of the product label or packaging.';
+
+  @override
+  String get reportStatusReplyHint =>
+      'No photo? You can also preview replying without a photo.';
+
+  @override
+  String get reportStatusSampleRequest => 'Example request';
+
+  @override
+  String get reportStatusReplyWithoutPhoto => 'Reply without a photo';
+
+  @override
+  String get reportStatusSampleReceivedAt => 'Example time · 19:32 WIB';
+
+  @override
+  String get reportStatusInfoRequested => 'Information requested';
+
+  @override
+  String get reportStatusSampleRequestedAt => 'Example time · 20:05 WIB';
+
+  @override
+  String get reportStatusRefundOutcome => 'Refund received';
+
+  @override
+  String get reportStatusSampleConfirmation =>
+      'Customer confirmation · example';
+
+  @override
+  String get reportStatusAmount => 'Amount';
+
+  @override
+  String get reportStatusSampleAmount => 'Rp30,000 · example';
+
+  @override
+  String get reportStatusMethod => 'Method';
+
+  @override
+  String get reportStatusSampleMethod =>
+      'Returned directly by the store · example';
+
+  @override
+  String get reportStatusConfirmed => 'Confirmed';
+
+  @override
+  String get reportStatusSampleDoneAt => 'Example time · 20:20 WIB';
+
+  @override
+  String get reportStatusStoreApproved => 'Approved by the store';
+
+  @override
+  String get reportStatusSampleApprovalAt => 'Example time · 18:00 WIB';
+
+  @override
+  String get reportStatusReceiptConfirmed => 'Receipt confirmed';
+
+  @override
+  String get reportStatusNoRefund =>
+      'This is only an example. No money was refunded.';
+
+  @override
+  String get reportStatusBackToOrder => 'Back to order';
+
+  @override
+  String get reportStatusStillAnIssue => 'Still having an issue?';
 }

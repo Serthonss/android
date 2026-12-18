@@ -1554,6 +1554,84 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get uiOrderReportStatusViewPhoto => '查看';
+
+  @override
+  String get reportStatusPreviewOptions => '报告状态预览选项';
+
+  @override
+  String get reportStatusNeedsInfo => '需要补充信息';
+
+  @override
+  String get reportStatusClosed => '报告已结束';
+
+  @override
+  String get reportStatusClosedSample => '报告已结束 · 示例';
+
+  @override
+  String get reportStatusPhotoNeeded => '需要包装照片';
+
+  @override
+  String get reportStatusPhotoRequest => '在此示例中，店铺请求提供商品标签或包装照片。';
+
+  @override
+  String get reportStatusReplyHint => '没有照片？也可以预览不附照片的回复。';
+
+  @override
+  String get reportStatusSampleRequest => '示例请求';
+
+  @override
+  String get reportStatusReplyWithoutPhoto => '回复但不附照片';
+
+  @override
+  String get reportStatusSampleReceivedAt => '示例时间 · 19:32（印尼西部时间）';
+
+  @override
+  String get reportStatusInfoRequested => '已请求补充信息';
+
+  @override
+  String get reportStatusSampleRequestedAt => '示例时间 · 20:05（印尼西部时间）';
+
+  @override
+  String get reportStatusRefundOutcome => '已收到退款';
+
+  @override
+  String get reportStatusSampleConfirmation => '顾客确认 · 示例';
+
+  @override
+  String get reportStatusAmount => '金额';
+
+  @override
+  String get reportStatusSampleAmount => '30,000 印尼盾 · 示例';
+
+  @override
+  String get reportStatusMethod => '方式';
+
+  @override
+  String get reportStatusSampleMethod => '由店铺直接退还 · 示例';
+
+  @override
+  String get reportStatusConfirmed => '已确认';
+
+  @override
+  String get reportStatusSampleDoneAt => '示例时间 · 20:20（印尼西部时间）';
+
+  @override
+  String get reportStatusStoreApproved => '店铺已同意';
+
+  @override
+  String get reportStatusSampleApprovalAt => '示例时间 · 18:00（印尼西部时间）';
+
+  @override
+  String get reportStatusReceiptConfirmed => '已确认收款';
+
+  @override
+  String get reportStatusNoRefund => '这只是示例，没有发生任何退款。';
+
+  @override
+  String get reportStatusBackToOrder => '返回订单';
+
+  @override
+  String get reportStatusStillAnIssue => '还有问题？';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -3105,4 +3183,82 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get uiOrderReportStatusViewPhoto => '查看';
+
+  @override
+  String get reportStatusPreviewOptions => '报告状态预览选项';
+
+  @override
+  String get reportStatusNeedsInfo => '需要补充信息';
+
+  @override
+  String get reportStatusClosed => '报告已结束';
+
+  @override
+  String get reportStatusClosedSample => '报告已结束 · 示例';
+
+  @override
+  String get reportStatusPhotoNeeded => '需要包装照片';
+
+  @override
+  String get reportStatusPhotoRequest => '在此示例中，店铺请求提供商品标签或包装照片。';
+
+  @override
+  String get reportStatusReplyHint => '没有照片？也可以预览不附照片的回复。';
+
+  @override
+  String get reportStatusSampleRequest => '示例请求';
+
+  @override
+  String get reportStatusReplyWithoutPhoto => '回复但不附照片';
+
+  @override
+  String get reportStatusSampleReceivedAt => '示例时间 · 19:32（印尼西部时间）';
+
+  @override
+  String get reportStatusInfoRequested => '已请求补充信息';
+
+  @override
+  String get reportStatusSampleRequestedAt => '示例时间 · 20:05（印尼西部时间）';
+
+  @override
+  String get reportStatusRefundOutcome => '已收到退款';
+
+  @override
+  String get reportStatusSampleConfirmation => '顾客确认 · 示例';
+
+  @override
+  String get reportStatusAmount => '金额';
+
+  @override
+  String get reportStatusSampleAmount => '30,000 印尼盾 · 示例';
+
+  @override
+  String get reportStatusMethod => '方式';
+
+  @override
+  String get reportStatusSampleMethod => '由店铺直接退还 · 示例';
+
+  @override
+  String get reportStatusConfirmed => '已确认';
+
+  @override
+  String get reportStatusSampleDoneAt => '示例时间 · 20:20（印尼西部时间）';
+
+  @override
+  String get reportStatusStoreApproved => '店铺已同意';
+
+  @override
+  String get reportStatusSampleApprovalAt => '示例时间 · 18:00（印尼西部时间）';
+
+  @override
+  String get reportStatusReceiptConfirmed => '已确认收款';
+
+  @override
+  String get reportStatusNoRefund => '这只是示例，没有发生任何退款。';
+
+  @override
+  String get reportStatusBackToOrder => '返回订单';
+
+  @override
+  String get reportStatusStillAnIssue => '还有问题？';
 }

@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:pangankita/app/app_routes.dart';
 import 'package:pangankita/app/pangan_kita_app.dart';
 import 'package:pangankita/app/pangan_kita_theme.dart';
+import 'package:pangankita/features/orders/order_detail_page.dart';
 import 'package:pangankita/features/orders/order_help_sheet.dart';
 import 'package:pangankita/features/orders/order_report_status_page.dart';
 import 'package:pangankita/i18n/i18n.dart';
@@ -163,6 +164,124 @@ void main() {
       expect(find.text(pending), findsOneWidget);
     });
   }
+
+  testWidgets('the actual customer route previews both reference states', (
+    tester,
+  ) async {
+    await _openFromActualOrder(tester);
+    final detail = find.byType(OrderDetailPage, skipOffstage: false);
+    expect(detail, findsOneWidget);
+    final originalOrder = ModalRoute.of(tester.element(detail));
+
+    await _selectStatus(tester, 'Perlu informasi tambahan');
+    expect(find.text('Foto kemasan diperlukan'), findsOneWidget);
+    expect(find.text('Belum diputuskan'), findsOneWidget);
+    expect(find.text('Pengembalian dana diterima'), findsNothing);
+
+    await _selectStatus(tester, 'Laporan selesai');
+    expect(find.text('Laporan selesai · contoh'), findsOneWidget);
+    expect(find.text('Pengembalian dana diterima'), findsOneWidget);
+    expect(find.text('Rp30.000 · contoh'), findsOneWidget);
+    await _show(
+      tester,
+      find.text('Ini hanya contoh. Tidak ada dana yang dikembalikan.'),
+    );
+    expect(find.text('Foto kemasan diperlukan'), findsNothing);
+    await _tap(tester, 'Masih ada masalah?');
+    expect(
+      find.text('Bantuan langsung tidak terhubung dalam pratinjau offline.'),
+      findsOneWidget,
+    );
+    await _tap(tester, 'Kembali ke pesanan');
+
+    expect(find.byType(OrderReportStatusPage), findsNothing);
+    expect(find.byType(OrderHelpSheet), findsNothing);
+    expect(
+      ModalRoute.of(tester.element(find.byType(OrderDetailPage))),
+      same(originalOrder),
+    );
+  });
+
+  testWidgets(
+    'extra information and reply actions cannot collect or send data',
+    (tester) async {
+      await _pumpPreview(tester);
+      await _selectStatus(tester, 'Perlu informasi tambahan');
+      const message =
+          'Informasi dan foto tidak dapat dikirim dalam pratinjau offline.';
+      for (final action in ['Tambahkan informasi', 'Balas tanpa foto']) {
+        await _tap(tester, action);
+        expect(find.text(message), findsOneWidget);
+        expect(find.byType(TextField), findsNothing);
+        expect(find.byType(Image), findsNothing);
+        expect(find.byType(AlertDialog), findsNothing);
+        await tester.pump(const Duration(seconds: 5));
+        await tester.pumpAndSettle();
+      }
+      expect(find.text('Foto kemasan diperlukan'), findsOneWidget);
+      await _selectStatus(tester, 'Sedang ditinjau');
+      expect(find.text('Bukti sedang diperiksa'), findsOneWidget);
+      expect(find.text('Foto kemasan diperlukan'), findsNothing);
+    },
+  );
+
+  for (final width in [320.0, 360.0, 390.0, 412.0]) {
+    testWidgets('report preview states fit $width and 1.6x text', (
+      tester,
+    ) async {
+      tester.view.devicePixelRatio = 1;
+      tester.view.physicalSize = Size(width, 680);
+      tester.view.viewInsets = const FakeViewPadding(bottom: 140);
+      addTearDown(tester.view.resetDevicePixelRatio);
+      addTearDown(tester.view.resetPhysicalSize);
+      addTearDown(tester.view.resetViewInsets);
+      await _pumpPreview(tester, scale: 1.6);
+      await _selectStatus(tester, 'Perlu informasi tambahan');
+      final reply = find.text('Balas tanpa foto');
+      await _show(tester, reply);
+      expect(reply.hitTestable(), findsOneWidget);
+      expect(tester.takeException(), isNull);
+
+      await _selectStatus(tester, 'Laporan selesai');
+      expect(find.text('Pengembalian dana diterima'), findsOneWidget);
+      final returnAction = find.text('Kembali ke pesanan');
+      await _show(tester, returnAction);
+      expect(returnAction.hitTestable(), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    });
+  }
+
+  for (final (locale, menu, request, photo, closed, noRefund) in [
+    (
+      const Locale('en'),
+      'Report status preview options',
+      'More information needed',
+      'Packaging photo requested',
+      'Report closed',
+      'This is only an example. No money was refunded.',
+    ),
+    (
+      const Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hans'),
+      '报告状态预览选项',
+      '需要补充信息',
+      '需要包装照片',
+      '报告已结束',
+      '这只是示例，没有发生任何退款。',
+    ),
+  ]) {
+    testWidgets('both example variants are localized in $locale', (
+      tester,
+    ) async {
+      await _pumpPreview(tester, locale: locale);
+      await _selectStatus(tester, request, menu: menu);
+      expect(find.text(photo), findsOneWidget);
+      await _selectStatus(tester, closed, menu: menu);
+      final disclaimer = find.text(noRefund);
+      await _show(tester, disclaimer);
+      expect(disclaimer, findsOneWidget);
+      expect(tester.takeException(), isNull);
+    });
+  }
 }
 
 Future<void> _pumpPreview(
@@ -200,5 +319,53 @@ Future<void> _show(WidgetTester tester, Finder target) async {
     );
   }
   await tester.ensureVisible(target);
+  await tester.pumpAndSettle();
+}
+
+Future<void> _openFromActualOrder(WidgetTester tester) async {
+  tester.view.devicePixelRatio = 1;
+  tester.view.physicalSize = const Size(390, 844);
+  addTearDown(tester.view.resetDevicePixelRatio);
+  addTearDown(tester.view.resetPhysicalSize);
+  await tester.pumpWidget(const PanganKitaApp());
+  await tester.pump(const Duration(seconds: 2));
+  await tester.pumpAndSettle();
+  tester
+      .state<NavigatorState>(find.byType(Navigator))
+      .pushNamed<void>(AppRoutes.home)
+      .ignore();
+  await tester.pumpAndSettle();
+  await _tap(tester, 'Pesanan');
+  final detail = find.text('Detail Pesanan').first;
+  await _show(tester, detail);
+  await tester.tap(detail);
+  await tester.pumpAndSettle();
+  await tester.tap(find.byTooltip('Buka Bantuan Pesanan'));
+  await tester.pumpAndSettle();
+  await _tap(tester, 'Pesanan tidak sesuai');
+  await _tap(tester, _previewEntry);
+}
+
+Future<void> _selectStatus(
+  WidgetTester tester,
+  String status, {
+  String menu = 'Opsi pratinjau status laporan',
+}) async {
+  final options = find.byTooltip(menu);
+  if (options.evaluate().isEmpty) {
+    await tester.scrollUntilVisible(
+      options,
+      -145,
+      scrollable: find.byType(Scrollable).last,
+    );
+  }
+  await _show(tester, options);
+  await tester.tap(options);
+  await tester.pumpAndSettle();
+  final choice = find.descendant(
+    of: find.byWidgetPredicate((widget) => widget is PopupMenuItem<Object?>),
+    matching: find.text(status),
+  );
+  await tester.tap(choice);
   await tester.pumpAndSettle();
 }

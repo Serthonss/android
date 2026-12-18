@@ -2021,5 +2021,31 @@
   "uiOrderReportStatusViewPhoto": "View",
   "@uiOrderReportStatusViewPhoto": {
     "description": "Customer report status preview label."
-  }
+  },
+  "reportStatusPreviewOptions": "Report status preview options",
+  "reportStatusNeedsInfo": "More information needed",
+  "reportStatusClosed": "Report closed",
+  "reportStatusClosedSample": "Report closed · example",
+  "reportStatusPhotoNeeded": "Packaging photo requested",
+  "reportStatusPhotoRequest": "In this example, the store asks for a photo of the product label or packaging.",
+  "reportStatusReplyHint": "No photo? You can also preview replying without a photo.",
+  "reportStatusSampleRequest": "Example request",
+  "reportStatusReplyWithoutPhoto": "Reply without a photo",
+  "reportStatusSampleReceivedAt": "Example time · 19:32 WIB",
+  "reportStatusInfoRequested": "Information requested",
+  "reportStatusSampleRequestedAt": "Example time · 20:05 WIB",
+  "reportStatusRefundOutcome": "Refund received",
+  "reportStatusSampleConfirmation": "Customer confirmation · example",
+  "reportStatusAmount": "Amount",
+  "reportStatusSampleAmount": "Rp30,000 · example",
+  "reportStatusMethod": "Method",
+  "reportStatusSampleMethod": "Returned directly by the store · example",
+  "reportStatusConfirmed": "Confirmed",
+  "reportStatusSampleDoneAt": "Example time · 20:20 WIB",
+  "reportStatusStoreApproved": "Approved by the store",
+  "reportStatusSampleApprovalAt": "Example time · 18:00 WIB",
+  "reportStatusReceiptConfirmed": "Receipt confirmed",
+  "reportStatusNoRefund": "This is only an example. No money was refunded.",
+  "reportStatusBackToOrder": "Back to order",
+  "reportStatusStillAnIssue": "Still having an issue?"
 }

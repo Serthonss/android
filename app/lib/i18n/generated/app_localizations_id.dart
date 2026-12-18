@@ -1632,4 +1632,86 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get uiOrderReportStatusViewPhoto => 'Lihat';
+
+  @override
+  String get reportStatusPreviewOptions => 'Opsi pratinjau status laporan';
+
+  @override
+  String get reportStatusNeedsInfo => 'Perlu informasi tambahan';
+
+  @override
+  String get reportStatusClosed => 'Laporan selesai';
+
+  @override
+  String get reportStatusClosedSample => 'Laporan selesai · contoh';
+
+  @override
+  String get reportStatusPhotoNeeded => 'Foto kemasan diperlukan';
+
+  @override
+  String get reportStatusPhotoRequest =>
+      'Dalam contoh ini, toko meminta foto label atau kemasan produk.';
+
+  @override
+  String get reportStatusReplyHint =>
+      'Tidak punya fotonya? Balasan tanpa foto juga dicontohkan.';
+
+  @override
+  String get reportStatusSampleRequest => 'Permintaan contoh';
+
+  @override
+  String get reportStatusReplyWithoutPhoto => 'Balas tanpa foto';
+
+  @override
+  String get reportStatusSampleReceivedAt => 'Waktu contoh · 19.32 WIB';
+
+  @override
+  String get reportStatusInfoRequested => 'Permintaan informasi';
+
+  @override
+  String get reportStatusSampleRequestedAt => 'Waktu contoh · 20.05 WIB';
+
+  @override
+  String get reportStatusRefundOutcome => 'Pengembalian dana diterima';
+
+  @override
+  String get reportStatusSampleConfirmation => 'Konfirmasi pelanggan · contoh';
+
+  @override
+  String get reportStatusAmount => 'Jumlah';
+
+  @override
+  String get reportStatusSampleAmount => 'Rp30.000 · contoh';
+
+  @override
+  String get reportStatusMethod => 'Metode';
+
+  @override
+  String get reportStatusSampleMethod =>
+      'Dikembalikan langsung oleh toko · contoh';
+
+  @override
+  String get reportStatusConfirmed => 'Dikonfirmasi';
+
+  @override
+  String get reportStatusSampleDoneAt => 'Waktu contoh · 20.20 WIB';
+
+  @override
+  String get reportStatusStoreApproved => 'Disetujui toko';
+
+  @override
+  String get reportStatusSampleApprovalAt => 'Waktu contoh · 18.00 WIB';
+
+  @override
+  String get reportStatusReceiptConfirmed => 'Penerimaan dikonfirmasi';
+
+  @override
+  String get reportStatusNoRefund =>
+      'Ini hanya contoh. Tidak ada dana yang dikembalikan.';
+
+  @override
+  String get reportStatusBackToOrder => 'Kembali ke pesanan';
+
+  @override
+  String get reportStatusStillAnIssue => 'Masih ada masalah?';
 }

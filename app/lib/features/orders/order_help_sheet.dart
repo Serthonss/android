@@ -221,10 +221,19 @@ class _OpenReportPreview extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => TextButton(
-    onPressed: () => Navigator.pushNamed<void>(
-      context,
-      AppRoutes.orderReportStatusPreview,
-    ).ignore(),
+    onPressed: () => _openStatus(context).ignore(),
     child: const I18nText('Lihat contoh status laporan'),
   );
+
+  Future<void> _openStatus(BuildContext context) async {
+    final returnToOrder = await Navigator.pushNamed<Object?>(
+      context,
+      AppRoutes.orderReportStatusPreview,
+    );
+    if (returnToOrder == true &&
+        context.mounted &&
+        ModalRoute.isCurrentOf(context) == true) {
+      Navigator.pop(context);
+    }
+  }
 }
