@@ -5,6 +5,8 @@ import 'package:pangankita/features/discovery/home_page.dart';
 import 'package:pangankita/features/discovery/location_selection_page.dart';
 import 'package:pangankita/features/discovery/product_detail_page.dart';
 import 'package:pangankita/features/discovery/search_page.dart';
+import 'package:pangankita/features/merchant_preview/merchant_store_setup_draft.dart';
+import 'package:pangankita/features/merchant_preview/merchant_store_setup_page.dart';
 import 'package:pangankita/features/merchant_preview/surplus_page.dart';
 import 'package:pangankita/features/merchants/directions_page.dart';
 import 'package:pangankita/features/merchants/nearby_map_page.dart';
@@ -147,10 +149,16 @@ class _PanganKitaAppState extends State<PanganKitaApp> {
     ),
   };
 
-  /// Registers the nearby-stores list and illustrative map routes.
+  /// Registers nearby discovery and the merchant setup preview.
   Map<String, WidgetBuilder> get _merchantRoutes => {
     AppRoutes.nearbyStores: (context) => const NearbyStoresPage(),
     AppRoutes.nearbyMap: (context) => const NearbyMapPage(),
+    AppRoutes.merchantStoreSetupPreview: (context) {
+      final draft = ModalRoute.of(context)?.settings.arguments;
+      return MerchantStoreSetupPage(
+        draft: draft is ValueNotifier<MerchantStoreSetupDraft?> ? draft : null,
+      );
+    },
   };
 
   /// Resolves example order routes from their supplied arguments.

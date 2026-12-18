@@ -1989,5 +1989,34 @@
   "uiDemoOfferOptions": "示例商品选项",
   "@uiDemoOfferOptions": {
     "description": "Merchant preview label."
-  }
+  },
+  "merchantSetupTitle": "设置店铺",
+  "merchantSetupSave": "保存",
+  "merchantSetupIntro": "店铺设置预览，不会更改店铺账号。",
+  "merchantSetupStoreName": "晚间面包店",
+  "merchantSetupRegion": "棉兰，北苏门答腊 · 示例",
+  "merchantSetupProgress": "已完成 3 个步骤中的 {completed} 个",
+  "@merchantSetupProgress": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      }
+    }
+  },
+  "merchantSetupProfile": "店铺资料",
+  "merchantSetupProfileHelp": "名称和联系方式仅为示例",
+  "merchantSetupPickupLocation": "取餐地点",
+  "merchantSetupPickupLocationHelp": "棉兰 · 示例地点",
+  "merchantSetupHours": "取餐时段",
+  "merchantSetupStart": "开始",
+  "merchantSetupEnd": "结束",
+  "merchantSetupZone": "示例时区：印尼西部时间（UTC+7）。",
+  "merchantSetupDirections": "给顾客的说明",
+  "merchantSetupExampleDirections": "请到收银台取餐并出示订单码。",
+  "merchantSetupLocalOnly": "取餐时段仅在店铺预览打开期间保留。",
+  "merchantSetupRangeError": "结束时间必须晚于同一天的开始时间。",
+  "merchantSetupSaved": "设置已保存在本次预览会话中。",
+  "merchantSetupSaveContinue": "保存并继续",
+  "merchantSetupLater": "稍后继续",
+  "merchantSetupNav": "店铺"
 }

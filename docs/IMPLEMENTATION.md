@@ -185,3 +185,10 @@ Recovery email opens /recover and the example OTP screen; no email is sent.
 ## Integrated payment preview examples (PRs #39, #40, #43)
 
 The payment-status screen links to illustrative success and unsuccessful-payment layouts. Both are previews only: no charge, confirmed order, or server transaction is created. The success example handles multiple merchants without attributing their pickup times to one merchant. The unsuccessful example also lists merchants accurately. The checkout and failure screens can open the local payment-method selection preview; no payment method is saved or charged. These screens reconcile contributions from @Serthonss in PRs #39, #40, and #43.
+
+## Merchant example: store setup
+
+From Kelola surplus, open Toko to edit example pickup hours and instructions.
+The name and location are fixed examples. Save stores a valid same-day interval
+in the open merchant session only; Lanjut nanti leaves changes unsaved. Nothing
+updates a store account, location, inventory, or any server.

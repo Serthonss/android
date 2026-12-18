@@ -1989,5 +1989,34 @@
   "uiDemoOfferOptions": "Opsi penawaran contoh",
   "@uiDemoOfferOptions": {
     "description": "Merchant preview label."
-  }
+  },
+  "merchantSetupTitle": "Siapkan toko",
+  "merchantSetupSave": "Simpan",
+  "merchantSetupIntro": "Pratinjau persiapan toko. Tidak ada perubahan pada akun toko.",
+  "merchantSetupStoreName": "Toko Roti Sore",
+  "merchantSetupRegion": "Medan, Sumatera Utara · contoh",
+  "merchantSetupProgress": "Langkah {completed} dari 3 selesai",
+  "@merchantSetupProgress": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      }
+    }
+  },
+  "merchantSetupProfile": "Profil toko",
+  "merchantSetupProfileHelp": "Nama dan kontak hanya contoh",
+  "merchantSetupPickupLocation": "Lokasi pengambilan",
+  "merchantSetupPickupLocationHelp": "Medan · lokasi contoh",
+  "merchantSetupHours": "Jam pengambilan",
+  "merchantSetupStart": "Mulai",
+  "merchantSetupEnd": "Selesai",
+  "merchantSetupZone": "Zona waktu contoh: WIB (UTC+7).",
+  "merchantSetupDirections": "Petunjuk untuk pelanggan",
+  "merchantSetupExampleDirections": "Ambil di kasir. Sebutkan kode pesanan.",
+  "merchantSetupLocalOnly": "Jam ini hanya disimpan selama pratinjau toko terbuka.",
+  "merchantSetupRangeError": "Jam selesai harus setelah jam mulai pada hari yang sama.",
+  "merchantSetupSaved": "Persiapan disimpan untuk sesi pratinjau ini.",
+  "merchantSetupSaveContinue": "Simpan dan lanjutkan",
+  "merchantSetupLater": "Lanjut nanti",
+  "merchantSetupNav": "Toko"
 }

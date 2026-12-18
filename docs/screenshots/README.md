@@ -50,6 +50,8 @@ Keep those design references outside the repository unless explicitly approved.
 ### Merchants and stores
 
 - [nearby-stores-preview.png](merchants/nearby-stores-preview.png)
+- [merchant-store-setup-preview.png](merchants/merchant-store-setup-preview.png)
+- [merchant-store-setup-saved.png](merchants/merchant-store-setup-saved.png)
 - [nearby-map-preview.png](merchants/nearby-map-preview.png)
 - [directions-preview.png](merchants/directions-preview.png)
 - [store-detail-preview.png](merchants/store-detail-preview.png)

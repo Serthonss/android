@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:pangankita/app/app_routes.dart';
 import 'package:pangankita/app/pangan_kita_theme.dart';
-import 'package:pangankita/i18n/i18n_text.dart';
+import 'package:pangankita/features/merchant_preview/merchant_store_setup_draft.dart';
+import 'package:pangankita/i18n/i18n.dart';
 import 'package:pangankita/shared/demo_notice.dart';
 
 const _ink = Color(0xFF102638);
@@ -12,6 +14,7 @@ const _noticeRadius = BorderRadius.all(Radius.circular(24));
 const _photoWidth = 82.0;
 const _photoHeight = 90.0;
 const _priceGap = 6.0;
+const _storeSetupTab = 3;
 
 /// A storefront-side surplus screen using local examples only.
 class SurplusPage extends StatefulWidget {
@@ -24,11 +27,19 @@ class SurplusPage extends StatefulWidget {
 
 class _SurplusPageState extends State<SurplusPage> {
   int _tab = 0;
+  final _storeDraft = ValueNotifier<MerchantStoreSetupDraft?>(null);
 
-  void _storeUnavailable() => DemoNotice.show(
+  @override
+  void dispose() {
+    _storeDraft.dispose();
+    super.dispose();
+  }
+
+  void _openStoreSetup() => Navigator.pushNamed<void>(
     context,
-    'Profil toko belum tersedia dalam pratinjau ini.',
-  );
+    AppRoutes.merchantStoreSetupPreview,
+    arguments: _storeDraft,
+  ).ignore();
 
   void _createUnavailable() => DemoNotice.show(
     context,
@@ -53,7 +64,7 @@ class _SurplusPageState extends State<SurplusPage> {
       actions: [
         IconButton(
           tooltip: translateDisplayText(context, 'Toko contoh'),
-          onPressed: _storeUnavailable,
+          onPressed: _openStoreSetup,
           icon: const Icon(Icons.storefront_outlined),
         ),
       ],
@@ -78,36 +89,44 @@ class _SurplusPageState extends State<SurplusPage> {
         ],
       ),
     ),
-    bottomNavigationBar: const _SellerBottomNav(),
+    bottomNavigationBar: _SellerBottomNav(onStore: _openStoreSetup),
   );
 }
 
 class _SellerBottomNav extends StatelessWidget {
-  const new();
+  const new({required this.onStore});
+
+  final VoidCallback onStore;
+
+  void _select(BuildContext context, int index) {
+    if (index == 0) return;
+    if (index == _storeSetupTab) {
+      onStore();
+      return;
+    }
+    DemoNotice.show(context, 'Halaman toko ini belum tersedia.');
+  }
 
   @override
   Widget build(BuildContext context) => NavigationBar(
-    onDestinationSelected: (index) {
-      if (index == 0) return;
-      DemoNotice.show(context, 'Halaman toko ini belum tersedia.');
-    },
-    destinations: const [
-      NavigationDestination(
+    onDestinationSelected: (index) => _select(context, index),
+    destinations: [
+      const NavigationDestination(
         icon: Icon(Icons.inventory_2_outlined),
         selectedIcon: Icon(Icons.inventory_2),
         label: 'Surplus',
       ),
-      NavigationDestination(
+      const NavigationDestination(
         icon: Icon(Icons.shopping_bag_outlined),
         label: 'Pesanan',
       ),
-      NavigationDestination(
+      const NavigationDestination(
         icon: Icon(Icons.bar_chart_outlined),
         label: 'Hasil',
       ),
       NavigationDestination(
-        icon: Icon(Icons.storefront_outlined),
-        label: 'Toko',
+        icon: const Icon(Icons.storefront_outlined),
+        label: context.i18n?.merchantSetupNav ?? 'Toko',
       ),
     ],
   );

@@ -1529,6 +1529,74 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get uiDemoOfferOptions => '示例商品选项';
+
+  @override
+  String get merchantSetupTitle => '设置店铺';
+
+  @override
+  String get merchantSetupSave => '保存';
+
+  @override
+  String get merchantSetupIntro => '店铺设置预览，不会更改店铺账号。';
+
+  @override
+  String get merchantSetupStoreName => '晚间面包店';
+
+  @override
+  String get merchantSetupRegion => '棉兰，北苏门答腊 · 示例';
+
+  @override
+  String merchantSetupProgress(int completed) {
+    return '已完成 3 个步骤中的 $completed 个';
+  }
+
+  @override
+  String get merchantSetupProfile => '店铺资料';
+
+  @override
+  String get merchantSetupProfileHelp => '名称和联系方式仅为示例';
+
+  @override
+  String get merchantSetupPickupLocation => '取餐地点';
+
+  @override
+  String get merchantSetupPickupLocationHelp => '棉兰 · 示例地点';
+
+  @override
+  String get merchantSetupHours => '取餐时段';
+
+  @override
+  String get merchantSetupStart => '开始';
+
+  @override
+  String get merchantSetupEnd => '结束';
+
+  @override
+  String get merchantSetupZone => '示例时区：印尼西部时间（UTC+7）。';
+
+  @override
+  String get merchantSetupDirections => '给顾客的说明';
+
+  @override
+  String get merchantSetupExampleDirections => '请到收银台取餐并出示订单码。';
+
+  @override
+  String get merchantSetupLocalOnly => '取餐时段仅在店铺预览打开期间保留。';
+
+  @override
+  String get merchantSetupRangeError => '结束时间必须晚于同一天的开始时间。';
+
+  @override
+  String get merchantSetupSaved => '设置已保存在本次预览会话中。';
+
+  @override
+  String get merchantSetupSaveContinue => '保存并继续';
+
+  @override
+  String get merchantSetupLater => '稍后继续';
+
+  @override
+  String get merchantSetupNav => '店铺';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -3055,4 +3123,72 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get uiDemoOfferOptions => '示例商品选项';
+
+  @override
+  String get merchantSetupTitle => '设置店铺';
+
+  @override
+  String get merchantSetupSave => '保存';
+
+  @override
+  String get merchantSetupIntro => '店铺设置预览，不会更改店铺账号。';
+
+  @override
+  String get merchantSetupStoreName => '晚间面包店';
+
+  @override
+  String get merchantSetupRegion => '棉兰，北苏门答腊 · 示例';
+
+  @override
+  String merchantSetupProgress(int completed) {
+    return '已完成 3 个步骤中的 $completed 个';
+  }
+
+  @override
+  String get merchantSetupProfile => '店铺资料';
+
+  @override
+  String get merchantSetupProfileHelp => '名称和联系方式仅为示例';
+
+  @override
+  String get merchantSetupPickupLocation => '取餐地点';
+
+  @override
+  String get merchantSetupPickupLocationHelp => '棉兰 · 示例地点';
+
+  @override
+  String get merchantSetupHours => '取餐时段';
+
+  @override
+  String get merchantSetupStart => '开始';
+
+  @override
+  String get merchantSetupEnd => '结束';
+
+  @override
+  String get merchantSetupZone => '示例时区：印尼西部时间（UTC+7）。';
+
+  @override
+  String get merchantSetupDirections => '给顾客的说明';
+
+  @override
+  String get merchantSetupExampleDirections => '请到收银台取餐并出示订单码。';
+
+  @override
+  String get merchantSetupLocalOnly => '取餐时段仅在店铺预览打开期间保留。';
+
+  @override
+  String get merchantSetupRangeError => '结束时间必须晚于同一天的开始时间。';
+
+  @override
+  String get merchantSetupSaved => '设置已保存在本次预览会话中。';
+
+  @override
+  String get merchantSetupSaveContinue => '保存并继续';
+
+  @override
+  String get merchantSetupLater => '稍后继续';
+
+  @override
+  String get merchantSetupNav => '店铺';
 }
