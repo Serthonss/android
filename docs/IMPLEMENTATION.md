@@ -185,3 +185,13 @@ Recovery email opens /recover and the example OTP screen; no email is sent.
 ## Integrated payment preview examples (PRs #39, #40, #43)
 
 The payment-status screen links to illustrative success and unsuccessful-payment layouts. Both are previews only: no charge, confirmed order, or server transaction is created. The success example handles multiple merchants without attributing their pickup times to one merchant. The unsuccessful example also lists merchants accurately. The checkout and failure screens can open the local payment-method selection preview; no payment method is saved or charged. These screens reconcile contributions from @Serthonss in PRs #39, #40, and #43.
+
+## Merchant example: time and storage
+
+From an example offer, the Editor's Lanjut ke waktu & penyimpanan action
+opens step 2. The timing form checks consistent example dates and a
+same-day pickup window in WIB. Its storage choices and optional notes
+are not verified handling or consumption guidance. Simpan draf keeps
+only the values in the open Editor session; no device or account save,
+inventory update, or publication takes place. The next-step action
+does not invent an ingredients page or bypass an unavailable step.

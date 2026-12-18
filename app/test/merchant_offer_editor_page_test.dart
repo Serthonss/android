@@ -4,6 +4,8 @@ import 'package:pangankita/app/app_routes.dart';
 import 'package:pangankita/app/pangan_kita_app.dart';
 import 'package:pangankita/app/pangan_kita_theme.dart';
 import 'package:pangankita/features/merchant_preview/merchant_offer_editor_page.dart';
+import 'package:pangankita/features/merchant_preview/merchant_offer_timing_draft.dart';
+import 'package:pangankita/features/merchant_preview/merchant_offer_timing_page.dart';
 import 'package:pangankita/i18n/i18n.dart';
 
 void main() {
@@ -53,28 +55,22 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets(
-    'accepts a bundled photo only and labels publishing unavailable',
-    (tester) async {
-      await _pumpEditor(tester);
-      await tester.tap(find.text('Ubah foto'));
-      await tester.pumpAndSettle();
-      await tester.tap(find.text('Roti isi cokelat'));
-      await tester.pumpAndSettle();
-      expect(find.bySemanticsLabel('Roti isi cokelat'), findsOneWidget);
+  testWidgets('accepts a bundled photo then opens the local timing step', (
+    tester,
+  ) async {
+    await _pumpEditor(tester);
+    await tester.tap(find.text('Ubah foto'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Roti isi cokelat'));
+    await tester.pumpAndSettle();
+    expect(find.bySemanticsLabel('Roti isi cokelat'), findsOneWidget);
 
-      await tester.tap(find.text('Lanjut ke waktu & penyimpanan'));
-      await tester.pump();
-      expect(
-        find.textContaining('Penawaran tidak diterbitkan'),
-        findsOneWidget,
-      );
-      expect(
-        find.textContaining('Draf tersimpan untuk sesi ini'),
-        findsNothing,
-      );
-    },
-  );
+    await tester.tap(find.text('Lanjut ke waktu & penyimpanan'));
+    await tester.pumpAndSettle();
+    expect(find.byType(MerchantOfferTimingPage), findsOneWidget);
+    expect(find.textContaining('Isian ini contoh'), findsOneWidget);
+    expect(find.textContaining('Draf tersimpan untuk sesi ini'), findsNothing);
+  });
 
   testWidgets('discount rejects decimals and inverted prices', (tester) async {
     await _pumpEditor(tester);
@@ -176,30 +172,23 @@ void main() {
     });
   }
 
-  for (final (locale, title, action, fallback) in [
-    (
-      const Locale('en'),
-      'Add food',
-      'Save draft',
-      'Timing and storage are not available yet. No offer was published.',
-    ),
+  for (final (locale, title, action, timing) in [
+    (const Locale('en'), 'Add food', 'Save draft', 'Timing & storage'),
     (
       const Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hans'),
       '添加食品',
       '保存草稿',
-      '暂未提供时间和储存设置。优惠未发布。',
+      '时间与储存',
     ),
   ]) {
-    testWidgets('editor content and unavailable notice localize to $locale', (
-      tester,
-    ) async {
+    testWidgets('editor and timing entry localize to $locale', (tester) async {
       await _pumpEditor(tester, locale: locale);
       expect(find.text(title), findsOneWidget);
       expect(find.text(action), findsOneWidget);
       final button = find.byType(FilledButton).last;
       await tester.tap(button);
-      await tester.pump();
-      expect(find.text(fallback), findsOneWidget);
+      await tester.pumpAndSettle();
+      expect(find.text(timing), findsOneWidget);
       expect(tester.takeException(), isNull);
     });
   }
@@ -227,6 +216,16 @@ Future<void> _pumpEditor(
             .copyWith(textScaler: TextScaler.linear(scale)),
         child: child!,
       ),
+      routes: {
+        AppRoutes.merchantOfferTimingPreview: (context) {
+          final draft = ModalRoute.of(context)?.settings.arguments;
+          return MerchantOfferTimingPage(
+            draft: draft is ValueNotifier<MerchantOfferTimingDraft?>
+                ? draft
+                : null,
+          );
+        },
+      },
       home: const MerchantOfferEditorPage(),
     ),
   );

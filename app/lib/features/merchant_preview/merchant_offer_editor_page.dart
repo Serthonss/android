@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:pangankita/app/app_routes.dart';
 import 'package:pangankita/app/pangan_kita_theme.dart';
 import 'package:pangankita/features/merchant_preview/merchant_offer_draft.dart';
+import 'package:pangankita/features/merchant_preview/merchant_offer_timing_draft.dart';
 import 'package:pangankita/i18n/i18n.dart';
-import 'package:pangankita/shared/demo_notice.dart';
 
 const Color _green = PanganKitaColors.brandPrimary;
 const Color _ink = PanganKitaColors.inkDeep;
@@ -57,6 +58,7 @@ class MerchantOfferEditorPage extends StatefulWidget {
 
 class _MerchantOfferEditorPageState extends State<MerchantOfferEditorPage> {
   final _form = GlobalKey<FormState>();
+  final _timing = ValueNotifier<MerchantOfferTimingDraft?>(null);
   final _name = TextEditingController();
   final _original = TextEditingController();
   final _surplus = TextEditingController();
@@ -90,6 +92,7 @@ class _MerchantOfferEditorPageState extends State<MerchantOfferEditorPage> {
     _original.dispose();
     _surplus.dispose();
     _contents.dispose();
+    _timing.dispose();
     super.dispose();
   }
 
@@ -132,9 +135,10 @@ class _MerchantOfferEditorPageState extends State<MerchantOfferEditorPage> {
     FocusScope.of(context).unfocus();
     final invalid = _form.currentState?.validateGranularly() ?? {};
     if (invalid.isEmpty) {
-      DemoNotice.show(
+      await Navigator.pushNamed<void>(
         context,
-        context.editorStrings.merchantOfferNextUnavailable,
+        AppRoutes.merchantOfferTimingPreview,
+        arguments: _timing,
       );
       return;
     }

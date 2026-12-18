@@ -3143,6 +3143,186 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Surplus price must be below the original price.'**
   String get merchantOfferDiscountError;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Timing & storage'**
+  String get merchantTimingTitle;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Step 2 of 3 · Timing & storage'**
+  String get merchantTimingStep;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Store preview. These entries are examples, not food-safety guidance.'**
+  String get merchantTimingNotice;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Preparation date and time'**
+  String get merchantTimingPrepared;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Preparation date'**
+  String get merchantTimingPreparedDate;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Preparation time'**
+  String get merchantTimingPreparedTime;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Store use-by limit (example)'**
+  String get merchantTimingLimit;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Example limit date'**
+  String get merchantTimingLimitDate;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Example limit time'**
+  String get merchantTimingLimitTime;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'The example limit refers to the selected storage condition.'**
+  String get merchantTimingCondition;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Example pickup window · WIB'**
+  String get merchantTimingPickup;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Example pickup is on the preparation date.'**
+  String get merchantTimingSameDay;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Pickup starts'**
+  String get merchantTimingPickupStart;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Pickup ends'**
+  String get merchantTimingPickupEnd;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Storage since preparation'**
+  String get merchantTimingStorage;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose an example condition'**
+  String get merchantTimingStorageSelect;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Chilled (example)'**
+  String get merchantTimingChilled;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Frozen (example)'**
+  String get merchantTimingFrozen;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Room temperature (example)'**
+  String get merchantTimingRoom;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Not known yet'**
+  String get merchantTimingUnknown;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Store notes (optional)'**
+  String get merchantTimingStoreNote;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'After pickup'**
+  String get merchantTimingAfterPickup;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Example notes for customers (optional)'**
+  String get merchantTimingCustomerNote;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Timing draft kept for this Editor session.'**
+  String get merchantTimingSaved;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue to ingredients & allergens'**
+  String get merchantTimingNext;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Ingredients and allergens are not available yet. The offer was not published.'**
+  String get merchantTimingNextUnavailable;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete the example dates, times, and storage choice.'**
+  String get merchantTimingIncomplete;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'The example limit must be after preparation.'**
+  String get merchantTimingLimitError;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Pickup must end after it starts.'**
+  String get merchantTimingPickupError;
+
+  /// Merchant time and storage demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Example pickup must not start before preparation or end after the example limit.'**
+  String get merchantTimingBoundsError;
 }
 
 class _AppLocalizationsDelegate
