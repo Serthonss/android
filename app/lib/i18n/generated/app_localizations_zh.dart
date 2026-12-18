@@ -1543,6 +1543,66 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get orderReportChecked => '示例表单已填写完整。未发送任何报告。';
+
+  @override
+  String get orderReportDemoOptions => '报告模拟选项';
+
+  @override
+  String get orderReportDemoNormal => '常规表单';
+
+  @override
+  String get orderReportDemoSendOption => '模拟提交报告';
+
+  @override
+  String get orderReportDemoPhotoOption => '模拟照片上传失败';
+
+  @override
+  String get orderReportDemoStart => '模拟发送';
+
+  @override
+  String get orderReportDemoSending => '正在模拟提交…';
+
+  @override
+  String get orderReportDemoProgressHint => '请稍候。此模拟不会生成报告编号。';
+
+  @override
+  String get orderReportDemoSendFailed => '报告未发送 · 模拟';
+
+  @override
+  String get orderReportDemoFailureRetains => '此页面保持打开时会保留已填内容。';
+
+  @override
+  String get orderReportDemoRetryHint => '可再次模拟，不会发送数据。';
+
+  @override
+  String get orderReportDemoRetrySend => '模拟重新发送';
+
+  @override
+  String get orderReportDemoKeepDraft => '在本次会话中保留草稿';
+
+  @override
+  String get orderReportDemoDraftKept => '已填内容仅保留在此表单中，关闭页面后清除。';
+
+  @override
+  String get orderReportDemoPhotoFailed => '照片上传失败 · 模拟';
+
+  @override
+  String get orderReportDemoRetryPhoto => '重试';
+
+  @override
+  String get orderReportDemoNoPhotoHint => '未访问任何文件。无需照片即可继续模拟。';
+
+  @override
+  String get orderReportDemoSendWithoutPhoto => '模拟不附照片发送';
+
+  @override
+  String get orderReportDemoPhotoReady => '示例图片已就绪。未上传任何照片。';
+
+  @override
+  String get orderReportDemoRemovePhoto => '移除';
+
+  @override
+  String get orderReportDemoOffline => '离线模拟。已填内容只在此页面打开时保留。';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -3083,4 +3143,64 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get orderReportChecked => '示例表单已填写完整。未发送任何报告。';
+
+  @override
+  String get orderReportDemoOptions => '报告模拟选项';
+
+  @override
+  String get orderReportDemoNormal => '常规表单';
+
+  @override
+  String get orderReportDemoSendOption => '模拟提交报告';
+
+  @override
+  String get orderReportDemoPhotoOption => '模拟照片上传失败';
+
+  @override
+  String get orderReportDemoStart => '模拟发送';
+
+  @override
+  String get orderReportDemoSending => '正在模拟提交…';
+
+  @override
+  String get orderReportDemoProgressHint => '请稍候。此模拟不会生成报告编号。';
+
+  @override
+  String get orderReportDemoSendFailed => '报告未发送 · 模拟';
+
+  @override
+  String get orderReportDemoFailureRetains => '此页面保持打开时会保留已填内容。';
+
+  @override
+  String get orderReportDemoRetryHint => '可再次模拟，不会发送数据。';
+
+  @override
+  String get orderReportDemoRetrySend => '模拟重新发送';
+
+  @override
+  String get orderReportDemoKeepDraft => '在本次会话中保留草稿';
+
+  @override
+  String get orderReportDemoDraftKept => '已填内容仅保留在此表单中，关闭页面后清除。';
+
+  @override
+  String get orderReportDemoPhotoFailed => '照片上传失败 · 模拟';
+
+  @override
+  String get orderReportDemoRetryPhoto => '重试';
+
+  @override
+  String get orderReportDemoNoPhotoHint => '未访问任何文件。无需照片即可继续模拟。';
+
+  @override
+  String get orderReportDemoSendWithoutPhoto => '模拟不附照片发送';
+
+  @override
+  String get orderReportDemoPhotoReady => '示例图片已就绪。未上传任何照片。';
+
+  @override
+  String get orderReportDemoRemovePhoto => '移除';
+
+  @override
+  String get orderReportDemoOffline => '离线模拟。已填内容只在此页面打开时保留。';
 }

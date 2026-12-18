@@ -1,6 +1,6 @@
 # PanganKita screenshot catalog
 
-**39 unique captures**, grouped by user-facing flow. Dimensions are 1080 × 2338 physical pixels unless noted.
+**43 unique captures**, grouped by user-facing flow. Dimensions are 1080 × 2338 physical pixels unless noted.
 
 Screenshots captured from the Flutter demonstration are grouped by user-facing flow.
 They document the appearance of example screens, **not** live merchant data,
@@ -20,7 +20,7 @@ Keep those design references outside the repository unless explicitly approved.
 - [Product details](#product-details) (1)
 - [Merchants and stores](#merchants-and-stores) (6)
 - [Cart, checkout and payment previews](#cart-checkout-and-payment-previews) (6)
-- [Order previews, pickup and review](#order-previews-pickup-and-review) (10)
+- [Order previews, pickup and review](#order-previews-pickup-and-review) (14)
 - [Messaging previews](#messaging-previews) (2)
 - [Notifications](#notifications) (1)
 - [Profile, settings and support](#profile-settings-and-support) (6)
@@ -77,6 +77,10 @@ Keep those design references outside the repository unless explicitly approved.
 - [review-preview.png](orders/review-preview.png)
 - [customer-order-report-preview.png](orders/customer-order-report-preview.png) (780 × 2180; fictional order)
 - [customer-order-report-large-text.png](orders/customer-order-report-large-text.png) (640 × 1480; fictional order, 1.6× text)
+- [customer-report-form-sending.png](orders/customer-report-form-sending.png) (780 × 2180; simulated)
+- [customer-report-form-send-failure.png](orders/customer-report-form-send-failure.png) (780 × 2180; simulated)
+- [customer-report-form-photo-failure.png](orders/customer-report-form-photo-failure.png) (780 × 2180; simulated)
+- [customer-report-form-photo-large-text.png](orders/customer-report-form-photo-large-text.png) (640 × 1480; simulated, 1.6× text, scrolled to actions)
 
 ### Messaging previews
 

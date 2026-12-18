@@ -2010,5 +2010,25 @@
   "orderReportChecked": "Isian contoh sudah lengkap. Tidak ada laporan yang dikirim.",
   "@orderReportChecked": {
     "description": "Customer problem-report preview text."
-  }
+  },
+  "orderReportDemoOptions": "Opsi simulasi laporan",
+  "orderReportDemoNormal": "Formulir biasa",
+  "orderReportDemoSendOption": "Simulasi pengiriman laporan",
+  "orderReportDemoPhotoOption": "Simulasi unggah foto gagal",
+  "orderReportDemoStart": "Simulasikan pengiriman",
+  "orderReportDemoSending": "Simulasi mengirim…",
+  "orderReportDemoProgressHint": "Tunggu sebentar. Simulasi ini tidak menghasilkan nomor laporan.",
+  "orderReportDemoSendFailed": "Laporan belum terkirim · simulasi",
+  "orderReportDemoFailureRetains": "Isian masih ada selama halaman ini terbuka.",
+  "orderReportDemoRetryHint": "Coba ulang simulasi tanpa mengirim data.",
+  "orderReportDemoRetrySend": "Simulasikan kirim ulang",
+  "orderReportDemoKeepDraft": "Simpan draf di sesi ini",
+  "orderReportDemoDraftKept": "Isian tetap di formulir ini sampai halaman ditutup.",
+  "orderReportDemoPhotoFailed": "Foto gagal diunggah · simulasi",
+  "orderReportDemoRetryPhoto": "Coba lagi",
+  "orderReportDemoNoPhotoHint": "Tidak ada file yang diakses. Simulasi dapat dilanjutkan tanpa foto.",
+  "orderReportDemoSendWithoutPhoto": "Simulasikan kirim tanpa foto",
+  "orderReportDemoPhotoReady": "Ilustrasi siap dalam simulasi. Tidak ada foto yang diunggah.",
+  "orderReportDemoRemovePhoto": "Hapus",
+  "orderReportDemoOffline": "Simulasi offline. Isian hanya ada selama halaman terbuka."
 }
