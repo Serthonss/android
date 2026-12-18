@@ -1,6 +1,6 @@
 # PanganKita screenshot catalog
 
-**37 unique captures**, all 1080 x 2338 physical pixels, grouped by user-facing flow.
+**39 indexed captures**, grouped by user-facing flow. Dimensions are 1080 × 2338 physical pixels unless noted.
 
 Screenshots captured from the Flutter demonstration are grouped by user-facing flow.
 They document the appearance of example screens, **not** live merchant data,
@@ -18,7 +18,7 @@ Keep those design references outside the repository unless explicitly approved.
 - [Welcome and account recovery](#welcome-and-account-recovery) (2)
 - [Search and filters](#search-and-filters) (3)
 - [Product details](#product-details) (1)
-- [Merchants and stores](#merchants-and-stores) (6)
+- [Merchants and stores](#merchants-and-stores) (8)
 - [Cart, checkout and payment previews](#cart-checkout-and-payment-previews) (6)
 - [Order previews, pickup and review](#order-previews-pickup-and-review) (8)
 - [Messaging previews](#messaging-previews) (2)
@@ -55,6 +55,8 @@ Keep those design references outside the repository unless explicitly approved.
 - [store-detail-preview.png](merchants/store-detail-preview.png)
 - [store-tab-tentang.png](merchants/store-tab-tentang.png)
 - [store-tab-ulasan.png](merchants/store-tab-ulasan.png)
+- [merchant-empty-pickup-queue.png](merchants/merchant-empty-pickup-queue.png) (780 × 1700; demo)
+- [merchant-empty-pickup-queue-large-text.png](merchants/merchant-empty-pickup-queue-large-text.png) (640 × 1440; demo; 1.6× text, scrolled to actions)
 
 ### Cart, checkout and payment previews
 

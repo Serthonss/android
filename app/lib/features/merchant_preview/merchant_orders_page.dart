@@ -2,8 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:pangankita/app/app_routes.dart';
 import 'package:pangankita/app/pangan_kita_theme.dart';
 import 'package:pangankita/features/merchant_preview/merchant_bottom_navigation.dart';
-import 'package:pangankita/i18n/i18n_text.dart';
+import 'package:pangankita/i18n/i18n.dart';
 import 'package:pangankita/shared/demo_notice.dart';
+
+part 'merchant_pickup_queue_empty.dart';
 
 const _ink = Color(0xFF142638);
 const _muted = Color(0xFF5B6573);
@@ -24,16 +26,19 @@ class MerchantOrdersPage extends StatefulWidget {
   State<MerchantOrdersPage> createState() => _MerchantOrdersPageState();
 }
 
+enum _MerchantOrderTab { preparing, ready, completed }
+
 class _MerchantOrdersPageState extends State<MerchantOrdersPage> {
-  int _tab = 0;
+  _MerchantOrderTab _tab = _MerchantOrderTab.preparing;
 
   @override
   Widget build(BuildContext context) => Scaffold(
     body: SafeArea(
       child: ListView(
+        key: ValueKey(_tab),
         padding: const EdgeInsets.fromLTRB(20, 22, 20, 24),
         children: [
-          const _OrdersHeader(),
+          _OrdersHeader(compactVerification: _tab == _MerchantOrderTab.ready),
           const SizedBox(height: 23),
           I18nText(
             'Senin, 14 Desember 2026',
@@ -41,36 +46,45 @@ class _MerchantOrdersPageState extends State<MerchantOrdersPage> {
                 ?.copyWith(color: _ink, fontWeight: FontWeight.w700),
           ),
           const SizedBox(height: 20),
-          _OrderTabs(
-            selected: _tab,
-            onSelected: (value) => setState(() => _tab = value),
-          ),
-          const Divider(height: 1),
+          _OrderTabs(selected: _tab, onSelected: _showTab),
+          const Divider(height: 1, color: PanganKitaColors.borderNeutral),
           const SizedBox(height: 18),
-          if (_tab == 0)
-            const _PreparingOrders()
-          else
-            Padding(
-              padding: const EdgeInsets.symmetric(vertical: 56),
-              child: Center(
-                child: Text(
-                  _tab == 1
-                      ? 'Belum ada pesanan siap diambil dalam contoh ini.'
-                      : 'Belum ada pesanan selesai dalam contoh ini.',
-                  textAlign: TextAlign.center,
-                  style: const TextStyle(color: _muted),
-                ),
-              ),
+          switch (_tab) {
+            _MerchantOrderTab.preparing => const _PreparingOrders(),
+            _MerchantOrderTab.ready => _MerchantPickupQueueEmpty(
+              onViewCompleted: () => _showTab(_MerchantOrderTab.completed),
             ),
+            _MerchantOrderTab.completed => const _CompletedOrdersEmpty(),
+          },
         ],
       ),
     ),
     bottomNavigationBar: const MerchantBottomNavigation(selectedIndex: 1),
   );
+
+  void _showTab(_MerchantOrderTab tab) => setState(() => _tab = tab);
 }
 
-class _OrdersHeader extends StatelessWidget {
+class _CompletedOrdersEmpty extends StatelessWidget {
   const new();
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.symmetric(vertical: _emptyCompletedSpacing),
+    child: Text(
+      _queueLabels(context).merchantQueueCompletedEmpty,
+      textAlign: TextAlign.center,
+      style: const TextStyle(color: _muted),
+    ),
+  );
+}
+
+const _emptyCompletedSpacing = 56.0;
+
+class _OrdersHeader extends StatelessWidget {
+  const new({required this.compactVerification});
+
+  final bool compactVerification;
 
   @override
   Widget build(BuildContext context) => Column(
@@ -85,17 +99,21 @@ class _OrdersHeader extends StatelessWidget {
                   ?.copyWith(color: _ink, fontWeight: FontWeight.w700),
             ),
           ),
-          SizedBox(
-            width: _checkButtonWidth,
-            child: OutlinedButton.icon(
-              onPressed: () => Navigator.pushNamed<void>(
-                context,
-                AppRoutes.merchantPickupVerificationPreview,
-              ).ignore(),
+          if (compactVerification)
+            IconButton.outlined(
+              tooltip: translateDisplayText(context, 'Cek kode'),
+              onPressed: () => _openVerification(context),
               icon: const Icon(Icons.qr_code_scanner),
-              label: const I18nText('Cek kode'),
+            )
+          else
+            SizedBox(
+              width: _checkButtonWidth,
+              child: OutlinedButton.icon(
+                onPressed: () => _openVerification(context),
+                icon: const Icon(Icons.qr_code_scanner),
+                label: const I18nText('Cek kode'),
+              ),
             ),
-          ),
         ],
       ),
       const SizedBox(height: 3),
@@ -110,41 +128,103 @@ class _OrdersHeader extends StatelessWidget {
       ),
     ],
   );
+
+  void _openVerification(BuildContext context) => Navigator.pushNamed<void>(
+    context,
+    AppRoutes.merchantPickupVerificationPreview,
+  ).ignore();
 }
+
+const _merchantTabIndicatorWidth = 3.0;
+const _merchantTabsInlineWidth = 305.0;
+const _merchantTabReferenceFontSize = 14.0;
 
 class _OrderTabs extends StatelessWidget {
   const new({required this.selected, required this.onSelected});
 
-  final int selected;
-  final ValueChanged<int> onSelected;
+  final _MerchantOrderTab selected;
+  final ValueChanged<_MerchantOrderTab> onSelected;
 
   @override
-  Widget build(BuildContext context) => Row(
-    children: [
-      for (final (:index, :label) in [
-        (index: 0, label: 'Disiapkan (2)'),
-        (index: 1, label: 'Siap Diambil'),
-        (index: 2, label: 'Selesai'),
+  Widget build(BuildContext context) {
+    final labels = _queueLabels(context);
+    final buttons = [
+      for (final (:tab, :label) in [
+        (
+          tab: _MerchantOrderTab.preparing,
+          label: labels.merchantQueuePreparing,
+        ),
+        (tab: _MerchantOrderTab.ready, label: labels.merchantQueueReady),
+        (tab: _MerchantOrderTab.completed, label: labels.uiCompleted),
       ])
-        Expanded(
-          child: TextButton(
-            onPressed: () => onSelected(index),
-            child: Text(
-              label,
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                fontFamily: PanganKitaTheme.emphasisFontFamily,
-                color: selected == index ? _green : _muted,
-                fontWeight: selected == index
-                    ? FontWeight.w700
-                    : FontWeight.w500,
-              ),
-            ),
+        _OrderTabButton(
+          label: label,
+          selected: selected == tab,
+          onSelect: () => onSelected(tab),
+        ),
+    ];
+    final scaledText = MediaQuery.textScalerOf(context)
+        .scale(_merchantTabReferenceFontSize);
+    final inlineWidth =
+        _merchantTabsInlineWidth * scaledText / _merchantTabReferenceFontSize;
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        if (constraints.maxWidth < inlineWidth) {
+          return Wrap(
+            alignment: WrapAlignment.center,
+            spacing: PanganKitaSpacing.xs,
+            children: buttons,
+          );
+        }
+        return Row(
+          children: [for (final button in buttons) Expanded(child: button)],
+        );
+      },
+    );
+  }
+}
+
+class _OrderTabButton extends StatelessWidget {
+  const new({
+    required this.label,
+    required this.selected,
+    required this.onSelect,
+  });
+
+  final String label;
+  final bool selected;
+  final VoidCallback onSelect;
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+    selected: selected,
+    child: DecoratedBox(
+      decoration: BoxDecoration(
+        border: Border(
+          bottom: BorderSide(
+            color: selected ? _green : Colors.transparent,
+            width: _merchantTabIndicatorWidth,
           ),
         ),
-    ],
+      ),
+      child: TextButton(
+        onPressed: onSelect,
+        child: Text(
+          label,
+          textAlign: TextAlign.center,
+          style: TextStyle(
+            fontFamily: PanganKitaTheme.emphasisFontFamily,
+            color: selected ? _green : _muted,
+            fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
+          ),
+        ),
+      ),
+    ),
   );
 }
+
+AppLocalizations _queueLabels(BuildContext context) =>
+    context.i18n ?? lookupAppLocalizations(const Locale('id'));
 
 class _PreparingOrders extends StatelessWidget {
   const new();

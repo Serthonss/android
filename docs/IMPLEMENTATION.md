@@ -199,3 +199,14 @@ The QR preview explains the manual fallback without opening the camera or
 requesting any permission. No customer code, real order, identity, payment or
 stock is read, saved or modified. The screen is scrollable with larger text;
 the input has a persistent label and errors include text, not only color.
+
+## Empty merchant pickup queue
+
+From Home, open the merchant preview, choose Pesanan and select Siap Diambil.
+The existing merchant orders route shows that no example orders are waiting:
+the pickup confirmation illustration is decorative, and the banner reports
+no pickup records in this preview, not a live or inferred count. Lihat pesanan
+selesai selects the Selesai tab; Kelola penawaran opens the existing
+merchant surplus preview. Cek kode still opens the separate local pickup
+verification preview. This screen does not read or change any actual orders,
+pickup status, payment or inventory.

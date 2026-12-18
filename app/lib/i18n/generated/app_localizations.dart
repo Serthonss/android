@@ -3311,6 +3311,66 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Store support'**
   String get uiMerchantVerificationStoreSupport;
+
+  /// No description provided for @merchantQueuePreparing.
+  ///
+  /// In en, this message translates to:
+  /// **'Preparing (2)'**
+  String get merchantQueuePreparing;
+
+  /// No description provided for @merchantQueueReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready for pickup'**
+  String get merchantQueueReady;
+
+  /// No description provided for @merchantQueueEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No orders ready for pickup'**
+  String get merchantQueueEmptyTitle;
+
+  /// No description provided for @merchantQueueEmptyDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'No example orders are waiting to be picked up.'**
+  String get merchantQueueEmptyDetails;
+
+  /// No description provided for @merchantQueueEmptyNote.
+  ///
+  /// In en, this message translates to:
+  /// **'No example pickups are recorded.'**
+  String get merchantQueueEmptyNote;
+
+  /// No description provided for @merchantQueueViewCompleted.
+  ///
+  /// In en, this message translates to:
+  /// **'View completed orders'**
+  String get merchantQueueViewCompleted;
+
+  /// No description provided for @merchantQueueManageOffers.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage offers'**
+  String get merchantQueueManageOffers;
+
+  /// No description provided for @merchantQueueCompletedEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'There are no completed orders in this example.'**
+  String get merchantQueueCompletedEmpty;
+
+  /// No description provided for @merchantNavSurplus.
+  ///
+  /// In en, this message translates to:
+  /// **'Surplus food'**
+  String get merchantNavSurplus;
+
+  /// No description provided for @merchantNavResults.
+  ///
+  /// In en, this message translates to:
+  /// **'Results'**
+  String get merchantNavResults;
 }
 
 class _AppLocalizationsDelegate

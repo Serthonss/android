@@ -2225,5 +2225,15 @@
   "uiMerchantVerificationStoreSupport": "Bantuan toko",
   "@uiMerchantVerificationStoreSupport": {
     "description": "Offline merchant pickup verification sample label."
-  }
+  },
+  "merchantQueuePreparing": "Disiapkan (2)",
+  "merchantQueueReady": "Siap Diambil",
+  "merchantQueueEmptyTitle": "Antrean siap diambil kosong",
+  "merchantQueueEmptyDetails": "Belum ada pesanan siap diambil dalam contoh ini.",
+  "merchantQueueEmptyNote": "Tidak ada catatan pengambilan demo.",
+  "merchantQueueViewCompleted": "Lihat pesanan selesai",
+  "merchantQueueManageOffers": "Kelola penawaran",
+  "merchantQueueCompletedEmpty": "Belum ada pesanan selesai dalam contoh ini.",
+  "merchantNavSurplus": "Surplus",
+  "merchantNavResults": "Hasil"
 }

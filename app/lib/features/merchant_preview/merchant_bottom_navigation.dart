@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:pangankita/app/app_routes.dart';
+import 'package:pangankita/i18n/i18n.dart';
 import 'package:pangankita/shared/demo_notice.dart';
 
 /// Navigation for the available merchant-side preview pages.
@@ -27,28 +28,31 @@ class MerchantBottomNavigation extends StatelessWidget {
   }
 
   @override
-  Widget build(BuildContext context) => NavigationBar(
-    selectedIndex: selectedIndex,
-    onDestinationSelected: (index) => _selectDestination(context, index),
-    destinations: const [
-      NavigationDestination(
-        icon: Icon(Icons.inventory_2_outlined),
-        selectedIcon: Icon(Icons.inventory_2),
-        label: 'Surplus',
-      ),
-      NavigationDestination(
-        icon: Icon(Icons.shopping_bag_outlined),
-        selectedIcon: Icon(Icons.shopping_bag),
-        label: 'Pesanan',
-      ),
-      NavigationDestination(
-        icon: Icon(Icons.bar_chart_outlined),
-        label: 'Hasil',
-      ),
-      NavigationDestination(
-        icon: Icon(Icons.storefront_outlined),
-        label: 'Toko',
-      ),
-    ],
-  );
+  Widget build(BuildContext context) {
+    final strings = context.i18n ?? lookupAppLocalizations(const Locale('id'));
+    return NavigationBar(
+      selectedIndex: selectedIndex,
+      onDestinationSelected: (index) => _selectDestination(context, index),
+      destinations: [
+        NavigationDestination(
+          icon: const Icon(Icons.inventory_2_outlined),
+          selectedIcon: const Icon(Icons.inventory_2),
+          label: strings.merchantNavSurplus,
+        ),
+        NavigationDestination(
+          icon: const Icon(Icons.shopping_bag_outlined),
+          selectedIcon: const Icon(Icons.shopping_bag),
+          label: strings.uiOrders,
+        ),
+        NavigationDestination(
+          icon: const Icon(Icons.bar_chart_outlined),
+          label: strings.merchantNavResults,
+        ),
+        NavigationDestination(
+          icon: const Icon(Icons.storefront_outlined),
+          label: strings.uiStores,
+        ),
+      ],
+    );
+  }
 }

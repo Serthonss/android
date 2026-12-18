@@ -1789,4 +1789,36 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get uiMerchantVerificationStoreSupport => 'Store support';
+
+  @override
+  String get merchantQueuePreparing => 'Preparing (2)';
+
+  @override
+  String get merchantQueueReady => 'Ready for pickup';
+
+  @override
+  String get merchantQueueEmptyTitle => 'No orders ready for pickup';
+
+  @override
+  String get merchantQueueEmptyDetails =>
+      'No example orders are waiting to be picked up.';
+
+  @override
+  String get merchantQueueEmptyNote => 'No example pickups are recorded.';
+
+  @override
+  String get merchantQueueViewCompleted => 'View completed orders';
+
+  @override
+  String get merchantQueueManageOffers => 'Manage offers';
+
+  @override
+  String get merchantQueueCompletedEmpty =>
+      'There are no completed orders in this example.';
+
+  @override
+  String get merchantNavSurplus => 'Surplus food';
+
+  @override
+  String get merchantNavResults => 'Results';
 }
