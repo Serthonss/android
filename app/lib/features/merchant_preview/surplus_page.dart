@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:pangankita/app/app_routes.dart';
 import 'package:pangankita/app/pangan_kita_theme.dart';
-import 'package:pangankita/i18n/i18n_text.dart';
+import 'package:pangankita/features/merchant_preview/merchant_offer_copy_draft.dart';
+import 'package:pangankita/i18n/i18n.dart';
 import 'package:pangankita/shared/demo_notice.dart';
 
 const _ink = Color(0xFF102638);
@@ -24,6 +26,19 @@ class SurplusPage extends StatefulWidget {
 
 class _SurplusPageState extends State<SurplusPage> {
   int _tab = 0;
+  final _copySession = ValueNotifier<MerchantOfferCopyDraft?>(null);
+
+  @override
+  void dispose() {
+    _copySession.dispose();
+    super.dispose();
+  }
+
+  void _openCopyDraft() => Navigator.pushNamed<void>(
+    context,
+    AppRoutes.merchantOfferCopyDraftPreview,
+    arguments: _copySession,
+  ).ignore();
 
   void _storeUnavailable() => DemoNotice.show(
     context,
@@ -65,6 +80,7 @@ class _SurplusPageState extends State<SurplusPage> {
             child: _SurplusOverview(
               selected: _tab,
               onSelected: (value) => setState(() => _tab = value),
+              onCopyClosed: _openCopyDraft,
             ),
           ),
           Padding(
@@ -114,7 +130,13 @@ class _SellerBottomNav extends StatelessWidget {
 }
 
 class _SurplusOverview extends StatelessWidget {
-  const new({required this.selected, required this.onSelected});
+  const new({
+    required this.selected,
+    required this.onSelected,
+    required this.onCopyClosed,
+  });
+
+  final VoidCallback onCopyClosed;
 
   final int selected;
   final ValueChanged<int> onSelected;
@@ -153,22 +175,80 @@ class _SurplusOverview extends StatelessWidget {
       const SizedBox(height: 12),
       if (selected == 0)
         const _ActiveListings()
-      else
+      else if (selected == 1)
         Padding(
           padding: const EdgeInsets.symmetric(vertical: 34),
           child: Center(
             child: Text(
-              selected == 1
-                  ? '1 draf contoh · belum dapat diedit'
-                  : 'Belum ada penawaran ditutup dalam contoh ini',
+              _copyLabels(context).merchantCopyExistingDraftStub,
               textAlign: TextAlign.center,
               style: const TextStyle(color: _muted),
             ),
           ),
-        ),
+        )
+      else
+        _ClosedCopyExample(onCopy: onCopyClosed),
     ],
   );
 }
+
+class _ClosedCopyExample extends StatelessWidget {
+  const new({required this.onCopy});
+
+  final VoidCallback onCopy;
+
+  @override
+  Widget build(BuildContext context) {
+    final copy = _copyLabels(context);
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Row(
+          children: [
+            const ClipRRect(
+              borderRadius: _photoRadius,
+              child: SizedBox(
+                width: _photoWidth,
+                height: _photoHeight,
+                child: ColoredBox(
+                  color: PanganKitaColors.positiveSurfaceMuted,
+                  child: Center(
+                    child: Icon(Icons.bakery_dining_outlined, color: _green),
+                  ),
+                ),
+              ),
+            ),
+            const SizedBox(width: PanganKitaSpacing.sm),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    copy.merchantCopySampleName,
+                    style: Theme.of(context).textTheme.titleMedium,
+                  ),
+                  Text(
+                    copy.merchantCopyClosedSample,
+                    style: const TextStyle(color: _muted),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: PanganKitaSpacing.sm),
+        OutlinedButton(
+          onPressed: onCopy,
+          child: Text(copy.merchantCopyEntry, textAlign: TextAlign.center),
+        ),
+      ],
+    );
+  }
+}
+
+AppLocalizations _copyLabels(BuildContext context) =>
+    context.i18n ?? lookupAppLocalizations(const Locale('id'));
 
 class _ActiveListings extends StatelessWidget {
   const new();
@@ -296,7 +376,7 @@ class _SurplusTabs extends StatelessWidget {
       for (final (:index, :label) in [
         (index: 0, label: 'Aktif (2)'),
         (index: 1, label: 'Draf (1)'),
-        (index: 2, label: 'Ditutup'),
+        (index: 2, label: _copyLabels(context).merchantCopyClosedTab),
       ])
         Expanded(
           child: TextButton(

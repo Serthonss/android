@@ -185,3 +185,13 @@ Recovery email opens /recover and the example OTP screen; no email is sent.
 ## Integrated payment preview examples (PRs #39, #40, #43)
 
 The payment-status screen links to illustrative success and unsuccessful-payment layouts. Both are previews only: no charge, confirmed order, or server transaction is created. The success example handles multiple merchants without attributing their pickup times to one merchant. The unsuccessful example also lists merchants accurately. The checkout and failure screens can open the local payment-method selection preview; no payment method is saved or charged. These screens reconcile contributions from @Serthonss in PRs #39, #40, and #43.
+
+## Merchant example: copied draft
+
+From Kelola surplus, open Ditutup and select Tawarkan lagi beneath
+the Croissant sample. Draf Salinan copies only the example name and
+prices and uses a built-in illustration, not a product photograph. The
+new quantity and WIB schedule start blank. The form checks its own dates and times, not safety or
+eligibility. Simpan Draf Terlebih Dahulu keeps new example inputs in the
+open Surplus session. It does not save to the device or server, change
+the old offer or stock, or publish anything.

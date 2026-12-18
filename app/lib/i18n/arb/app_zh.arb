@@ -1989,5 +1989,153 @@
   "uiDemoOfferOptions": "示例商品选项",
   "@uiDemoOfferOptions": {
     "description": "Merchant preview label."
+  },
+  "merchantCopyTitle": "复制草稿",
+  "@merchantCopyTitle": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyUnpublished": "尚未发布",
+  "@merchantCopyUnpublished": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyNotice": "商家预览。这是示例副本，不代表真实库存或优惠。",
+  "@merchantCopyNotice": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyBanner": "已复制到示例草稿",
+  "@merchantCopyBanner": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyExistingDraftStub": "1 份示例草稿 · 暂不可编辑",
+  "@merchantCopyExistingDraftStub": {
+    "description": "Existing sample draft count; editing is unavailable."
+  },
+  "merchantCopyClosedTab": "已关闭",
+  "@merchantCopyClosedTab": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyClosedSample": "过往优惠 · 示例",
+  "@merchantCopyClosedSample": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyEntry": "再次提供",
+  "@merchantCopyEntry": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyProductName": "商品名称",
+  "@merchantCopyProductName": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopySampleName": "奶油可颂",
+  "@merchantCopySampleName": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyNormalPrice": "示例原价",
+  "@merchantCopyNormalPrice": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyDiscountPrice": "示例余量价",
+  "@merchantCopyDiscountPrice": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyDiscount": "五折",
+  "@merchantCopyDiscount": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyBatch": "填写新批次信息",
+  "@merchantCopyBatch": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyQuantity": "示例份数",
+  "@merchantCopyQuantity": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPrepared": "制作或烹饪时间",
+  "@merchantCopyPrepared": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyLimit": "商家标注的食用时限（示例）",
+  "@merchantCopyLimit": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPickup": "示例取餐时段 · 印尼西部时间",
+  "@merchantCopyPickup": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPreparedDate": "制作日期",
+  "@merchantCopyPreparedDate": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPreparedTime": "制作时间",
+  "@merchantCopyPreparedTime": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyLimitDate": "示例时限日期",
+  "@merchantCopyLimitDate": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyLimitTime": "示例时限时间",
+  "@merchantCopyLimitTime": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPickupStart": "取餐开始时间",
+  "@merchantCopyPickupStart": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPickupEnd": "取餐结束时间",
+  "@merchantCopyPickupEnd": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyStart": "开始",
+  "@merchantCopyStart": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyEnd": "结束",
+  "@merchantCopyEnd": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyChooseDate": "选择日期",
+  "@merchantCopyChooseDate": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyChooseTime": "选择时间",
+  "@merchantCopyChooseTime": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyFresh": "仅复制示例名称和价格。请填写新的数量与时间。示例取餐安排在制作当日。",
+  "@merchantCopyFresh": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPublish": "发布优惠",
+  "@merchantCopyPublish": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopySave": "先保存草稿",
+  "@merchantCopySave": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopySaved": "示例草稿仅在本次余量管理页面保持打开时保存。",
+  "@merchantCopySaved": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyIncomplete": "请填写大于零的份数以及示例批次的日期和时间。",
+  "@merchantCopyIncomplete": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyLimitOrder": "示例时限必须晚于制作时间。",
+  "@merchantCopyLimitOrder": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPickupOrder": "示例取餐结束时间必须晚于开始时间。",
+  "@merchantCopyPickupOrder": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyPickupBounds": "示例取餐时段必须在制作时间和示例时限之间。",
+  "@merchantCopyPickupBounds": {
+    "description": "Merchant copied draft preview form text."
+  },
+  "merchantCopyUnavailable": "未发布任何优惠。此按钮仅用于预览。",
+  "@merchantCopyUnavailable": {
+    "description": "Merchant copied draft preview form text."
   }
 }

@@ -51,6 +51,8 @@ Keep those design references outside the repository unless explicitly approved.
 
 - [nearby-stores-preview.png](merchants/nearby-stores-preview.png)
 - [nearby-map-preview.png](merchants/nearby-map-preview.png)
+- [merchant-copy-draft-widget-render.png](merchants/merchant-copy-draft-widget-render.png)
+- [merchant-copy-draft-large-text.png](merchants/merchant-copy-draft-large-text.png)
 - [directions-preview.png](merchants/directions-preview.png)
 - [store-detail-preview.png](merchants/store-detail-preview.png)
 - [store-tab-tentang.png](merchants/store-tab-tentang.png)

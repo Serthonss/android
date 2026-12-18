@@ -82,6 +82,9 @@ abstract final class AppRoutes {
   /// Illustrative merchant surplus dashboard; no inventory is connected.
   static const merchantSurplusPreview = '/merchant/surplus-preview';
 
+  /// Draft from the closed sample offer; publishing is unavailable.
+  static const merchantOfferCopyDraftPreview = '/merchant/offer-copy-draft';
+
   /// Display-only profile example; no account data is loaded.
   static const profile = '/profile';
 
