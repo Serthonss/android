@@ -2999,6 +2999,138 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Chat about sample order'**
   String get uiMerchantChatTooltip;
+
+  /// Merchant results preview label.
+  ///
+  /// In en, this message translates to:
+  /// **'Store results'**
+  String get merchantResultsTitle;
+
+  /// Merchant results preview label.
+  ///
+  /// In en, this message translates to:
+  /// **'Toko Roti Sore in Medan'**
+  String get merchantResultsStore;
+
+  /// Merchant results preview label.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample store'**
+  String get merchantResultsStoreButton;
+
+  /// Merchant results preview label.
+  ///
+  /// In en, this message translates to:
+  /// **'Store profile is unavailable in this preview.'**
+  String get merchantResultsStoreUnavailable;
+
+  /// Merchant results preview label.
+  ///
+  /// In en, this message translates to:
+  /// **'Day'**
+  String get merchantResultsDay;
+
+  /// Merchant results preview label.
+  ///
+  /// In en, this message translates to:
+  /// **'Week'**
+  String get merchantResultsWeek;
+
+  /// Merchant results preview label.
+  ///
+  /// In en, this message translates to:
+  /// **'Month'**
+  String get merchantResultsMonth;
+
+  /// Merchant results preview label.
+  ///
+  /// In en, this message translates to:
+  /// **'Custom'**
+  String get merchantResultsCustom;
+
+  /// Merchant results preview label.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample period · choose range'**
+  String get merchantResultsPeriodExample;
+
+  /// Merchant results preview label.
+  ///
+  /// In en, this message translates to:
+  /// **'Total revenue'**
+  String get merchantResultsRevenue;
+
+  /// Merchant results preview label.
+  ///
+  /// In en, this message translates to:
+  /// **'Packages sold'**
+  String get merchantResultsPackages;
+
+  /// Merchant results preview label.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved'**
+  String get merchantResultsSaved;
+
+  /// Merchant results preview label.
+  ///
+  /// In en, this message translates to:
+  /// **'No data yet'**
+  String get merchantResultsUnavailable;
+
+  /// Merchant results preview label.
+  ///
+  /// In en, this message translates to:
+  /// **'No pickups in this period yet'**
+  String get merchantResultsEmptyTitle;
+
+  /// Merchant results preview label.
+  ///
+  /// In en, this message translates to:
+  /// **'Results will appear when pickup data is available.'**
+  String get merchantResultsEmptyDescription;
+
+  /// Merchant results preview label.
+  ///
+  /// In en, this message translates to:
+  /// **'View active orders'**
+  String get merchantResultsViewOrders;
+
+  /// Merchant results preview label.
+  ///
+  /// In en, this message translates to:
+  /// **'Change period'**
+  String get merchantResultsChangePeriod;
+
+  /// Merchant results preview label.
+  ///
+  /// In en, this message translates to:
+  /// **'Store preview: no measured transaction or impact data is available.'**
+  String get merchantResultsDemoNotice;
+
+  /// Merchant navigation label for surplus listings.
+  ///
+  /// In en, this message translates to:
+  /// **'Listings'**
+  String get merchantNavSurplus;
+
+  /// Merchant navigation label for results.
+  ///
+  /// In en, this message translates to:
+  /// **'Results'**
+  String get merchantNavResults;
+
+  /// Merchant navigation label for the store.
+  ///
+  /// In en, this message translates to:
+  /// **'Store'**
+  String get merchantNavStore;
+
+  /// Notice for merchant navigation destinations not available in the preview.
+  ///
+  /// In en, this message translates to:
+  /// **'This store page is not available yet.'**
+  String get merchantNavUnavailable;
 }
 
 class _AppLocalizationsDelegate

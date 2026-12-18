@@ -1550,6 +1550,72 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get uiMerchantChatTooltip => '示例订单聊天';
+
+  @override
+  String get merchantResultsTitle => '店铺成果';
+
+  @override
+  String get merchantResultsStore => '晚间面包店 · 棉兰';
+
+  @override
+  String get merchantResultsStoreButton => '示例商店';
+
+  @override
+  String get merchantResultsStoreUnavailable => '此预览中尚无店铺资料。';
+
+  @override
+  String get merchantResultsDay => '日';
+
+  @override
+  String get merchantResultsWeek => '周';
+
+  @override
+  String get merchantResultsMonth => '月';
+
+  @override
+  String get merchantResultsCustom => '自定义';
+
+  @override
+  String get merchantResultsPeriodExample => '示例时段 · 选择范围';
+
+  @override
+  String get merchantResultsRevenue => '总收入';
+
+  @override
+  String get merchantResultsPackages => '售出份数';
+
+  @override
+  String get merchantResultsSaved => '挽救数量';
+
+  @override
+  String get merchantResultsUnavailable => '暂无数据';
+
+  @override
+  String get merchantResultsEmptyTitle => '此时段尚无取货记录';
+
+  @override
+  String get merchantResultsEmptyDescription => '取货数据可用后，成果将显示在这里。';
+
+  @override
+  String get merchantResultsViewOrders => '查看进行中的订单';
+
+  @override
+  String get merchantResultsChangePeriod => '更改时段';
+
+  @override
+  String get merchantResultsDemoNotice => '店铺预览：暂无已核实的交易或影响数据。';
+
+  @override
+  String get merchantNavSurplus => '剩余商品';
+
+  @override
+  String get merchantNavResults => '结果';
+
+  @override
+  String get merchantNavStore => '店铺';
+
+  @override
+  String get merchantNavUnavailable => '此店铺页面尚未开放。';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -3097,4 +3163,70 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get uiMerchantChatTooltip => '示例订单聊天';
+
+  @override
+  String get merchantResultsTitle => '店铺成果';
+
+  @override
+  String get merchantResultsStore => '晚间面包店 · 棉兰';
+
+  @override
+  String get merchantResultsStoreButton => '示例商店';
+
+  @override
+  String get merchantResultsStoreUnavailable => '此预览中尚无店铺资料。';
+
+  @override
+  String get merchantResultsDay => '日';
+
+  @override
+  String get merchantResultsWeek => '周';
+
+  @override
+  String get merchantResultsMonth => '月';
+
+  @override
+  String get merchantResultsCustom => '自定义';
+
+  @override
+  String get merchantResultsPeriodExample => '示例时段 · 选择范围';
+
+  @override
+  String get merchantResultsRevenue => '总收入';
+
+  @override
+  String get merchantResultsPackages => '售出份数';
+
+  @override
+  String get merchantResultsSaved => '挽救数量';
+
+  @override
+  String get merchantResultsUnavailable => '暂无数据';
+
+  @override
+  String get merchantResultsEmptyTitle => '此时段尚无取货记录';
+
+  @override
+  String get merchantResultsEmptyDescription => '取货数据可用后，成果将显示在这里。';
+
+  @override
+  String get merchantResultsViewOrders => '查看进行中的订单';
+
+  @override
+  String get merchantResultsChangePeriod => '更改时段';
+
+  @override
+  String get merchantResultsDemoNotice => '店铺预览：暂无已核实的交易或影响数据。';
+
+  @override
+  String get merchantNavSurplus => '剩余商品';
+
+  @override
+  String get merchantNavResults => '结果';
+
+  @override
+  String get merchantNavStore => '店铺';
+
+  @override
+  String get merchantNavUnavailable => '此店铺页面尚未开放。';
 }

@@ -2017,5 +2017,93 @@
   "uiMerchantChatTooltip": "Chat pesanan contoh",
   "@uiMerchantChatTooltip": {
     "description": "Merchant orders preview label."
+  },
+  "merchantResultsTitle": "Hasil toko",
+  "@merchantResultsTitle": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsStore": "Toko Roti Sore · Medan",
+  "@merchantResultsStore": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsStoreButton": "Toko contoh",
+  "@merchantResultsStoreButton": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsStoreUnavailable": "Profil toko belum tersedia dalam pratinjau ini.",
+  "@merchantResultsStoreUnavailable": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsDay": "Hari",
+  "@merchantResultsDay": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsWeek": "Minggu",
+  "@merchantResultsWeek": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsMonth": "Bulan",
+  "@merchantResultsMonth": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsCustom": "Kustom",
+  "@merchantResultsCustom": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsPeriodExample": "Periode contoh · pilih rentang",
+  "@merchantResultsPeriodExample": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsRevenue": "Total pendapatan",
+  "@merchantResultsRevenue": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsPackages": "Paket terjual",
+  "@merchantResultsPackages": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsSaved": "Diselamatkan",
+  "@merchantResultsSaved": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsUnavailable": "Belum ada data",
+  "@merchantResultsUnavailable": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsEmptyTitle": "Belum ada pengambilan pada periode ini",
+  "@merchantResultsEmptyTitle": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsEmptyDescription": "Hasil akan tampil setelah data pengambilan tersedia.",
+  "@merchantResultsEmptyDescription": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsViewOrders": "Lihat pesanan aktif",
+  "@merchantResultsViewOrders": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsChangePeriod": "Ubah periode",
+  "@merchantResultsChangePeriod": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsDemoNotice": "Pratinjau toko: belum ada data transaksi atau dampak yang terukur.",
+  "@merchantResultsDemoNotice": {
+    "description": "Merchant results preview label."
+  },
+  "merchantNavSurplus": "Surplus",
+  "@merchantNavSurplus": {
+    "description": "Merchant navigation label for surplus listings."
+  },
+  "merchantNavResults": "Hasil",
+  "@merchantNavResults": {
+    "description": "Merchant navigation label for results."
+  },
+  "merchantNavStore": "Toko",
+  "@merchantNavStore": {
+    "description": "Merchant navigation label for the store."
+  },
+  "merchantNavUnavailable": "Halaman toko ini belum tersedia.",
+  "@merchantNavUnavailable": {
+    "description": "Notice for merchant navigation destinations not available in the preview."
   }
 }
