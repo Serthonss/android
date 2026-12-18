@@ -1693,4 +1693,69 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get merchantOfferDiscountError =>
       'Surplus price must be below the original price.';
+
+  @override
+  String get merchantEmptyMenu => 'Merchant preview options';
+
+  @override
+  String get merchantEmptyEntry => 'Simulate empty surplus';
+
+  @override
+  String get merchantEmptyBack => 'Back to sample offers';
+
+  @override
+  String get merchantEmptyTitle => 'No active offers';
+
+  @override
+  String get merchantEmptyNotice =>
+      'An empty Active tab example. The regular offer list is unchanged.';
+
+  @override
+  String get merchantEmptyChecklist =>
+      'Three things to prepare for the example';
+
+  @override
+  String get merchantEmptyPhoto => 'Sample photo and description';
+
+  @override
+  String get merchantEmptyTiming => 'Sample pickup schedule and time limit';
+
+  @override
+  String get merchantEmptyPriceQuantity => 'Sample surplus price and quantity';
+
+  @override
+  String get merchantEmptyAdd => 'Add food';
+
+  @override
+  String get merchantEmptyResume => 'Resume saved draft';
+
+  @override
+  String get merchantEmptyNoDraft =>
+      'No drafts are saved in this preview session.';
+
+  @override
+  String get merchantEmptyReplacementNote =>
+      'Saving a new draft replaces the sample draft in this session.';
+
+  @override
+  String get merchantEmptyTabActive => 'Active';
+
+  @override
+  String get merchantEmptyTabDraft => 'Drafts';
+
+  @override
+  String get merchantEmptyTabClosed => 'Closed';
+
+  @override
+  String get merchantEmptyNavSurplus => 'Offers';
+
+  @override
+  String get merchantEmptyNavResults => 'Results';
+
+  @override
+  String get merchantEmptyNavStore => 'Store';
+
+  @override
+  String get merchantEmptyOtherArea =>
+      'This merchant area is not connected in the example.';
 }

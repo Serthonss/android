@@ -2036,5 +2036,85 @@
         "type": "String"
       }
     }
+  },
+  "merchantEmptyMenu": "Opsi pratinjau toko",
+  "@merchantEmptyMenu": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyEntry": "Simulasi surplus kosong",
+  "@merchantEmptyEntry": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyBack": "Kembali ke daftar contoh",
+  "@merchantEmptyBack": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyTitle": "Belum ada penawaran aktif",
+  "@merchantEmptyTitle": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyNotice": "Contoh tab Aktif kosong. Daftar penawaran biasa tidak diubah.",
+  "@merchantEmptyNotice": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyChecklist": "Siapkan 3 hal untuk contoh",
+  "@merchantEmptyChecklist": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyPhoto": "Foto dan deskripsi contoh",
+  "@merchantEmptyPhoto": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyTiming": "Jadwal pengambilan dan batas waktu contoh",
+  "@merchantEmptyTiming": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyPriceQuantity": "Harga surplus dan jumlah contoh",
+  "@merchantEmptyPriceQuantity": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyAdd": "Tambah makanan",
+  "@merchantEmptyAdd": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyResume": "Lanjutkan draf tersimpan",
+  "@merchantEmptyResume": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyNoDraft": "Belum ada draf tersimpan di sesi pratinjau ini.",
+  "@merchantEmptyNoDraft": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyReplacementNote": "Menyimpan draf baru akan menggantikan draf contoh sesi ini.",
+  "@merchantEmptyReplacementNote": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyTabActive": "Aktif",
+  "@merchantEmptyTabActive": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyTabDraft": "Draf",
+  "@merchantEmptyTabDraft": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyTabClosed": "Ditutup",
+  "@merchantEmptyTabClosed": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyNavSurplus": "Surplus",
+  "@merchantEmptyNavSurplus": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyNavResults": "Hasil",
+  "@merchantEmptyNavResults": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyNavStore": "Toko",
+  "@merchantEmptyNavStore": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyOtherArea": "Bagian toko ini tidak tersambung dalam contoh.",
+  "@merchantEmptyOtherArea": {
+    "description": "Merchant preview copy for the intentional empty Active state."
   }
 }

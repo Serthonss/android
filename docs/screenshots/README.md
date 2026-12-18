@@ -55,6 +55,8 @@ Keep those design references outside the repository unless explicitly approved.
 - [store-detail-preview.png](merchants/store-detail-preview.png)
 - [store-tab-tentang.png](merchants/store-tab-tentang.png)
 - [store-tab-ulasan.png](merchants/store-tab-ulasan.png)
+- [surplus-empty-widget-render.png](merchants/surplus-empty-widget-render.png)
+- [surplus-empty-saved-large-text.png](merchants/surplus-empty-saved-large-text.png)
 
 ### Cart, checkout and payment previews
 

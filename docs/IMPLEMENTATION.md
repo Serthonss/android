@@ -185,3 +185,14 @@ Recovery email opens /recover and the example OTP screen; no email is sent.
 ## Integrated payment preview examples (PRs #39, #40, #43)
 
 The payment-status screen links to illustrative success and unsuccessful-payment layouts. Both are previews only: no charge, confirmed order, or server transaction is created. The success example handles multiple merchants without attributing their pickup times to one merchant. The unsuccessful example also lists merchants accurately. The checkout and failure screens can open the local payment-method selection preview; no payment method is saved or charged. These screens reconcile contributions from @Serthonss in PRs #39, #40, and #43.
+
+## Merchant example: empty Active offers
+
+From Kelola surplus, select Opsi pratinjau toko and Simulasi surplus kosong.
+This is only an alternate view of the example; it does not remove or change
+the usual sample listings. Tambah makanan opens the existing merchant Editor
+with a fresh example. A saved draft stays in the open Surplus session and
+Lanjutkan draf tersimpan appears only after an explicit save in that session.
+Backing out of a fresh Editor without saving keeps the existing draft.
+Saving a fresh example replaces only the current in-memory draft. Nothing is
+published or written to inventory, an account, or a server.

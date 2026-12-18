@@ -2123,5 +2123,85 @@
   "merchantOfferDiscountError": "Surplus price must be below the original price.",
   "@merchantOfferDiscountError": {
     "description": "Merchant offer editor preview: DiscountError."
+  },
+  "merchantEmptyMenu": "Merchant preview options",
+  "@merchantEmptyMenu": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyEntry": "Simulate empty surplus",
+  "@merchantEmptyEntry": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyBack": "Back to sample offers",
+  "@merchantEmptyBack": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyTitle": "No active offers",
+  "@merchantEmptyTitle": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyNotice": "An empty Active tab example. The regular offer list is unchanged.",
+  "@merchantEmptyNotice": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyChecklist": "Three things to prepare for the example",
+  "@merchantEmptyChecklist": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyPhoto": "Sample photo and description",
+  "@merchantEmptyPhoto": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyTiming": "Sample pickup schedule and time limit",
+  "@merchantEmptyTiming": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyPriceQuantity": "Sample surplus price and quantity",
+  "@merchantEmptyPriceQuantity": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyAdd": "Add food",
+  "@merchantEmptyAdd": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyResume": "Resume saved draft",
+  "@merchantEmptyResume": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyNoDraft": "No drafts are saved in this preview session.",
+  "@merchantEmptyNoDraft": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyReplacementNote": "Saving a new draft replaces the sample draft in this session.",
+  "@merchantEmptyReplacementNote": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyTabActive": "Active",
+  "@merchantEmptyTabActive": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyTabDraft": "Drafts",
+  "@merchantEmptyTabDraft": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyTabClosed": "Closed",
+  "@merchantEmptyTabClosed": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyNavSurplus": "Offers",
+  "@merchantEmptyNavSurplus": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyNavResults": "Results",
+  "@merchantEmptyNavResults": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyNavStore": "Store",
+  "@merchantEmptyNavStore": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyOtherArea": "This merchant area is not connected in the example.",
+  "@merchantEmptyOtherArea": {
+    "description": "Merchant preview copy for the intentional empty Active state."
   }
 }

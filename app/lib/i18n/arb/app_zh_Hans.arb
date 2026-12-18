@@ -2036,5 +2036,85 @@
         "type": "String"
       }
     }
+  },
+  "merchantEmptyMenu": "商家预览选项",
+  "@merchantEmptyMenu": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyEntry": "模拟余量空状态",
+  "@merchantEmptyEntry": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyBack": "返回示例优惠列表",
+  "@merchantEmptyBack": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyTitle": "暂无进行中的优惠",
+  "@merchantEmptyTitle": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyNotice": "这是进行中标签页为空的示例。常规优惠列表没有变化。",
+  "@merchantEmptyNotice": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyChecklist": "为示例准备三项信息",
+  "@merchantEmptyChecklist": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyPhoto": "示例照片和描述",
+  "@merchantEmptyPhoto": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyTiming": "示例取餐时段和时限",
+  "@merchantEmptyTiming": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyPriceQuantity": "示例余量价格和数量",
+  "@merchantEmptyPriceQuantity": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyAdd": "添加食物",
+  "@merchantEmptyAdd": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyResume": "继续已保存的草稿",
+  "@merchantEmptyResume": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyNoDraft": "本次预览会话中还没有保存的草稿。",
+  "@merchantEmptyNoDraft": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyReplacementNote": "保存新草稿后，将替换本次会话中的示例草稿。",
+  "@merchantEmptyReplacementNote": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyTabActive": "进行中",
+  "@merchantEmptyTabActive": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyTabDraft": "草稿",
+  "@merchantEmptyTabDraft": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyTabClosed": "已关闭",
+  "@merchantEmptyTabClosed": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyNavSurplus": "余量",
+  "@merchantEmptyNavSurplus": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyNavResults": "结果",
+  "@merchantEmptyNavResults": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyNavStore": "店铺",
+  "@merchantEmptyNavStore": {
+    "description": "Merchant preview copy for the intentional empty Active state."
+  },
+  "merchantEmptyOtherArea": "此示例未连接该商家功能。",
+  "@merchantEmptyOtherArea": {
+    "description": "Merchant preview copy for the intentional empty Active state."
   }
 }
