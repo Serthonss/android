@@ -1623,4 +1623,74 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get uiMerchantChatTooltip => 'Chat pesanan contoh';
+
+  @override
+  String get merchantResultsTitle => 'Hasil toko';
+
+  @override
+  String get merchantResultsStore => 'Toko Roti Sore · Medan';
+
+  @override
+  String get merchantResultsStoreButton => 'Toko contoh';
+
+  @override
+  String get merchantResultsStoreUnavailable =>
+      'Profil toko belum tersedia dalam pratinjau ini.';
+
+  @override
+  String get merchantResultsDay => 'Hari';
+
+  @override
+  String get merchantResultsWeek => 'Minggu';
+
+  @override
+  String get merchantResultsMonth => 'Bulan';
+
+  @override
+  String get merchantResultsCustom => 'Kustom';
+
+  @override
+  String get merchantResultsPeriodExample => 'Periode contoh · pilih rentang';
+
+  @override
+  String get merchantResultsRevenue => 'Total pendapatan';
+
+  @override
+  String get merchantResultsPackages => 'Paket terjual';
+
+  @override
+  String get merchantResultsSaved => 'Diselamatkan';
+
+  @override
+  String get merchantResultsUnavailable => 'Belum ada data';
+
+  @override
+  String get merchantResultsEmptyTitle =>
+      'Belum ada pengambilan pada periode ini';
+
+  @override
+  String get merchantResultsEmptyDescription =>
+      'Hasil akan tampil setelah data pengambilan tersedia.';
+
+  @override
+  String get merchantResultsViewOrders => 'Lihat pesanan aktif';
+
+  @override
+  String get merchantResultsChangePeriod => 'Ubah periode';
+
+  @override
+  String get merchantResultsDemoNotice =>
+      'Pratinjau toko: belum ada data transaksi atau dampak yang terukur.';
+
+  @override
+  String get merchantNavSurplus => 'Surplus';
+
+  @override
+  String get merchantNavResults => 'Hasil';
+
+  @override
+  String get merchantNavStore => 'Toko';
+
+  @override
+  String get merchantNavUnavailable => 'Halaman toko ini belum tersedia.';
 }

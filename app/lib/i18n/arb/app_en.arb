@@ -2017,5 +2017,93 @@
   "uiMerchantChatTooltip": "Chat about sample order",
   "@uiMerchantChatTooltip": {
     "description": "Merchant orders preview label."
+  },
+  "merchantResultsTitle": "Store results",
+  "@merchantResultsTitle": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsStore": "Toko Roti Sore in Medan",
+  "@merchantResultsStore": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsStoreButton": "Sample store",
+  "@merchantResultsStoreButton": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsStoreUnavailable": "Store profile is unavailable in this preview.",
+  "@merchantResultsStoreUnavailable": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsDay": "Day",
+  "@merchantResultsDay": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsWeek": "Week",
+  "@merchantResultsWeek": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsMonth": "Month",
+  "@merchantResultsMonth": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsCustom": "Custom",
+  "@merchantResultsCustom": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsPeriodExample": "Sample period · choose range",
+  "@merchantResultsPeriodExample": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsRevenue": "Total revenue",
+  "@merchantResultsRevenue": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsPackages": "Packages sold",
+  "@merchantResultsPackages": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsSaved": "Saved",
+  "@merchantResultsSaved": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsUnavailable": "No data yet",
+  "@merchantResultsUnavailable": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsEmptyTitle": "No pickups in this period yet",
+  "@merchantResultsEmptyTitle": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsEmptyDescription": "Results will appear when pickup data is available.",
+  "@merchantResultsEmptyDescription": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsViewOrders": "View active orders",
+  "@merchantResultsViewOrders": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsChangePeriod": "Change period",
+  "@merchantResultsChangePeriod": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsDemoNotice": "Store preview: no measured transaction or impact data is available.",
+  "@merchantResultsDemoNotice": {
+    "description": "Merchant results preview label."
+  },
+  "merchantNavSurplus": "Listings",
+  "@merchantNavSurplus": {
+    "description": "Merchant navigation label for surplus listings."
+  },
+  "merchantNavResults": "Results",
+  "@merchantNavResults": {
+    "description": "Merchant navigation label for results."
+  },
+  "merchantNavStore": "Store",
+  "@merchantNavStore": {
+    "description": "Merchant navigation label for the store."
+  },
+  "merchantNavUnavailable": "This store page is not available yet.",
+  "@merchantNavUnavailable": {
+    "description": "Notice for merchant navigation destinations not available in the preview."
   }
 }

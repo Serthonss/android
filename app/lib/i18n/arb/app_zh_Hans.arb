@@ -2017,5 +2017,93 @@
   "uiMerchantChatTooltip": "示例订单聊天",
   "@uiMerchantChatTooltip": {
     "description": "Merchant orders preview label."
+  },
+  "merchantResultsTitle": "店铺成果",
+  "@merchantResultsTitle": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsStore": "晚间面包店 · 棉兰",
+  "@merchantResultsStore": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsStoreButton": "示例商店",
+  "@merchantResultsStoreButton": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsStoreUnavailable": "此预览中尚无店铺资料。",
+  "@merchantResultsStoreUnavailable": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsDay": "日",
+  "@merchantResultsDay": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsWeek": "周",
+  "@merchantResultsWeek": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsMonth": "月",
+  "@merchantResultsMonth": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsCustom": "自定义",
+  "@merchantResultsCustom": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsPeriodExample": "示例时段 · 选择范围",
+  "@merchantResultsPeriodExample": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsRevenue": "总收入",
+  "@merchantResultsRevenue": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsPackages": "售出份数",
+  "@merchantResultsPackages": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsSaved": "挽救数量",
+  "@merchantResultsSaved": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsUnavailable": "暂无数据",
+  "@merchantResultsUnavailable": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsEmptyTitle": "此时段尚无取货记录",
+  "@merchantResultsEmptyTitle": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsEmptyDescription": "取货数据可用后，成果将显示在这里。",
+  "@merchantResultsEmptyDescription": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsViewOrders": "查看进行中的订单",
+  "@merchantResultsViewOrders": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsChangePeriod": "更改时段",
+  "@merchantResultsChangePeriod": {
+    "description": "Merchant results preview label."
+  },
+  "merchantResultsDemoNotice": "店铺预览：暂无已核实的交易或影响数据。",
+  "@merchantResultsDemoNotice": {
+    "description": "Merchant results preview label."
+  },
+  "merchantNavSurplus": "剩余商品",
+  "@merchantNavSurplus": {
+    "description": "Merchant navigation label for surplus listings."
+  },
+  "merchantNavResults": "结果",
+  "@merchantNavResults": {
+    "description": "Merchant navigation label for results."
+  },
+  "merchantNavStore": "店铺",
+  "@merchantNavStore": {
+    "description": "Merchant navigation label for the store."
+  },
+  "merchantNavUnavailable": "此店铺页面尚未开放。",
+  "@merchantNavUnavailable": {
+    "description": "Notice for merchant navigation destinations not available in the preview."
   }
 }
