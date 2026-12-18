@@ -193,5 +193,15 @@ opens step 2. The timing form checks consistent example dates and a
 same-day pickup window in WIB. Its storage choices and optional notes
 are not verified handling or consumption guidance. Simpan draf keeps
 only the values in the open Editor session; no device or account save,
-inventory update, or publication takes place. The next-step action
-does not invent an ingredients page or bypass an unavailable step.
+inventory update, or publication takes place. Valid example timing opens
+the local ingredients step without requiring a persistent draft.
+
+## Merchant example: ingredients and allergens
+
+Bahan & Alergen is step 3 of the same merchant preview. It accepts
+sample ingredients, optional notes, explicit allergen choices and an
+optional cross-contact entry. An unanswered selection is distinct from
+choosing to list none; neither certifies that food is allergen-free.
+Simpan draf updates only the current Editor session. Tinjau penawaran
+checks example fields but does not open the separate unfinished preview,
+send data, or publish anything.

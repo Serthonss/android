@@ -88,6 +88,10 @@ abstract final class AppRoutes {
   /// The time and storage step of the local merchant offer example.
   static const merchantOfferTimingPreview = '/merchant/offer-timing-preview';
 
+  /// The ingredients step of the local merchant offer example.
+  static const merchantOfferIngredientsPreview =
+      '/merchant/offer-ingredients-preview';
+
   /// Display-only profile example; no account data is loaded.
   static const profile = '/profile';
 

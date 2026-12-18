@@ -3297,12 +3297,6 @@ abstract class AppLocalizations {
   /// Merchant time and storage demo form text.
   ///
   /// In en, this message translates to:
-  /// **'Ingredients and allergens are not available yet. The offer was not published.'**
-  String get merchantTimingNextUnavailable;
-
-  /// Merchant time and storage demo form text.
-  ///
-  /// In en, this message translates to:
   /// **'Complete the example dates, times, and storage choice.'**
   String get merchantTimingIncomplete;
 
@@ -3323,6 +3317,174 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Example pickup must not start before preparation or end after the example limit.'**
   String get merchantTimingBoundsError;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Ingredients & Allergens'**
+  String get merchantIngredientsTitle;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Step 3 of 3 · Ingredients & allergens'**
+  String get merchantIngredientsStep;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Merchant preview. These sample entries are not verified food information.'**
+  String get merchantIngredientsNotice;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Main ingredients'**
+  String get merchantIngredientsMain;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter sample main ingredients'**
+  String get merchantIngredientsMainHint;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Special ingredients & handling'**
+  String get merchantIngredientsSpecial;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample notes (optional)'**
+  String get merchantIngredientsSpecialHint;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Contains allergens'**
+  String get merchantIngredientsAllergens;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Select which allergens to list in the example.'**
+  String get merchantIngredientsAllergenHint;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Wheat'**
+  String get merchantIngredientsWheat;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Milk'**
+  String get merchantIngredientsMilk;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Egg'**
+  String get merchantIngredientsEgg;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Peanuts'**
+  String get merchantIngredientsPeanut;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Soy'**
+  String get merchantIngredientsSoy;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Seafood'**
+  String get merchantIngredientsSeafood;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'List none in the example'**
+  String get merchantIngredientsNone;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Cross-contact'**
+  String get merchantIngredientsCross;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Example status'**
+  String get merchantIngredientsCrossSelect;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Unknown'**
+  String get merchantIngredientsCrossUnknown;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Possible (example)'**
+  String get merchantIngredientsCrossPossible;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Leaving this blank or listing none does not mean allergen-free.'**
+  String get merchantIngredientsAllergenCaution;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'I have reviewed these sample entries.'**
+  String get merchantIngredientsConfirmed;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Review offer'**
+  String get merchantIngredientsNext;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Ingredient draft saved for this Editor session.'**
+  String get merchantIngredientsSaved;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the sample main ingredients first.'**
+  String get merchantIngredientsRequired;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Select sample allergens or explicitly choose to list none.'**
+  String get merchantIngredientsAllergenRequired;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm that you have reviewed the sample entries.'**
+  String get merchantIngredientsReviewRequired;
+
+  /// Merchant ingredients and allergens demo form text.
+  ///
+  /// In en, this message translates to:
+  /// **'Offer review is not connected yet. No offer was published.'**
+  String get merchantIngredientsNextUnavailable;
 }
 
 class _AppLocalizationsDelegate

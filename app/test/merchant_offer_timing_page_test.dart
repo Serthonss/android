@@ -4,6 +4,7 @@ import 'package:pangankita/app/app_routes.dart';
 import 'package:pangankita/app/pangan_kita_app.dart';
 import 'package:pangankita/app/pangan_kita_theme.dart';
 import 'package:pangankita/features/merchant_preview/merchant_offer_editor_page.dart';
+import 'package:pangankita/features/merchant_preview/merchant_offer_ingredients_page.dart';
 import 'package:pangankita/features/merchant_preview/merchant_offer_timing_draft.dart';
 import 'package:pangankita/features/merchant_preview/merchant_offer_timing_page.dart';
 import 'package:pangankita/i18n/i18n.dart';
@@ -79,31 +80,29 @@ void main() {
     expect(find.text(_saved), findsOneWidget);
   });
 
-  testWidgets(
-    'all example fields must be set before the unavailable next step',
-    (tester) async {
-      await _pumpTiming(tester);
-      await _tapText(tester, _next);
-      expect(
-        find.text('Lengkapi tanggal, waktu, dan pilihan penyimpanan contoh.'),
-        findsOneWidget,
-      );
-      expect(find.textContaining('Penawaran tidak diterbitkan'), findsNothing);
-    },
-  );
+  testWidgets('all example fields must be set before opening ingredients', (
+    tester,
+  ) async {
+    await _pumpTiming(tester);
+    await _tapText(tester, _next);
+    expect(
+      find.text('Lengkapi tanggal, waktu, dan pilihan penyimpanan contoh.'),
+      findsOneWidget,
+    );
+    expect(find.textContaining('Penawaran tidak diterbitkan'), findsNothing);
+  });
 
-  testWidgets('valid example stays on Step 2 without publishing', (
+  testWidgets('valid timing hands off to the ingredients route', (
     tester,
   ) async {
     final data = ValueNotifier<MerchantOfferTimingDraft?>(_example());
     addTearDown(data.dispose);
     await _pumpTiming(tester, draft: data);
     await _tapText(tester, _next);
-    expect(
-      find.text('Bahan & alergen belum tersedia. Penawaran tidak diterbitkan.'),
-      findsOneWidget,
-    );
+    expect(find.byType(MerchantOfferIngredientsPage), findsOneWidget);
+    await _backFrom(tester, MerchantOfferIngredientsPage);
     expect(find.byType(MerchantOfferTimingPage), findsOneWidget);
+    expect(find.text(_saved), findsOneWidget);
   });
 
   testWidgets('uses the calendar and clock dialogs for example inputs', (
@@ -206,6 +205,10 @@ Future<void> _pumpTiming(
           .copyWith(textScaler: TextScaler.linear(scale)),
       child: child ?? const SizedBox.shrink(),
     ),
+    routes: {
+      AppRoutes.merchantOfferIngredientsPreview: (_) =>
+          const MerchantOfferIngredientsPage(),
+    },
     home: MerchantOfferTimingPage(draft: draft),
   ),
 );

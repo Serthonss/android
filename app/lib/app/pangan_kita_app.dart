@@ -7,6 +7,8 @@ import 'package:pangankita/features/discovery/product_detail_page.dart';
 import 'package:pangankita/features/discovery/search_page.dart';
 import 'package:pangankita/features/merchant_preview/merchant_offer_draft.dart';
 import 'package:pangankita/features/merchant_preview/merchant_offer_editor_page.dart';
+import 'package:pangankita/features/merchant_preview/merchant_offer_ingredients_draft.dart';
+import 'package:pangankita/features/merchant_preview/merchant_offer_ingredients_page.dart';
 import 'package:pangankita/features/merchant_preview/merchant_offer_timing_draft.dart';
 import 'package:pangankita/features/merchant_preview/merchant_offer_timing_page.dart';
 import 'package:pangankita/features/merchant_preview/surplus_page.dart';
@@ -156,9 +158,22 @@ class _PanganKitaAppState extends State<PanganKitaApp> {
     AppRoutes.nearbyStores: (context) => const NearbyStoresPage(),
     AppRoutes.nearbyMap: (context) => const NearbyMapPage(),
     AppRoutes.merchantOfferTimingPreview: (context) {
+      final arguments = ModalRoute.of(context)?.settings.arguments;
+      return switch (arguments) {
+        (
+          :final ValueNotifier<MerchantOfferTimingDraft?> timing,
+          :final ValueNotifier<MerchantOfferIngredientsDraft?> ingredients,
+        ) =>
+          MerchantOfferTimingPage(draft: timing, ingredientsDraft: ingredients),
+        _ => const MerchantOfferTimingPage(),
+      };
+    },
+    AppRoutes.merchantOfferIngredientsPreview: (context) {
       final draft = ModalRoute.of(context)?.settings.arguments;
-      return MerchantOfferTimingPage(
-        draft: draft is ValueNotifier<MerchantOfferTimingDraft?> ? draft : null,
+      return MerchantOfferIngredientsPage(
+        draft: draft is ValueNotifier<MerchantOfferIngredientsDraft?>
+            ? draft
+            : null,
       );
     },
     AppRoutes.merchantOfferEditorPreview: (context) {

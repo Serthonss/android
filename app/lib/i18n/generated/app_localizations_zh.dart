@@ -1703,9 +1703,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get merchantTimingNext => '继续填写食材与过敏原';
 
   @override
-  String get merchantTimingNextUnavailable => '食材与过敏原步骤尚未开放，未发布任何优惠。';
-
-  @override
   String get merchantTimingIncomplete => '请填写示例日期、时间和储存选项。';
 
   @override
@@ -1716,6 +1713,90 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get merchantTimingBoundsError => '示例取餐不能早于制作时间或晚于示例截止时间。';
+
+  @override
+  String get merchantIngredientsTitle => '配料与过敏原';
+
+  @override
+  String get merchantIngredientsStep => '第 3 步（共 3 步）· 配料与过敏原';
+
+  @override
+  String get merchantIngredientsNotice => '商家预览。以下仅为示例，并非经核实的食品信息。';
+
+  @override
+  String get merchantIngredientsMain => '主要配料';
+
+  @override
+  String get merchantIngredientsMainHint => '填写示例主要配料';
+
+  @override
+  String get merchantIngredientsSpecial => '特殊配料与处理';
+
+  @override
+  String get merchantIngredientsSpecialHint => '示例备注（选填）';
+
+  @override
+  String get merchantIngredientsAllergens => '含有过敏原';
+
+  @override
+  String get merchantIngredientsAllergenHint => '选择示例中要列出的过敏原。';
+
+  @override
+  String get merchantIngredientsWheat => '小麦';
+
+  @override
+  String get merchantIngredientsMilk => '牛奶';
+
+  @override
+  String get merchantIngredientsEgg => '蛋';
+
+  @override
+  String get merchantIngredientsPeanut => '花生';
+
+  @override
+  String get merchantIngredientsSoy => '大豆';
+
+  @override
+  String get merchantIngredientsSeafood => '海鲜';
+
+  @override
+  String get merchantIngredientsNone => '示例中不列出任何过敏原';
+
+  @override
+  String get merchantIngredientsCross => '交叉接触';
+
+  @override
+  String get merchantIngredientsCrossSelect => '示例状态';
+
+  @override
+  String get merchantIngredientsCrossUnknown => '尚不清楚';
+
+  @override
+  String get merchantIngredientsCrossPossible => '可能发生（示例）';
+
+  @override
+  String get merchantIngredientsAllergenCaution => '留空或不列出并不代表不含过敏原。';
+
+  @override
+  String get merchantIngredientsConfirmed => '我已检查这些示例填写内容。';
+
+  @override
+  String get merchantIngredientsNext => '查看优惠预览';
+
+  @override
+  String get merchantIngredientsSaved => '配料草稿已保存在本次编辑会话中。';
+
+  @override
+  String get merchantIngredientsRequired => '请先填写示例主要配料。';
+
+  @override
+  String get merchantIngredientsAllergenRequired => '请选择示例过敏原，或明确选择不列出任何过敏原。';
+
+  @override
+  String get merchantIngredientsReviewRequired => '请勾选确认已检查示例填写内容。';
+
+  @override
+  String get merchantIngredientsNextUnavailable => '优惠预览尚未连接。未发布任何优惠。';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -3416,9 +3497,6 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
   String get merchantTimingNext => '继续填写食材与过敏原';
 
   @override
-  String get merchantTimingNextUnavailable => '食材与过敏原步骤尚未开放，未发布任何优惠。';
-
-  @override
   String get merchantTimingIncomplete => '请填写示例日期、时间和储存选项。';
 
   @override
@@ -3429,4 +3507,88 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get merchantTimingBoundsError => '示例取餐不能早于制作时间或晚于示例截止时间。';
+
+  @override
+  String get merchantIngredientsTitle => '配料与过敏原';
+
+  @override
+  String get merchantIngredientsStep => '第 3 步（共 3 步）· 配料与过敏原';
+
+  @override
+  String get merchantIngredientsNotice => '商家预览。以下仅为示例，并非经核实的食品信息。';
+
+  @override
+  String get merchantIngredientsMain => '主要配料';
+
+  @override
+  String get merchantIngredientsMainHint => '填写示例主要配料';
+
+  @override
+  String get merchantIngredientsSpecial => '特殊配料与处理';
+
+  @override
+  String get merchantIngredientsSpecialHint => '示例备注（选填）';
+
+  @override
+  String get merchantIngredientsAllergens => '含有过敏原';
+
+  @override
+  String get merchantIngredientsAllergenHint => '选择示例中要列出的过敏原。';
+
+  @override
+  String get merchantIngredientsWheat => '小麦';
+
+  @override
+  String get merchantIngredientsMilk => '牛奶';
+
+  @override
+  String get merchantIngredientsEgg => '蛋';
+
+  @override
+  String get merchantIngredientsPeanut => '花生';
+
+  @override
+  String get merchantIngredientsSoy => '大豆';
+
+  @override
+  String get merchantIngredientsSeafood => '海鲜';
+
+  @override
+  String get merchantIngredientsNone => '示例中不列出任何过敏原';
+
+  @override
+  String get merchantIngredientsCross => '交叉接触';
+
+  @override
+  String get merchantIngredientsCrossSelect => '示例状态';
+
+  @override
+  String get merchantIngredientsCrossUnknown => '尚不清楚';
+
+  @override
+  String get merchantIngredientsCrossPossible => '可能发生（示例）';
+
+  @override
+  String get merchantIngredientsAllergenCaution => '留空或不列出并不代表不含过敏原。';
+
+  @override
+  String get merchantIngredientsConfirmed => '我已检查这些示例填写内容。';
+
+  @override
+  String get merchantIngredientsNext => '查看优惠预览';
+
+  @override
+  String get merchantIngredientsSaved => '配料草稿已保存在本次编辑会话中。';
+
+  @override
+  String get merchantIngredientsRequired => '请先填写示例主要配料。';
+
+  @override
+  String get merchantIngredientsAllergenRequired => '请选择示例过敏原，或明确选择不列出任何过敏原。';
+
+  @override
+  String get merchantIngredientsReviewRequired => '请勾选确认已检查示例填写内容。';
+
+  @override
+  String get merchantIngredientsNextUnavailable => '优惠预览尚未连接。未发布任何优惠。';
 }

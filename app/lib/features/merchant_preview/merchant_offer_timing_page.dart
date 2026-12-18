@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:pangankita/app/app_routes.dart';
 import 'package:pangankita/app/pangan_kita_theme.dart';
+import 'package:pangankita/features/merchant_preview/merchant_offer_ingredients_draft.dart';
 import 'package:pangankita/features/merchant_preview/merchant_offer_timing_draft.dart';
 import 'package:pangankita/i18n/i18n.dart';
 import 'package:pangankita/shared/demo_notice.dart';
@@ -19,11 +21,14 @@ const _dateYearWindow = 2;
 
 /// The second step of the merchant's offline offer demonstration.
 class MerchantOfferTimingPage extends StatefulWidget {
-  /// Uses a [draft] owned by the open Editor route, when provided.
-  const new({this.draft, super.key});
+  /// Uses drafts owned by the open Editor route, when provided.
+  const new({this.draft, this.ingredientsDraft, super.key});
 
   /// Optional in-memory draft; saving never writes to the device or server.
   final ValueNotifier<MerchantOfferTimingDraft?>? draft;
+
+  /// Optional ingredient draft forwarded to the following preview step.
+  final ValueNotifier<MerchantOfferIngredientsDraft?>? ingredientsDraft;
 
   @override
   State<MerchantOfferTimingPage> createState() =>
@@ -87,7 +92,7 @@ class _MerchantOfferTimingPageState extends State<MerchantOfferTimingPage> {
       ),
     ),
     bottomNavigationBar: MediaQuery.viewInsetsOf(context).bottom == 0
-        ? _TimingFooter(saved: _saved, onContinue: _continue)
+        ? _TimingFooter(saved: _saved, onContinue: () => _continue().ignore())
         : null,
   );
 
@@ -97,15 +102,24 @@ class _MerchantOfferTimingPageState extends State<MerchantOfferTimingPage> {
     setState(() => _saved = true);
   }
 
-  void _continue() {
+  Future<void> _continue() async {
+    final issue = _current.issue;
+    if (issue == null) {
+      _save();
+      await Navigator.pushNamed<void>(
+        context,
+        AppRoutes.merchantOfferIngredientsPreview,
+        arguments: widget.ingredientsDraft,
+      );
+      return;
+    }
     FocusScope.of(context).unfocus();
     final labels = _copy(context);
-    final message = switch (_current.issue) {
+    final message = switch (issue) {
       MerchantOfferTimingIssue.incomplete => labels.merchantTimingIncomplete,
       MerchantOfferTimingIssue.limitOrder => labels.merchantTimingLimitError,
       MerchantOfferTimingIssue.pickupOrder => labels.merchantTimingPickupError,
       MerchantOfferTimingIssue.pickupBounds => labels.merchantTimingBoundsError,
-      null => labels.merchantTimingNextUnavailable,
     };
     DemoNotice.show(context, message);
   }
