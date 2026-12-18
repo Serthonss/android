@@ -7,6 +7,8 @@ import 'package:pangankita/features/discovery/product_detail_page.dart';
 import 'package:pangankita/features/discovery/search_page.dart';
 import 'package:pangankita/features/merchant_preview/merchant_offer_draft.dart';
 import 'package:pangankita/features/merchant_preview/merchant_offer_editor_page.dart';
+import 'package:pangankita/features/merchant_preview/merchant_offer_timing_draft.dart';
+import 'package:pangankita/features/merchant_preview/merchant_offer_timing_page.dart';
 import 'package:pangankita/features/merchant_preview/surplus_page.dart';
 import 'package:pangankita/features/merchants/directions_page.dart';
 import 'package:pangankita/features/merchants/nearby_map_page.dart';
@@ -153,6 +155,12 @@ class _PanganKitaAppState extends State<PanganKitaApp> {
   Map<String, WidgetBuilder> get _merchantRoutes => {
     AppRoutes.nearbyStores: (context) => const NearbyStoresPage(),
     AppRoutes.nearbyMap: (context) => const NearbyMapPage(),
+    AppRoutes.merchantOfferTimingPreview: (context) {
+      final draft = ModalRoute.of(context)?.settings.arguments;
+      return MerchantOfferTimingPage(
+        draft: draft is ValueNotifier<MerchantOfferTimingDraft?> ? draft : null,
+      );
+    },
     AppRoutes.merchantOfferEditorPreview: (context) {
       final draft = ModalRoute.of(context)?.settings.arguments;
       return MerchantOfferEditorPage(

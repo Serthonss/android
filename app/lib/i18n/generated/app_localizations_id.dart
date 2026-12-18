@@ -1703,4 +1703,103 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get merchantOfferDiscountError =>
       'Harga surplus harus di bawah harga awal.';
+
+  @override
+  String get merchantTimingTitle => 'Waktu & penyimpanan';
+
+  @override
+  String get merchantTimingStep => 'Langkah 2 dari 3 · Waktu & penyimpanan';
+
+  @override
+  String get merchantTimingNotice =>
+      'Pratinjau toko. Isian ini contoh, bukan petunjuk keamanan pangan.';
+
+  @override
+  String get merchantTimingPrepared => 'Dibuat / dimasak pada';
+
+  @override
+  String get merchantTimingPreparedDate => 'Tanggal dibuat';
+
+  @override
+  String get merchantTimingPreparedTime => 'Jam dibuat';
+
+  @override
+  String get merchantTimingLimit => 'Batas konsumsi dari toko (contoh)';
+
+  @override
+  String get merchantTimingLimitDate => 'Tanggal batas contoh';
+
+  @override
+  String get merchantTimingLimitTime => 'Jam batas contoh';
+
+  @override
+  String get merchantTimingCondition =>
+      'Batas contoh mengikuti kondisi penyimpanan yang diisi.';
+
+  @override
+  String get merchantTimingPickup => 'Jadwal pengambilan contoh · WIB';
+
+  @override
+  String get merchantTimingSameDay => 'Pengambilan contoh pada tanggal dibuat.';
+
+  @override
+  String get merchantTimingPickupStart => 'Mulai pengambilan';
+
+  @override
+  String get merchantTimingPickupEnd => 'Selesai pengambilan';
+
+  @override
+  String get merchantTimingStorage => 'Penyimpanan sejak dibuat';
+
+  @override
+  String get merchantTimingStorageSelect => 'Pilih kondisi contoh';
+
+  @override
+  String get merchantTimingChilled => 'Dingin (contoh)';
+
+  @override
+  String get merchantTimingFrozen => 'Beku (contoh)';
+
+  @override
+  String get merchantTimingRoom => 'Suhu ruang (contoh)';
+
+  @override
+  String get merchantTimingUnknown => 'Belum diketahui';
+
+  @override
+  String get merchantTimingStoreNote => 'Petunjuk toko (opsional)';
+
+  @override
+  String get merchantTimingAfterPickup => 'Setelah diambil';
+
+  @override
+  String get merchantTimingCustomerNote =>
+      'Catatan contoh untuk pelanggan (opsional)';
+
+  @override
+  String get merchantTimingSaved =>
+      'Draf waktu tersimpan untuk sesi Editor ini.';
+
+  @override
+  String get merchantTimingNext => 'Lanjut ke bahan & alergen';
+
+  @override
+  String get merchantTimingNextUnavailable =>
+      'Bahan & alergen belum tersedia. Penawaran tidak diterbitkan.';
+
+  @override
+  String get merchantTimingIncomplete =>
+      'Lengkapi tanggal, waktu, dan pilihan penyimpanan contoh.';
+
+  @override
+  String get merchantTimingLimitError =>
+      'Batas contoh harus setelah waktu dibuat.';
+
+  @override
+  String get merchantTimingPickupError =>
+      'Jam selesai harus setelah jam mulai pengambilan.';
+
+  @override
+  String get merchantTimingBoundsError =>
+      'Jadwal contoh tidak boleh sebelum dibuat atau melewati batas contoh.';
 }
