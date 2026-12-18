@@ -1592,4 +1592,59 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get uiDemoOfferOptions => 'Sample offer options';
+
+  @override
+  String get merchantFailureMenu => 'Merchant preview options';
+
+  @override
+  String get merchantFailureEntry => 'Simulate loading failure';
+
+  @override
+  String get merchantFailureBack => 'Back to sample offers';
+
+  @override
+  String get merchantFailureTitle => 'Couldn’t load offers';
+
+  @override
+  String get merchantFailureDescription =>
+      'This is a simulated loading failure. Retry returns to the sample list without contacting a server.';
+
+  @override
+  String get merchantFailureRetry => 'Retry';
+
+  @override
+  String get merchantFailureOpenDraft => 'Open saved drafts';
+
+  @override
+  String get merchantFailureNoDraft =>
+      'No drafts are saved in this preview session.';
+
+  @override
+  String get merchantFailureSupport => 'Contact us (demo)';
+
+  @override
+  String get merchantFailureNoSupport =>
+      'Merchant support is not connected in this simulation.';
+
+  @override
+  String get merchantFailureOtherArea =>
+      'This merchant area is not connected in the simulation.';
+
+  @override
+  String get merchantFailureTabActive => 'Active';
+
+  @override
+  String get merchantFailureTabDraft => 'Drafts';
+
+  @override
+  String get merchantFailureTabClosed => 'Closed';
+
+  @override
+  String get merchantFailureNavSurplus => 'Offers';
+
+  @override
+  String get merchantFailureNavResults => 'Results';
+
+  @override
+  String get merchantFailureNavStore => 'Store';
 }

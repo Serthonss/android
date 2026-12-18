@@ -1989,5 +1989,73 @@
   "uiDemoOfferOptions": "示例商品选项",
   "@uiDemoOfferOptions": {
     "description": "Merchant preview label."
+  },
+  "merchantFailureMenu": "商家预览选项",
+  "@merchantFailureMenu": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureEntry": "模拟加载失败",
+  "@merchantFailureEntry": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureBack": "返回示例优惠列表",
+  "@merchantFailureBack": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureTitle": "优惠加载失败",
+  "@merchantFailureTitle": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureDescription": "这是加载失败的模拟画面。点击重试可返回示例列表，不会连接服务器。",
+  "@merchantFailureDescription": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureRetry": "重试",
+  "@merchantFailureRetry": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureOpenDraft": "打开已保存的草稿",
+  "@merchantFailureOpenDraft": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureNoDraft": "本次预览会话中没有已保存的草稿。",
+  "@merchantFailureNoDraft": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureSupport": "联系我们（演示）",
+  "@merchantFailureSupport": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureNoSupport": "此模拟画面未连接商家客服。",
+  "@merchantFailureNoSupport": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureOtherArea": "此模拟画面未连接该商家功能。",
+  "@merchantFailureOtherArea": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureTabActive": "进行中",
+  "@merchantFailureTabActive": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureTabDraft": "草稿",
+  "@merchantFailureTabDraft": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureTabClosed": "已关闭",
+  "@merchantFailureTabClosed": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureNavSurplus": "余量",
+  "@merchantFailureNavSurplus": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureNavResults": "结果",
+  "@merchantFailureNavResults": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
+  },
+  "merchantFailureNavStore": "店铺",
+  "@merchantFailureNavStore": {
+    "description": "Text for the explicitly simulated Surplus loading failure."
   }
 }
