@@ -1638,4 +1638,81 @@ class AppLocalizationsId extends AppLocalizations {
   String merchantSurplusStock(int available, int reserved) {
     return '$available tersedia · $reserved dipesan';
   }
+
+  @override
+  String get merchantSetupTitle => 'Siapkan toko';
+
+  @override
+  String get merchantSetupSave => 'Simpan';
+
+  @override
+  String get merchantSetupIntro =>
+      'Pratinjau persiapan toko. Tidak ada perubahan pada akun toko.';
+
+  @override
+  String get merchantSetupStoreName => 'Toko Roti Sore';
+
+  @override
+  String get merchantSetupRegion => 'Medan, Sumatera Utara · contoh';
+
+  @override
+  String merchantSetupProgress(int completed) {
+    return 'Langkah $completed dari 3 selesai';
+  }
+
+  @override
+  String get merchantSetupProfile => 'Profil toko';
+
+  @override
+  String get merchantSetupProfileHelp => 'Nama dan kontak hanya contoh';
+
+  @override
+  String get merchantSetupPickupLocation => 'Lokasi pengambilan';
+
+  @override
+  String get merchantSetupPickupLocationHelp => 'Medan · lokasi contoh';
+
+  @override
+  String get merchantSetupHours => 'Jam pengambilan';
+
+  @override
+  String get merchantSetupStart => 'Mulai';
+
+  @override
+  String get merchantSetupEnd => 'Selesai';
+
+  @override
+  String get merchantSetupZone => 'Zona waktu contoh: WIB (UTC+7).';
+
+  @override
+  String get merchantSetupDirections => 'Petunjuk untuk pelanggan';
+
+  @override
+  String get merchantSetupExampleDirections =>
+      'Ambil di kasir. Sebutkan kode pesanan.';
+
+  @override
+  String get merchantSetupLocalOnly =>
+      'Jam ini hanya disimpan selama pratinjau toko terbuka.';
+
+  @override
+  String get merchantSetupRangeError =>
+      'Jam selesai harus setelah jam mulai pada hari yang sama.';
+
+  @override
+  String get merchantSetupSaved =>
+      'Persiapan disimpan untuk sesi pratinjau ini.';
+
+  @override
+  String get merchantSetupSaveContinue => 'Simpan dan lanjutkan';
+
+  @override
+  String get merchantSetupLater => 'Lanjut nanti';
+
+  @override
+  String get merchantSetupNav => 'Toko';
+
+  @override
+  String get merchantSetupSaveUnavailable =>
+      'Buka persiapan dari pratinjau toko untuk menyimpan contoh.';
 }

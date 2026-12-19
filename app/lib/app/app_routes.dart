@@ -82,6 +82,9 @@ abstract final class AppRoutes {
   /// Illustrative merchant surplus dashboard; no inventory is connected.
   static const merchantSurplusPreview = '/merchant/surplus-preview';
 
+  /// Session-only merchant setup preview. No store account is updated.
+  static const merchantStoreSetupPreview = '/merchant/store-setup-preview';
+
   /// Display-only profile example; no account data is loaded.
   static const profile = '/profile';
 

@@ -2043,5 +2043,102 @@
         "example": "4"
       }
     }
+  },
+  "merchantSetupTitle": "Set up shop",
+  "@merchantSetupTitle": {
+    "description": "Merchant-only store setup preview: Title."
+  },
+  "merchantSetupSave": "Save",
+  "@merchantSetupSave": {
+    "description": "Merchant-only store setup preview: Save."
+  },
+  "merchantSetupIntro": "Store setup preview. This does not change a shop account.",
+  "@merchantSetupIntro": {
+    "description": "Merchant-only store setup preview: Intro."
+  },
+  "merchantSetupStoreName": "Roti Sore Bakery",
+  "@merchantSetupStoreName": {
+    "description": "Merchant-only store setup preview: StoreName."
+  },
+  "merchantSetupRegion": "Medan, North Sumatra · example",
+  "@merchantSetupRegion": {
+    "description": "Merchant-only store setup preview: Region."
+  },
+  "merchantSetupProgress": "{completed} of 3 steps complete",
+  "@merchantSetupProgress": {
+    "description": "Merchant-only store setup preview: Progress.",
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      }
+    }
+  },
+  "merchantSetupProfile": "Shop profile",
+  "@merchantSetupProfile": {
+    "description": "Merchant-only store setup preview: Profile."
+  },
+  "merchantSetupProfileHelp": "Name and contact are examples only",
+  "@merchantSetupProfileHelp": {
+    "description": "Merchant-only store setup preview: ProfileHelp."
+  },
+  "merchantSetupPickupLocation": "Pickup location",
+  "@merchantSetupPickupLocation": {
+    "description": "Merchant-only store setup preview: PickupLocation."
+  },
+  "merchantSetupPickupLocationHelp": "Medan · sample location",
+  "@merchantSetupPickupLocationHelp": {
+    "description": "Merchant-only store setup preview: PickupLocationHelp."
+  },
+  "merchantSetupHours": "Pickup hours",
+  "@merchantSetupHours": {
+    "description": "Merchant-only store setup preview: Hours."
+  },
+  "merchantSetupStart": "Start",
+  "@merchantSetupStart": {
+    "description": "Merchant-only store setup preview: Start."
+  },
+  "merchantSetupEnd": "End",
+  "@merchantSetupEnd": {
+    "description": "Merchant-only store setup preview: End."
+  },
+  "merchantSetupZone": "Sample time zone: WIB (UTC+7).",
+  "@merchantSetupZone": {
+    "description": "Merchant-only store setup preview: Zone."
+  },
+  "merchantSetupDirections": "Instructions for customers",
+  "@merchantSetupDirections": {
+    "description": "Merchant-only store setup preview: Directions."
+  },
+  "merchantSetupExampleDirections": "Collect at the cashier. Give your order code.",
+  "@merchantSetupExampleDirections": {
+    "description": "Merchant-only store setup preview: ExampleDirections."
+  },
+  "merchantSetupLocalOnly": "These hours are kept only while the shop preview is open.",
+  "@merchantSetupLocalOnly": {
+    "description": "Merchant-only store setup preview: LocalOnly."
+  },
+  "merchantSetupRangeError": "End time must be after start time on the same day.",
+  "@merchantSetupRangeError": {
+    "description": "Merchant-only store setup preview: RangeError."
+  },
+  "merchantSetupSaved": "Setup saved for this preview session.",
+  "@merchantSetupSaved": {
+    "description": "Merchant-only store setup preview: Saved."
+  },
+  "merchantSetupSaveContinue": "Save and continue",
+  "@merchantSetupSaveContinue": {
+    "description": "Merchant-only store setup preview: SaveContinue."
+  },
+  "merchantSetupLater": "Continue later",
+  "@merchantSetupLater": {
+    "description": "Merchant-only store setup preview: Later."
+  },
+  "merchantSetupNav": "Shop",
+  "@merchantSetupNav": {
+    "description": "Merchant-only store setup preview: Nav."
+  },
+  "merchantSetupSaveUnavailable": "Open this setup from the store preview to save an example.",
+  "@merchantSetupSaveUnavailable": {
+    "description": "Message when the local store setup is opened without its session draft."
   }
 }

@@ -3023,6 +3023,144 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{available} available · {reserved} reserved'**
   String merchantSurplusStock(int available, int reserved);
+
+  /// Merchant-only store setup preview: Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Set up shop'**
+  String get merchantSetupTitle;
+
+  /// Merchant-only store setup preview: Save.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get merchantSetupSave;
+
+  /// Merchant-only store setup preview: Intro.
+  ///
+  /// In en, this message translates to:
+  /// **'Store setup preview. This does not change a shop account.'**
+  String get merchantSetupIntro;
+
+  /// Merchant-only store setup preview: StoreName.
+  ///
+  /// In en, this message translates to:
+  /// **'Roti Sore Bakery'**
+  String get merchantSetupStoreName;
+
+  /// Merchant-only store setup preview: Region.
+  ///
+  /// In en, this message translates to:
+  /// **'Medan, North Sumatra · example'**
+  String get merchantSetupRegion;
+
+  /// Merchant-only store setup preview: Progress.
+  ///
+  /// In en, this message translates to:
+  /// **'{completed} of 3 steps complete'**
+  String merchantSetupProgress(int completed);
+
+  /// Merchant-only store setup preview: Profile.
+  ///
+  /// In en, this message translates to:
+  /// **'Shop profile'**
+  String get merchantSetupProfile;
+
+  /// Merchant-only store setup preview: ProfileHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Name and contact are examples only'**
+  String get merchantSetupProfileHelp;
+
+  /// Merchant-only store setup preview: PickupLocation.
+  ///
+  /// In en, this message translates to:
+  /// **'Pickup location'**
+  String get merchantSetupPickupLocation;
+
+  /// Merchant-only store setup preview: PickupLocationHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Medan · sample location'**
+  String get merchantSetupPickupLocationHelp;
+
+  /// Merchant-only store setup preview: Hours.
+  ///
+  /// In en, this message translates to:
+  /// **'Pickup hours'**
+  String get merchantSetupHours;
+
+  /// Merchant-only store setup preview: Start.
+  ///
+  /// In en, this message translates to:
+  /// **'Start'**
+  String get merchantSetupStart;
+
+  /// Merchant-only store setup preview: End.
+  ///
+  /// In en, this message translates to:
+  /// **'End'**
+  String get merchantSetupEnd;
+
+  /// Merchant-only store setup preview: Zone.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample time zone: WIB (UTC+7).'**
+  String get merchantSetupZone;
+
+  /// Merchant-only store setup preview: Directions.
+  ///
+  /// In en, this message translates to:
+  /// **'Instructions for customers'**
+  String get merchantSetupDirections;
+
+  /// Merchant-only store setup preview: ExampleDirections.
+  ///
+  /// In en, this message translates to:
+  /// **'Collect at the cashier. Give your order code.'**
+  String get merchantSetupExampleDirections;
+
+  /// Merchant-only store setup preview: LocalOnly.
+  ///
+  /// In en, this message translates to:
+  /// **'These hours are kept only while the shop preview is open.'**
+  String get merchantSetupLocalOnly;
+
+  /// Merchant-only store setup preview: RangeError.
+  ///
+  /// In en, this message translates to:
+  /// **'End time must be after start time on the same day.'**
+  String get merchantSetupRangeError;
+
+  /// Merchant-only store setup preview: Saved.
+  ///
+  /// In en, this message translates to:
+  /// **'Setup saved for this preview session.'**
+  String get merchantSetupSaved;
+
+  /// Merchant-only store setup preview: SaveContinue.
+  ///
+  /// In en, this message translates to:
+  /// **'Save and continue'**
+  String get merchantSetupSaveContinue;
+
+  /// Merchant-only store setup preview: Later.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue later'**
+  String get merchantSetupLater;
+
+  /// Merchant-only store setup preview: Nav.
+  ///
+  /// In en, this message translates to:
+  /// **'Shop'**
+  String get merchantSetupNav;
+
+  /// Message when the local store setup is opened without its session draft.
+  ///
+  /// In en, this message translates to:
+  /// **'Open this setup from the store preview to save an example.'**
+  String get merchantSetupSaveUnavailable;
 }
 
 class _AppLocalizationsDelegate

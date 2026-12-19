@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:pangankita/app/app_routes.dart';
 import 'package:pangankita/app/pangan_kita_theme.dart';
+import 'package:pangankita/features/merchant_preview/merchant_store_setup_draft.dart';
 import 'package:pangankita/features/merchant_preview/merchant_surplus_icon.dart';
 import 'package:pangankita/i18n/i18n.dart';
 import 'package:pangankita/shared/demo_notice.dart';
@@ -16,6 +18,7 @@ const _priceGap = 4.0;
 const _surplusTitleSize = 25.0;
 const _tabWrapScale = 1.25;
 const _selectedIndicatorHeight = 3.0;
+const _storeSetupTab = 3;
 
 AppLocalizations _labels(BuildContext context) =>
     context.i18n ?? lookupAppLocalizations(const Locale('id'));
@@ -31,11 +34,19 @@ class SurplusPage extends StatefulWidget {
 
 class _SurplusPageState extends State<SurplusPage> {
   int _tab = 0;
+  final _storeDraft = ValueNotifier<MerchantStoreSetupDraft?>(null);
 
-  void _storeUnavailable() => DemoNotice.show(
+  @override
+  void dispose() {
+    _storeDraft.dispose();
+    super.dispose();
+  }
+
+  void _openStoreSetup() => Navigator.pushNamed<void>(
     context,
-    'Profil toko belum tersedia dalam pratinjau ini.',
-  );
+    AppRoutes.merchantStoreSetupPreview,
+    arguments: _storeDraft,
+  ).ignore();
 
   void _createUnavailable() => DemoNotice.show(
     context,
@@ -61,7 +72,7 @@ class _SurplusPageState extends State<SurplusPage> {
       actions: [
         IconButton(
           tooltip: translateDisplayText(context, 'Toko contoh'),
-          onPressed: _storeUnavailable,
+          onPressed: _openStoreSetup,
           icon: const Icon(Icons.storefront_outlined),
         ),
       ],
@@ -86,21 +97,28 @@ class _SurplusPageState extends State<SurplusPage> {
         ],
       ),
     ),
-    bottomNavigationBar: const _SellerBottomNav(),
+    bottomNavigationBar: _SellerBottomNav(onStore: _openStoreSetup),
   );
 }
 
 class _SellerBottomNav extends StatelessWidget {
-  const new();
+  const new({required this.onStore});
+
+  final VoidCallback onStore;
+
+  void _select(BuildContext context, int index) {
+    if (index == _storeSetupTab) {
+      onStore();
+    } else if (index != 0) {
+      DemoNotice.show(context, _labels(context).merchantSurplusUnavailableNav);
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
     final labels = _labels(context);
     return NavigationBar(
-      onDestinationSelected: (index) {
-        if (index == 0) return;
-        DemoNotice.show(context, labels.merchantSurplusUnavailableNav);
-      },
+      onDestinationSelected: (index) => _select(context, index),
       destinations: [
         NavigationDestination(
           icon: const MerchantSurplusIcon(selected: false),
@@ -117,7 +135,7 @@ class _SellerBottomNav extends StatelessWidget {
         ),
         NavigationDestination(
           icon: const Icon(Icons.storefront_outlined),
-          label: labels.uiStores,
+          label: labels.merchantSetupNav,
         ),
       ],
     );

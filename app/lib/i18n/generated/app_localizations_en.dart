@@ -1629,4 +1629,80 @@ class AppLocalizationsEn extends AppLocalizations {
   String merchantSurplusStock(int available, int reserved) {
     return '$available available · $reserved reserved';
   }
+
+  @override
+  String get merchantSetupTitle => 'Set up shop';
+
+  @override
+  String get merchantSetupSave => 'Save';
+
+  @override
+  String get merchantSetupIntro =>
+      'Store setup preview. This does not change a shop account.';
+
+  @override
+  String get merchantSetupStoreName => 'Roti Sore Bakery';
+
+  @override
+  String get merchantSetupRegion => 'Medan, North Sumatra · example';
+
+  @override
+  String merchantSetupProgress(int completed) {
+    return '$completed of 3 steps complete';
+  }
+
+  @override
+  String get merchantSetupProfile => 'Shop profile';
+
+  @override
+  String get merchantSetupProfileHelp => 'Name and contact are examples only';
+
+  @override
+  String get merchantSetupPickupLocation => 'Pickup location';
+
+  @override
+  String get merchantSetupPickupLocationHelp => 'Medan · sample location';
+
+  @override
+  String get merchantSetupHours => 'Pickup hours';
+
+  @override
+  String get merchantSetupStart => 'Start';
+
+  @override
+  String get merchantSetupEnd => 'End';
+
+  @override
+  String get merchantSetupZone => 'Sample time zone: WIB (UTC+7).';
+
+  @override
+  String get merchantSetupDirections => 'Instructions for customers';
+
+  @override
+  String get merchantSetupExampleDirections =>
+      'Collect at the cashier. Give your order code.';
+
+  @override
+  String get merchantSetupLocalOnly =>
+      'These hours are kept only while the shop preview is open.';
+
+  @override
+  String get merchantSetupRangeError =>
+      'End time must be after start time on the same day.';
+
+  @override
+  String get merchantSetupSaved => 'Setup saved for this preview session.';
+
+  @override
+  String get merchantSetupSaveContinue => 'Save and continue';
+
+  @override
+  String get merchantSetupLater => 'Continue later';
+
+  @override
+  String get merchantSetupNav => 'Shop';
+
+  @override
+  String get merchantSetupSaveUnavailable =>
+      'Open this setup from the store preview to save an example.';
 }
