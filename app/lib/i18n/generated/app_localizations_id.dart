@@ -1603,6 +1603,43 @@ class AppLocalizationsId extends AppLocalizations {
   String get uiDemoOfferOptions => 'Opsi penawaran contoh';
 
   @override
+  String get merchantSurplusNav => 'Surplus';
+
+  @override
+  String get merchantSurplusResultsNav => 'Hasil';
+
+  @override
+  String get merchantSurplusActiveTab => 'Aktif (2)';
+
+  @override
+  String get merchantSurplusDraftTab => 'Draf (1)';
+
+  @override
+  String get merchantSurplusClosedTab => 'Ditutup';
+
+  @override
+  String get merchantSurplusDraftEmpty => '1 draf contoh · belum dapat diedit';
+
+  @override
+  String get merchantSurplusClosedEmpty =>
+      'Belum ada penawaran ditutup dalam contoh ini';
+
+  @override
+  String get merchantSurplusUnavailableNav =>
+      'Halaman toko ini belum tersedia.';
+
+  @override
+  String get merchantSurplusCroissant => 'Croissant isi krim';
+
+  @override
+  String get merchantSurplusChocolateBread => 'Roti isi cokelat';
+
+  @override
+  String merchantSurplusStock(int available, int reserved) {
+    return '$available tersedia · $reserved dipesan';
+  }
+
+  @override
   String get merchantSetupTitle => 'Siapkan toko';
 
   @override
@@ -1674,4 +1711,8 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get merchantSetupNav => 'Toko';
+
+  @override
+  String get merchantSetupSaveUnavailable =>
+      'Buka persiapan dari pratinjau toko untuk menyimpan contoh.';
 }

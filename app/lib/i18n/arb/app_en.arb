@@ -1990,6 +1990,60 @@
   "@uiDemoOfferOptions": {
     "description": "Merchant preview label."
   },
+  "merchantSurplusNav": "Offers",
+  "@merchantSurplusNav": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusResultsNav": "Results",
+  "@merchantSurplusResultsNav": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusActiveTab": "Active (2)",
+  "@merchantSurplusActiveTab": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusDraftTab": "Drafts (1)",
+  "@merchantSurplusDraftTab": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusClosedTab": "Closed",
+  "@merchantSurplusClosedTab": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusDraftEmpty": "1 sample draft · editing unavailable",
+  "@merchantSurplusDraftEmpty": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusClosedEmpty": "No closed offers in this preview",
+  "@merchantSurplusClosedEmpty": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusUnavailableNav": "This merchant page is unavailable.",
+  "@merchantSurplusUnavailableNav": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusCroissant": "Cream-filled croissant",
+  "@merchantSurplusCroissant": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusChocolateBread": "Chocolate-filled bread",
+  "@merchantSurplusChocolateBread": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusStock": "{available} available · {reserved} reserved",
+  "@merchantSurplusStock": {
+    "description": "Localized text for the merchant Surplus fixture, not live data.",
+    "placeholders": {
+      "available": {
+        "type": "int",
+        "example": "3"
+      },
+      "reserved": {
+        "type": "int",
+        "example": "4"
+      }
+    }
+  },
   "merchantSetupTitle": "Set up shop",
   "@merchantSetupTitle": {
     "description": "Merchant-only store setup preview: Title."
@@ -2082,5 +2136,9 @@
   "merchantSetupNav": "Shop",
   "@merchantSetupNav": {
     "description": "Merchant-only store setup preview: Nav."
+  },
+  "merchantSetupSaveUnavailable": "Open this setup from the store preview to save an example.",
+  "@merchantSetupSaveUnavailable": {
+    "description": "Message when the local store setup is opened without its session draft."
   }
 }

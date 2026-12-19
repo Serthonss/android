@@ -1990,6 +1990,60 @@
   "@uiDemoOfferOptions": {
     "description": "Merchant preview label."
   },
+  "merchantSurplusNav": "Surplus",
+  "@merchantSurplusNav": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusResultsNav": "Hasil",
+  "@merchantSurplusResultsNav": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusActiveTab": "Aktif (2)",
+  "@merchantSurplusActiveTab": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusDraftTab": "Draf (1)",
+  "@merchantSurplusDraftTab": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusClosedTab": "Ditutup",
+  "@merchantSurplusClosedTab": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusDraftEmpty": "1 draf contoh · belum dapat diedit",
+  "@merchantSurplusDraftEmpty": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusClosedEmpty": "Belum ada penawaran ditutup dalam contoh ini",
+  "@merchantSurplusClosedEmpty": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusUnavailableNav": "Halaman toko ini belum tersedia.",
+  "@merchantSurplusUnavailableNav": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusCroissant": "Croissant isi krim",
+  "@merchantSurplusCroissant": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusChocolateBread": "Roti isi cokelat",
+  "@merchantSurplusChocolateBread": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusStock": "{available} tersedia · {reserved} dipesan",
+  "@merchantSurplusStock": {
+    "description": "Localized text for the merchant Surplus fixture, not live data.",
+    "placeholders": {
+      "available": {
+        "type": "int",
+        "example": "3"
+      },
+      "reserved": {
+        "type": "int",
+        "example": "4"
+      }
+    }
+  },
   "merchantSetupTitle": "Siapkan toko",
   "merchantSetupSave": "Simpan",
   "merchantSetupIntro": "Pratinjau persiapan toko. Tidak ada perubahan pada akun toko.",
@@ -2018,5 +2072,9 @@
   "merchantSetupSaved": "Persiapan disimpan untuk sesi pratinjau ini.",
   "merchantSetupSaveContinue": "Simpan dan lanjutkan",
   "merchantSetupLater": "Lanjut nanti",
-  "merchantSetupNav": "Toko"
+  "merchantSetupNav": "Toko",
+  "merchantSetupSaveUnavailable": "Buka persiapan dari pratinjau toko untuk menyimpan contoh.",
+  "@merchantSetupSaveUnavailable": {
+    "description": "Message when the local store setup is opened without its session draft."
+  }
 }

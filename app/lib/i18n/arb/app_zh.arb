@@ -1990,6 +1990,60 @@
   "@uiDemoOfferOptions": {
     "description": "Merchant preview label."
   },
+  "merchantSurplusNav": "优惠",
+  "@merchantSurplusNav": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusResultsNav": "成果",
+  "@merchantSurplusResultsNav": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusActiveTab": "进行中（2）",
+  "@merchantSurplusActiveTab": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusDraftTab": "草稿（1）",
+  "@merchantSurplusDraftTab": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusClosedTab": "已关闭",
+  "@merchantSurplusClosedTab": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusDraftEmpty": "1 份示例草稿 · 暂不可编辑",
+  "@merchantSurplusDraftEmpty": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusClosedEmpty": "此预览中没有已关闭的优惠",
+  "@merchantSurplusClosedEmpty": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusUnavailableNav": "此商家页面暂不可用。",
+  "@merchantSurplusUnavailableNav": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusCroissant": "奶油夹心可颂",
+  "@merchantSurplusCroissant": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusChocolateBread": "巧克力夹心面包",
+  "@merchantSurplusChocolateBread": {
+    "description": "Localized text for the merchant Surplus fixture, not live data."
+  },
+  "merchantSurplusStock": "{available} 份可领取 · {reserved} 份已预订",
+  "@merchantSurplusStock": {
+    "description": "Localized text for the merchant Surplus fixture, not live data.",
+    "placeholders": {
+      "available": {
+        "type": "int",
+        "example": "3"
+      },
+      "reserved": {
+        "type": "int",
+        "example": "4"
+      }
+    }
+  },
   "merchantSetupTitle": "设置店铺",
   "merchantSetupSave": "保存",
   "merchantSetupIntro": "店铺设置预览，不会更改店铺账号。",
@@ -2018,5 +2072,9 @@
   "merchantSetupSaved": "设置已保存在本次预览会话中。",
   "merchantSetupSaveContinue": "保存并继续",
   "merchantSetupLater": "稍后继续",
-  "merchantSetupNav": "店铺"
+  "merchantSetupNav": "店铺",
+  "merchantSetupSaveUnavailable": "请从店铺预览打开此设置，以保存示例。",
+  "@merchantSetupSaveUnavailable": {
+    "description": "Message when the local store setup is opened without its session draft."
+  }
 }

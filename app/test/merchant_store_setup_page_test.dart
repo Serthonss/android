@@ -56,6 +56,42 @@ void main() {
     },
   );
 
+  for (final arguments in <Object?>[null, 'not a setup draft']) {
+    testWidgets('direct setup without a valid draft cannot save ($arguments)', (
+      tester,
+    ) async {
+      await tester.pumpWidget(const PanganKitaApp());
+      await tester.pump(const Duration(seconds: 2));
+      await tester.pumpAndSettle();
+      tester
+          .state<NavigatorState>(find.byType(Navigator))
+          .pushNamed<void>(
+            AppRoutes.merchantStoreSetupPreview,
+            arguments: arguments,
+          )
+          .ignore();
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Simpan'));
+      await tester.pumpAndSettle();
+
+      const unavailable =
+          'Buka persiapan dari pratinjau toko untuk menyimpan contoh.';
+      expect(find.text(unavailable), findsOneWidget);
+      expect(find.text('Langkah 3 dari 3 selesai'), findsNothing);
+
+      final setup = find.byType(MerchantStoreSetupPage);
+      ScaffoldMessenger.of(tester.element(setup)).removeCurrentSnackBar();
+      await tester.pumpAndSettle();
+      final next = find.text('Simpan dan lanjutkan');
+      await _show(tester, next);
+      await tester.tap(next);
+      await tester.pumpAndSettle();
+      expect(setup, findsOneWidget);
+      expect(find.text(unavailable), findsOneWidget);
+      expect(find.text('Langkah 3 dari 3 selesai'), findsNothing);
+    });
+  }
+
   testWidgets(
     'pickup time is editable and only a valid same-day interval saves',
     (tester) async {

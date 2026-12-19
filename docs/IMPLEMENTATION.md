@@ -117,6 +117,11 @@ unavailable. Beri Ulasan on either the completed card or pickup page opens
 display-name controls. Photo and submit actions give unavailable feedback;
 no review is uploaded or saved.
 
+The merchant Surplus preview localizes its sample tabs, listing quantities and
+empty states. Tab selection is both shown by its underline and exposed to
+accessibility services; the savings badge wraps with its prices at large text
+sizes. The two thumbnails are illustrative icons, not photos of actual offers.
+
 ## Implementation stages
 
 1. Receive user-approved screenshot(s) or HTML with the specific task. References

@@ -90,12 +90,17 @@ class _MerchantStoreSetupPageState extends State<MerchantStoreSetupPage> {
   void _save({bool returnToSurplus = false}) {
     FocusScope.of(context).unfocus();
     final strings = context.setupStrings;
+    final draft = widget.draft;
+    if (draft == null) {
+      DemoNotice.show(context, strings.merchantSetupSaveUnavailable);
+      return;
+    }
     if (_end.compareTo(_start) <= 0) {
       setState(() => _invalidRange = true);
       DemoNotice.show(context, strings.merchantSetupRangeError);
       return;
     }
-    widget.draft?.value = (
+    draft.value = (
       start: _start,
       end: _end,
       instructions: _instructions.text.trim(),
@@ -186,14 +191,9 @@ class _SetupHeader extends StatelessWidget {
               ),
             ),
           ),
-          Flexible(
-            child: TextButton(
-              onPressed: onSave,
-              child: Text(
-                strings.merchantSetupSave,
-                textAlign: TextAlign.center,
-              ),
-            ),
+          TextButton(
+            onPressed: onSave,
+            child: Text(strings.merchantSetupSave, textAlign: TextAlign.center),
           ),
         ],
       ),

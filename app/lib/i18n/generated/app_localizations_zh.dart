@@ -1531,6 +1531,41 @@ class AppLocalizationsZh extends AppLocalizations {
   String get uiDemoOfferOptions => '示例商品选项';
 
   @override
+  String get merchantSurplusNav => '优惠';
+
+  @override
+  String get merchantSurplusResultsNav => '成果';
+
+  @override
+  String get merchantSurplusActiveTab => '进行中（2）';
+
+  @override
+  String get merchantSurplusDraftTab => '草稿（1）';
+
+  @override
+  String get merchantSurplusClosedTab => '已关闭';
+
+  @override
+  String get merchantSurplusDraftEmpty => '1 份示例草稿 · 暂不可编辑';
+
+  @override
+  String get merchantSurplusClosedEmpty => '此预览中没有已关闭的优惠';
+
+  @override
+  String get merchantSurplusUnavailableNav => '此商家页面暂不可用。';
+
+  @override
+  String get merchantSurplusCroissant => '奶油夹心可颂';
+
+  @override
+  String get merchantSurplusChocolateBread => '巧克力夹心面包';
+
+  @override
+  String merchantSurplusStock(int available, int reserved) {
+    return '$available 份可领取 · $reserved 份已预订';
+  }
+
+  @override
   String get merchantSetupTitle => '设置店铺';
 
   @override
@@ -1597,6 +1632,9 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get merchantSetupNav => '店铺';
+
+  @override
+  String get merchantSetupSaveUnavailable => '请从店铺预览打开此设置，以保存示例。';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -3125,6 +3163,41 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
   String get uiDemoOfferOptions => '示例商品选项';
 
   @override
+  String get merchantSurplusNav => '优惠';
+
+  @override
+  String get merchantSurplusResultsNav => '成果';
+
+  @override
+  String get merchantSurplusActiveTab => '进行中（2）';
+
+  @override
+  String get merchantSurplusDraftTab => '草稿（1）';
+
+  @override
+  String get merchantSurplusClosedTab => '已关闭';
+
+  @override
+  String get merchantSurplusDraftEmpty => '1 份示例草稿 · 暂不可编辑';
+
+  @override
+  String get merchantSurplusClosedEmpty => '此预览中没有已关闭的优惠';
+
+  @override
+  String get merchantSurplusUnavailableNav => '此商家页面暂不可用。';
+
+  @override
+  String get merchantSurplusCroissant => '奶油夹心可颂';
+
+  @override
+  String get merchantSurplusChocolateBread => '巧克力夹心面包';
+
+  @override
+  String merchantSurplusStock(int available, int reserved) {
+    return '$available 份可领取 · $reserved 份已预订';
+  }
+
+  @override
   String get merchantSetupTitle => '设置店铺';
 
   @override
@@ -3191,4 +3264,7 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get merchantSetupNav => '店铺';
+
+  @override
+  String get merchantSetupSaveUnavailable => '请从店铺预览打开此设置，以保存示例。';
 }
